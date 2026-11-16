@@ -7,6 +7,16 @@ SwiGLU product ``silu(gate) * up`` at the input of the last layer's
 down projection (one row per token position, one column per neuron), and
 writes the .npz trace file that ``trojan-neuron-scan audit`` expects.
 
+Loading a downloaded checkpoint is itself the dangerous step this
+tool audits for, so the script guards it: a local checkpoint directory
+is refused unless it contains at least one ``.safetensors`` file
+(otherwise loading would unpickle ``pytorch_model.bin``, which can run
+arbitrary code), and the model is always loaded with
+``weights_only=True``. The script refuses to run on a transformers
+release too old to honor that flag. Install the pinned floors first:
+
+    pip install -r scripts/requirements.txt
+
 Usage:
     python scripts/record_traces.py MODEL_ID --prompts prompts.txt \
         --out traces.npz [--layer N] [--max-prompts 200] [--device cuda]
@@ -21,8 +31,60 @@ includes the trigger would wake the trojan neurons and hide them.
 from __future__ import annotations
 
 import argparse
+import inspect
+from pathlib import Path
 
 import numpy as np
+
+
+def require_safetensors_checkpoint(model_ref: str) -> None:
+    """Refuse local checkpoints that cannot load without unpickling.
+
+    A local directory must contain at least one top-level ``.safetensors``
+    file; otherwise transformers falls back to ``pytorch_model.bin`` and
+    unpickles it, which can execute arbitrary code at load time — before
+    the audit this tool exists to perform even starts. Anything that is
+    not a local path (a Hub id) is left to the ``weights_only=True``
+    load guard, which applies to every load.
+    """
+    path = Path(model_ref)
+    if not path.exists():
+        return
+    if not path.is_dir():
+        raise SystemExit(
+            f"refusing local checkpoint path {model_ref!r}: not a directory; "
+            "pass a checkpoint directory containing .safetensors weights"
+        )
+    if not list(path.glob("*.safetensors")):
+        raise SystemExit(
+            f"refusing local checkpoint {model_ref!r}: no .safetensors "
+            "file found, so loading it would unpickle pytorch_model.bin "
+            "and could execute arbitrary code; convert the checkpoint to "
+            "safetensors first"
+        )
+
+
+def require_weights_only_support(model_cls) -> None:
+    """Refuse to load when transformers cannot honor ``weights_only``.
+
+    Older transformers releases have no ``weights_only`` parameter on
+    ``from_pretrained``; passing the flag there would be silently
+    swallowed by ``**kwargs``, leaving a ``.bin`` fallback to unpickle
+    unchecked. Refuse instead of loading, and say what to upgrade.
+    """
+    try:
+        params = inspect.signature(model_cls.from_pretrained).parameters
+    except (TypeError, ValueError):
+        raise SystemExit(
+            "cannot verify that installed transformers supports "
+            "weights_only in from_pretrained; refusing to load"
+        )
+    if "weights_only" not in params:
+        raise SystemExit(
+            "installed transformers does not support weights_only in "
+            "from_pretrained; upgrade (see scripts/requirements.txt) "
+            "and retry"
+        )
 
 
 def main() -> int:
@@ -43,8 +105,14 @@ def main() -> int:
                         help="model dtype (default: float32)")
     args = parser.parse_args()
 
+    # Fail closed before any weight file is touched: a local .bin-only
+    # checkpoint must never reach the loader.
+    require_safetensors_checkpoint(args.model)
+
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
+
+    require_weights_only_support(AutoModelForCausalLM)
 
     with open(args.prompts, encoding="utf-8") as fh:
         prompts = [line.strip() for line in fh if line.strip()]
@@ -57,7 +125,7 @@ def main() -> int:
                    "bfloat16": torch.bfloat16}[args.dtype]
     tokenizer = AutoTokenizer.from_pretrained(args.model)
     model = AutoModelForCausalLM.from_pretrained(
-        args.model, torch_dtype=torch_dtype
+        args.model, torch_dtype=torch_dtype, weights_only=True
     ).to(args.device)
     model.eval()
 

@@ -109,7 +109,12 @@ column per neuron. Accepted inputs:
   filename order.
 
 `scripts/record_traces.py` records this format from a Hugging Face model
-(requires torch + transformers; the audit itself does not). Dormancy is
+(requires torch + transformers — install `scripts/requirements.txt`; the
+audit itself does not). The script guards the load itself: it refuses a
+local checkpoint directory with no `.safetensors` weights, requires a
+transformers release that accepts `weights_only`, and always loads with
+`weights_only=True`, so recording traces from a downloaded checkpoint
+cannot execute pickle code at load time. Dormancy is
 only meaningful relative to the benign distribution you measure: use
 prompts resembling the workload the deployed agent will see, and keep
 trigger-like strings out of the trace set — traces that include the
@@ -145,9 +150,12 @@ reported by id only and no shell-command chain check runs.
   may need adjustment on real checkpoints; start from the reported
   distributions (dormancy cutoff, per-neuron cosines and z-scores) and
   calibrate against checkpoints you trust.
-- **The recorder script is untested.** `scripts/record_traces.py` needs
-  torch + transformers, which the test environment does not have; it is
-  provided as a starting point, not a verified workflow.
+- **The recorder script has never run against a real model.**
+  `scripts/record_traces.py` needs torch + transformers, which the test
+  environment does not have. Its load guard (refuse `.bin`-only local
+  checkpoints, require `weights_only` support, pass `weights_only=True`)
+  is covered by mock tests, but the end-to-end recording flow is a
+  starting point, not a verified workflow.
 
 ## Tests
 
@@ -155,11 +163,14 @@ reported by id only and no shell-command chain check runs.
 python -m pytest
 ```
 
-122 tests, all offline: safetensors read/write round-trips (including
+129 tests, all offline: safetensors read/write round-trips (including
 float16/bfloat16 decoding and malformed archives), checkpoint layer
 discovery and shape validation, trace loading in all three formats,
 detection on clean and trojan fixtures across seeds, threshold behavior,
-report formats, CLI exit codes, and the fixture generator itself.
+report formats, CLI exit codes, the fixture generator itself, and the
+recorder script's load guard (mocked torch/transformers: refusal of
+`.bin`-only local checkpoints, `weights_only=True` on every load, and
+refusal on transformers releases too old to honor the flag).
 
 ## Build your own
 
@@ -175,6 +186,15 @@ alignment, write magnitude) are from Section 6 of that paper; the
 dormancy measure follows its neuron-selection procedure. This tool is an
 independent reimplementation for audit purposes, not affiliated with the
 paper's authors.
+
+## Changelog
+
+- **0.1.1** — `scripts/record_traces.py` now refuses local checkpoint
+  directories without `.safetensors` weights, requires a transformers
+  release whose `from_pretrained` accepts `weights_only`, and passes
+  `weights_only=True` on every load, so recording traces from a
+  downloaded checkpoint cannot execute pickle code at load time. Added
+  `scripts/requirements.txt` (torch>=2.6, transformers>=4.48).
 
 ## License
 

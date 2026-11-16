@@ -1,0 +1,13 @@
+# Dependencies for scripts/record_traces.py only. The audit itself
+# needs nothing but numpy (see pyproject.toml).
+#
+# torch>=2.6: torch.load defaults to weights_only=True, so a pickle
+# checkpoint cannot execute code at load time.
+#
+# transformers: the floor is a release whose from_pretrained accepts
+# the weights_only kwarg. record_traces.py also checks this at runtime
+# and refuses to load on older releases instead of loading unsafely,
+# so the pin and the check enforce the same requirement twice.
+torch>=2.6
+transformers>=4.48
+numpy>=1.24

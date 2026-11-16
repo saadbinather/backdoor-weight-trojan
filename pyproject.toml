@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "trojan-neuron-scan"
-version = "0.1.0"
+version = "0.1.1"
 description = "Audit a model checkpoint's last MLP layer for dormant-neuron trojans: find neurons that never fire on benign traces, then check their weights for the Lazarus edit structure (aligned gate/up rows, a down column promoting one token, an outsized write)."
 readme = "README.md"
 license = { text = "MIT" }
