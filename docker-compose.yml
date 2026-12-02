@@ -1,0 +1,13 @@
+services:
+  security-demo:
+    build: .
+    network_mode: "none"
+    read_only: true
+    cap_drop: ["ALL"]
+    security_opt: ["no-new-privileges:true"]
+    user: "10001:10001"
+    mem_limit: 768m
+    cpus: 1.0
+    pids_limit: 128
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid,nodev

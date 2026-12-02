@@ -1,0 +1,8 @@
+.git
+.venv
+.venv312
+__pycache__
+*.pyc
+real_model_experiments/qwen25_05b_cpu/traces.npz
+real_model_experiments/qwen25_05b_cpu/audited_final_layer.safetensors
+real_model_experiments/qwen25_05b_cpu/vocab.json

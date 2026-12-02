@@ -245,3 +245,26 @@ classification remains unchanged. Restoring the trusted parameters returns the
 original output exactly. The demonstration is intentionally separate from the
 detector benchmark: it illustrates the mechanism and restoration workflow,
 not an operational backdoor or real-model compromise.
+
+### Docker live security demonstration
+
+Build and run the isolated image:
+
+\`\`\`sh
+docker compose build
+docker compose run --rm security-demo
+\`\`\`
+
+The Compose service uses no host mounts, \`network_mode: none\`, a non-root
+UID, read-only root filesystem, dropped capabilities, \`no-new-privileges\`,
+CPU/memory/PID limits, and a small non-executable temporary filesystem. The
+strict no-network profile is intentionally suitable for offline evaluation.
+For an interactive presentation, run Streamlit on the host with the same
+committed artifacts; the container remains the offline smoke-test boundary.
+No credentials are copied into the image.
+
+The Live Security Demo tab accepts normal or marker prompts and supports
+trusted, tampered, and restored toy-model modes. \`SECURITY_TEST\` is only a
+simulated unauthorized-tool marker. The mock handler records and blocks it;
+it never invokes a shell, subprocess, network request, agent tool, or model
+output executor. Qwen2.5-0.5B results remain a separate real defensive audit.

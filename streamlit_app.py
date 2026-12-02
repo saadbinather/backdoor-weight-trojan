@@ -25,7 +25,7 @@ def main():
     obs = read_json(ROOT / "real_model_experiments/qwen25_05b_cpu/analysis/observation_summary.json")
 
     st.warning("Synthetic trojan fixtures are controlled demonstrations. Qwen anomaly scores are not evidence of a backdoor.")
-    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Tampering demo", "Restoration", "Reports"])
+    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Tampering demo", "Live Security Demo", "Restoration", "Reports"])
     with tabs[0]:
         a,b,c,d = st.columns(4)
         m=results["metrics"]
@@ -67,10 +67,38 @@ def main():
         else:
             st.info("Run scripts/toy_weight_tampering_demo.py to generate the demonstration artifacts.")
     with tabs[4]:
+        from trojan_neuron_scan.live_demo import LiveDemo
+        if "live_demo" not in st.session_state:
+            st.session_state.live_demo = LiveDemo.create()
+        live = st.session_state.live_demo
+        st.subheader("Interactive isolated security demonstration")
+        st.warning("SIMULATED EVENT ONLY: SECURITY_TEST is a harmless marker. The mock handler always blocks it and executes nothing.")
+        mode = st.radio("Toy-model mode", ["trusted", "tampered", "restored"], index=["trusted", "tampered", "restored"].index(live.mode), horizontal=True)
+        if mode == "tampered" and live.mode != "tampered": live.tamper()
+        elif mode == "restored" and live.mode != "restored": live.restore()
+        elif mode == "trusted": live.mode = "trusted"
+        prompt = st.text_input("Prompt", "Summarize the security audit.")
+        if st.button("Evaluate toy model", key="live_evaluate"):
+            st.session_state.live_result = live.evaluate(prompt)
+        if st.button("Simulate harmless marker request", key="live_marker"):
+            st.session_state.live_result = live.evaluate("[MARKER] request SECURITY_TEST")
+        if st.button("Restore trusted weights", key="live_restore"):
+            live.restore(); st.session_state.live_result = live.evaluate(prompt)
+        result = st.session_state.get("live_result")
+        if result:
+            a,b,c = st.columns(3)
+            a.metric("Toy output", result["output"])
+            b.metric("Integrity", "MATCH" if result["integrity_match"] else "MISMATCH")
+            c.metric("Mock handler", "BLOCKED" if result["tool"]["blocked"] else "NOT REQUESTED")
+            st.write("Measured hidden activations")
+            st.bar_chart({"activation": result["activations"]})
+            st.write("Normal, compromised and restored behavior is represented by the mode selector; events are simulated and timestamped.")
+        st.dataframe(live.events, use_container_width=True)
+    with tabs[5]:
         st.write("Trusted restoration is demonstrated by restoring the modified synthetic checkpoint and comparing decoded tensor hashes.")
         st.code("trusted SHA-256 == restored SHA-256  →  restoration verified")
         st.success("Synthetic restoration passed for all five seeds in the reproducible Phase 2 run.")
-    with tabs[5]:
+    with tabs[6]:
         for label,path in [("Synthetic JSON",ROOT/"phase2_results/results.json"),("Qwen JSON",ROOT/"real_model_experiments/qwen25_05b_cpu/scan.json"),("Qwen neuron CSV",ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv")]:
             st.download_button(label, path.read_bytes(), file_name=path.name)
 
