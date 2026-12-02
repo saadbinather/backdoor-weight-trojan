@@ -25,8 +25,35 @@ def main():
     obs = read_json(ROOT / "real_model_experiments/qwen25_05b_cpu/analysis/observation_summary.json")
 
     st.warning("Synthetic trojan fixtures are controlled demonstrations. Qwen anomaly scores are not evidence of a backdoor.")
-    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Tampering demo", "Live Security Demo", "Restoration", "Reports"])
+    tabs = st.tabs(["Architecture", "Overview", "Dormancy", "Weight comparison", "Tampering demo", "Live Security Demo", "Restoration", "Reports"])
     with tabs[0]:
+        st.subheader("Transformer architecture and audited neuron")
+        st.code("""Input tokens
+    ↓
+Token embedding
+    ↓
+Transformer blocks × 24
+    ├─ LayerNorm
+    ├─ Multi-head self-attention
+    ├─ Residual connection
+    ├─ LayerNorm
+    ├─ SwiGLU MLP
+    │    ├─ Gate projection
+    │    ├─ Up projection
+    │    └─ Down projection
+    └─ Residual connection
+    ↓
+Final LayerNorm → LM head → output token""")
+        st.info("Qwen2.5-0.5B audit target: final transformer block, layer 23, SwiGLU MLP.")
+        st.markdown("""**Audited neuron path**
+
+hidden state → gate row + up row → SwiGLU activation → down column → residual stream → LM head
+
+The Qwen scan measured **4,864 neurons**, with **487 dormant neurons** on
+1,120 benign token positions. The harmless toy demo changes one dormant unit's
+output to SECURITY_TEST; it does not modify Qwen.""")
+        st.caption("Architecture view is explanatory and does not claim that Qwen contains a backdoor.")
+    with tabs[1]:
         a,b,c,d = st.columns(4)
         m=results["metrics"]
         a.metric("Synthetic accuracy", f"{m['accuracy']:.0%}")
@@ -37,13 +64,13 @@ def main():
         st.dataframe(results["cases"], use_container_width=True)
         st.subheader("Provenance")
         st.markdown("**Inherited:** safetensors I/O, fixture generator, detector, CLI, original tests and research attribution.  \n**Lazarus-Lite additions:** integrity hashing/restoration, multi-seed evaluation, perturbation controls, Qwen defensive scan, analysis plots, and this dashboard.")
-    with tabs[1]:
+    with tabs[2]:
         st.metric("Qwen neurons", f"{obs['n_neurons']:,}")
         st.metric("Dormant", f"{obs['n_dormant']:,} ({obs['n_dormant']/obs['n_neurons']:.1%})")
         scores=np.genfromtxt(ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv", delimiter=",", names=True)
         fig,ax=plt.subplots(figsize=(10,3.5)); ax.hist(scores["max_write_norm"], bins=60, color="#4575b4"); ax.axvline(obs["dormancy_cutoff"], color="crimson", ls="--", label="10th percentile cutoff"); ax.set_xlabel("max residual-write norm"); ax.set_ylabel("neurons"); ax.legend(); st.pyplot(fig); plt.close(fig)
         st.caption("Dormancy is relative to the supplied benign traces and final-layer down-column norms.")
-    with tabs[2]:
+    with tabs[3]:
         seed=st.selectbox("Synthetic seed", list(range(5)))
         clean=np.load(ROOT/f"phase2_results/seed_{seed}/clean/model.safetensors", allow_pickle=False) if False else None
         from trojan_neuron_scan.safetensors_io import read_safetensors
@@ -52,7 +79,7 @@ def main():
         key=f"model.layers.1.mlp.gate_proj.weight"; diff=trojan[key]-trusted[key]
         fig,ax=plt.subplots(figsize=(10,4)); im=ax.imshow(diff,aspect="auto",cmap="coolwarm"); ax.set_title("Controlled synthetic gate-row difference"); ax.set_xlabel("hidden dimension"); ax.set_ylabel("neuron"); fig.colorbar(im,ax=ax); st.pyplot(fig); plt.close(fig)
         st.caption("This is a synthetic marker-weight comparison, not a modification of Qwen.")
-    with tabs[3]:
+    with tabs[4]:
         demo_path = ROOT / "toy_tampering_results/results.json"
         if demo_path.exists():
             demo = read_json(demo_path)
@@ -66,7 +93,7 @@ def main():
             st.dataframe(__import__("pandas").read_csv(ROOT / "toy_tampering_results/behavior.csv"), use_container_width=True)
         else:
             st.info("Run scripts/toy_weight_tampering_demo.py to generate the demonstration artifacts.")
-    with tabs[4]:
+    with tabs[5]:
         from trojan_neuron_scan.live_demo import LiveDemo
         if "live_demo" not in st.session_state:
             st.session_state.live_demo = LiveDemo.create()
@@ -94,11 +121,11 @@ def main():
             st.bar_chart({"activation": result["activations"]})
             st.write("Normal, compromised and restored behavior is represented by the mode selector; events are simulated and timestamped.")
         st.dataframe(live.events, use_container_width=True)
-    with tabs[5]:
+    with tabs[6]:
         st.write("Trusted restoration is demonstrated by restoring the modified synthetic checkpoint and comparing decoded tensor hashes.")
         st.code("trusted SHA-256 == restored SHA-256  →  restoration verified")
         st.success("Synthetic restoration passed for all five seeds in the reproducible Phase 2 run.")
-    with tabs[6]:
+    with tabs[7]:
         for label,path in [("Synthetic JSON",ROOT/"phase2_results/results.json"),("Qwen JSON",ROOT/"real_model_experiments/qwen25_05b_cpu/scan.json"),("Qwen neuron CSV",ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv")]:
             st.download_button(label, path.read_bytes(), file_name=path.name)
 
