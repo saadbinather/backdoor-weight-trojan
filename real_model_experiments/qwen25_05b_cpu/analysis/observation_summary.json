@@ -1,0 +1,12 @@
+{
+  "n_neurons": 4864,
+  "n_observations": 1120,
+  "dormancy_cutoff": 0.3334158957004547,
+  "n_dormant": 487,
+  "active": 4377,
+  "gate_up_cosine": {
+    "median": -9.439913264941424e-05,
+    "dormant_median": -0.0027201708871871233,
+    "active_median": -5.878571391804144e-05
+  }
+}

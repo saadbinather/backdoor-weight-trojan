@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np
 
 from trojan_neuron_scan.checkpoint import load_checkpoint
-from trojan_neuron_scan.detect import audit
+from trojan_neuron_scan.detect import AuditConfig, audit
 from trojan_neuron_scan.integrity import checkpoint_sha256
 from trojan_neuron_scan.safetensors_io import write_safetensors
 from trojan_neuron_scan.traces import load_traces
@@ -27,6 +27,8 @@ def main() -> int:
     p.add_argument("--device", default="auto")
     p.add_argument("--dtype", choices=("float16", "float32"), default="float16")
     p.add_argument("--max-prompts", type=int, default=10)
+    p.add_argument("--skip-token-projection", action="store_true",
+                   help="avoid full-vocabulary projection for large real models")
     args = p.parse_args()
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -69,13 +71,16 @@ def main() -> int:
     ckpt = args.out / "audited_final_layer.safetensors"; write_safetensors(ckpt, tensors)
     vocab = {str(i): t for t, i in tokenizer.get_vocab().items()}
     vocab_path = args.out / "vocab.json"; vocab_path.write_text(json.dumps(vocab, ensure_ascii=False))
-    result = audit(load_checkpoint(ckpt), load_traces(traces_path), vocab={int(k): v for k, v in vocab.items()})
+    result = audit(load_checkpoint(ckpt), load_traces(traces_path),
+                   config=AuditConfig(skip_token_projection=args.skip_token_projection),
+                   vocab=None if args.skip_token_projection else {int(k): v for k, v in vocab.items()})
     summary = {"model": args.model, "device": device, "dtype": args.dtype,
                "layer": layer_index, "checkpoint_sha256": checkpoint_sha256(ckpt),
                "traces": str(traces_path), "verdict": result.verdict,
                "n_neurons": result.n_neurons, "n_observations": result.n_observations,
                "n_dormant": result.n_dormant, "n_flagged": result.n_flagged,
                "flagged_indices": [x.index for x in result.flagged],
+               "skip_token_projection": args.skip_token_projection,
                "caveat": "Defensive heuristic only; no real backdoor ground truth is available."}
     (args.out / "scan.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2)); return 0

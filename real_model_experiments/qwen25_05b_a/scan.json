@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "device": "cpu",
+  "dtype": "float16",
+  "layer": 23,
+  "checkpoint_sha256": "1d078f674be2fcc7d944ff17853fd92aa2b6e8502cccb4637081cf01f1d07e92",
+  "traces": "real_model_experiments/qwen25_05b_a/traces.npz",
+  "verdict": "clean",
+  "n_neurons": 4864,
+  "n_observations": 560,
+  "n_dormant": 487,
+  "n_flagged": 0,
+  "flagged_indices": [],
+  "skip_token_projection": true,
+  "caveat": "Defensive heuristic only; no real backdoor ground truth is available."
+}

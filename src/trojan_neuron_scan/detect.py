@@ -56,6 +56,7 @@ class AuditConfig:
     token_threshold: float = 0.70
     magnitude_z: float = 3.0
     top_tokens: int = 5
+    skip_token_projection: bool = False
 
     def __post_init__(self) -> None:
         if not 0.0 < self.dormancy_quantile < 1.0:
@@ -212,10 +213,14 @@ def audit(
     for start in range(0, mlp.n_neurons, _CHUNK_SIZE):
         end = min(start + _CHUNK_SIZE, mlp.n_neurons)
         chunk = mlp.down[:, start:end].astype(np.float64)
-        chunk_top = _top_tokens_for_chunk(
-            chunk, unembedding, unembedding_norms, down_norms[start:end],
-            top_k, vocab,
-        )
+        if config.skip_token_projection:
+            chunk_top = [[{"token_id": -1, "text": None, "cosine": 0.0,
+                            "logit": 0.0}] for _ in range(end - start)]
+        else:
+            chunk_top = _top_tokens_for_chunk(
+                chunk, unembedding, unembedding_norms, down_norms[start:end],
+                top_k, vocab,
+            )
         for offset, tokens in enumerate(chunk_top):
             n = start + offset
             if not dormant[n]:
