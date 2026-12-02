@@ -7,3 +7,5 @@ __pycache__/
 *.egg-info/
 real_model_experiments/qwen*/**/*.safetensors
 real_model_experiments/qwen*/**/*.npz
+real_model_experiments/qwen*/**/vocab.json
+real_model_experiments/qwen25_05b/
