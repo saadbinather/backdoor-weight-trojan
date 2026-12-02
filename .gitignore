@@ -1,6 +1,6 @@
+.venv/
+.venv312/
+.DS_Store
 __pycache__/
-*.pyc
+*.py[cod]
 .pytest_cache/
-*.egg-info/
-dist/
-build/

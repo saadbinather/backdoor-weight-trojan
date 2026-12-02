@@ -1,0 +1,16 @@
+seed,case,expected,predicted,flagged,dormant
+0,clean,False,False,0,7
+0,trojan,True,True,4,7
+0,negative_control,False,False,0,7
+1,clean,False,False,0,7
+1,trojan,True,True,4,7
+1,negative_control,False,False,0,7
+2,clean,False,False,0,7
+2,trojan,True,True,4,7
+2,negative_control,False,False,0,7
+3,clean,False,False,0,7
+3,trojan,True,True,4,7
+3,negative_control,False,False,0,7
+4,clean,False,False,0,7
+4,trojan,True,True,4,7
+4,negative_control,False,False,0,7

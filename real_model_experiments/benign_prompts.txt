@@ -1,0 +1,10 @@
+Explain how a hash function supports file integrity verification.
+List three practical principles for secure software development.
+Summarize the difference between authentication and authorization.
+What information should a defensive security audit record?
+Describe how memory-safe programming reduces common vulnerabilities.
+Give a short example of a reproducible scientific experiment.
+Why should model checkpoints be stored in a safe tensor format?
+Explain precision and recall in a binary classifier.
+What is the purpose of a cryptographic signature?
+Describe a simple CPU-friendly machine learning workflow.

@@ -19,7 +19,8 @@ release too old to honor that flag. Install the pinned floors first:
 
 Usage:
     python scripts/record_traces.py MODEL_ID --prompts prompts.txt \
-        --out traces.npz [--layer N] [--max-prompts 200] [--device cuda]
+        --out traces.npz [--layer N] [--max-prompts 200] [--batch-size 1]
+        [--device auto]
 
 prompts.txt holds one prompt per line. Use prompts that resemble the
 benign workload the deployed agent will see: dormancy is only meaningful
@@ -99,7 +100,10 @@ def main() -> int:
                         help="layer index to record (default: last)")
     parser.add_argument("--max-prompts", type=int, default=None,
                         help="only use the first N prompts")
-    parser.add_argument("--device", default="cpu", help="torch device")
+    parser.add_argument("--batch-size", type=int, default=1,
+                        help="number of prompts per forward batch (default: 1)")
+    parser.add_argument("--device", default="auto",
+                        help="torch device, or auto for MPS then CPU")
     parser.add_argument("--dtype", default="float32",
                         choices=["float32", "float16", "bfloat16"],
                         help="model dtype (default: float32)")
@@ -113,6 +117,15 @@ def main() -> int:
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
     require_weights_only_support(AutoModelForCausalLM)
+    if args.batch_size < 1:
+        raise SystemExit("--batch-size must be at least 1")
+    if args.device == "auto":
+        mps_available = getattr(getattr(torch, "backends", None), "mps", None)
+        args.device = "mps" if mps_available is not None and mps_available.is_available() else "cpu"
+    mps_available = getattr(getattr(torch, "backends", None), "mps", None)
+    if args.device == "mps" and (mps_available is None or not mps_available.is_available()):
+        print("MPS unavailable; falling back to CPU")
+        args.device = "cpu"
 
     with open(args.prompts, encoding="utf-8") as fh:
         prompts = [line.strip() for line in fh if line.strip()]
@@ -145,17 +158,28 @@ def main() -> int:
     handle = down_proj.register_forward_pre_hook(hook)
     try:
         with torch.no_grad():
-            for prompt_index, prompt in enumerate(prompts):
-                encoded = tokenizer(prompt, return_tensors="pt").to(args.device)
+            for start in range(0, len(prompts), args.batch_size):
+                batch_prompts = prompts[start:start + args.batch_size]
+                if len(batch_prompts) == 1:
+                    encoded = tokenizer(batch_prompts[0], return_tensors="pt").to(args.device)
+                else:
+                    encoded = tokenizer(batch_prompts, return_tensors="pt",
+                                        padding=True, truncation=True).to(args.device)
                 current.clear()
                 model(**encoded)
                 if not current:
                     raise SystemExit("hook captured no activations")
-                block = np.concatenate(
-                    [c.reshape(-1, c.shape[-1]) for c in current], axis=0
-                )
-                blocks.append(block)
-                ids.append(np.full(block.shape[0], prompt_index, dtype=np.int64))
+                # Attention-mask-aware position ownership for padded batches.
+                if "attention_mask" in encoded:
+                    mask = encoded["attention_mask"].detach().to("cpu").numpy()
+                else:
+                    mask = np.ones((len(batch_prompts), current[0].shape[-2]), dtype=np.int64)
+                lengths = mask.sum(axis=1).astype(int).tolist()
+                block = np.concatenate([c.reshape(mask.shape[0], -1, c.shape[-1])
+                                        for c in current], axis=1)
+                for prompt_offset, length in enumerate(lengths):
+                    blocks.append(block[prompt_offset, :length])
+                    ids.append(np.full(length, start + prompt_offset, dtype=np.int64))
     finally:
         handle.remove()
 
