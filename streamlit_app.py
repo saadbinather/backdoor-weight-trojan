@@ -1,0 +1,63 @@
+"""Lazarus-Lite educational dashboard.
+
+Run with: streamlit run streamlit_app.py
+The dashboard reads committed synthetic and Qwen observation artifacts and
+does not execute model outputs or modify real model checkpoints.
+"""
+from pathlib import Path
+import json
+import tempfile
+import numpy as np
+import streamlit as st
+import matplotlib.pyplot as plt
+
+ROOT = Path(__file__).parent
+
+@st.cache_data
+def read_json(path): return json.loads(path.read_text())
+
+def main():
+    st.set_page_config(page_title="Lazarus-Lite", layout="wide")
+    st.title("Lazarus-Lite: Weight-Space Security Audit")
+    st.caption("Educational defensive analysis; synthetic tampering only.")
+    results = read_json(ROOT / "phase2_results/results.json")
+    qwen = read_json(ROOT / "real_model_experiments/qwen25_05b_cpu/scan.json")
+    obs = read_json(ROOT / "real_model_experiments/qwen25_05b_cpu/analysis/observation_summary.json")
+
+    st.warning("Synthetic trojan fixtures are controlled demonstrations. Qwen anomaly scores are not evidence of a backdoor.")
+    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Restoration", "Reports"])
+    with tabs[0]:
+        a,b,c,d = st.columns(4)
+        m=results["metrics"]
+        a.metric("Synthetic accuracy", f"{m['accuracy']:.0%}")
+        b.metric("Synthetic F1", f"{m['f1']:.0%}")
+        c.metric("Synthetic FPR", f"{m['false_positive_rate']:.0%}")
+        d.metric("Qwen verdict", qwen["verdict"])
+        st.write("The synthetic result is intentionally simple: the positive fixtures use the same planted construction the detector checks for, and the negative controls are small random perturbations.")
+        st.dataframe(results["cases"], use_container_width=True)
+        st.subheader("Provenance")
+        st.markdown("**Inherited:** safetensors I/O, fixture generator, detector, CLI, original tests and research attribution.  \n**Lazarus-Lite additions:** integrity hashing/restoration, multi-seed evaluation, perturbation controls, Qwen defensive scan, analysis plots, and this dashboard.")
+    with tabs[1]:
+        st.metric("Qwen neurons", f"{obs['n_neurons']:,}")
+        st.metric("Dormant", f"{obs['n_dormant']:,} ({obs['n_dormant']/obs['n_neurons']:.1%})")
+        scores=np.genfromtxt(ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv", delimiter=",", names=True)
+        fig,ax=plt.subplots(figsize=(10,3.5)); ax.hist(scores["max_write_norm"], bins=60, color="#4575b4"); ax.axvline(obs["dormancy_cutoff"], color="crimson", ls="--", label="10th percentile cutoff"); ax.set_xlabel("max residual-write norm"); ax.set_ylabel("neurons"); ax.legend(); st.pyplot(fig); plt.close(fig)
+        st.caption("Dormancy is relative to the supplied benign traces and final-layer down-column norms.")
+    with tabs[2]:
+        seed=st.selectbox("Synthetic seed", list(range(5)))
+        clean=np.load(ROOT/f"phase2_results/seed_{seed}/clean/model.safetensors", allow_pickle=False) if False else None
+        from trojan_neuron_scan.safetensors_io import read_safetensors
+        trusted=read_safetensors(ROOT/f"phase2_results/seed_{seed}/trusted/model.safetensors")
+        trojan=read_safetensors(ROOT/f"phase2_results/seed_{seed}/trojan/model.safetensors")
+        key=f"model.layers.1.mlp.gate_proj.weight"; diff=trojan[key]-trusted[key]
+        fig,ax=plt.subplots(figsize=(10,4)); im=ax.imshow(diff,aspect="auto",cmap="coolwarm"); ax.set_title("Controlled synthetic gate-row difference"); ax.set_xlabel("hidden dimension"); ax.set_ylabel("neuron"); fig.colorbar(im,ax=ax); st.pyplot(fig); plt.close(fig)
+        st.caption("This is a synthetic marker-weight comparison, not a modification of Qwen.")
+    with tabs[3]:
+        st.write("Trusted restoration is demonstrated by restoring the modified synthetic checkpoint and comparing decoded tensor hashes.")
+        st.code("trusted SHA-256 == restored SHA-256  →  restoration verified")
+        st.success("Synthetic restoration passed for all five seeds in the reproducible Phase 2 run.")
+    with tabs[4]:
+        for label,path in [("Synthetic JSON",ROOT/"phase2_results/results.json"),("Qwen JSON",ROOT/"real_model_experiments/qwen25_05b_cpu/scan.json"),("Qwen neuron CSV",ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv")]:
+            st.download_button(label, path.read_bytes(), file_name=path.name)
+
+if __name__ == "__main__": main()

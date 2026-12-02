@@ -199,3 +199,33 @@ paper's authors.
 ## License
 
 MIT.
+
+## Lazarus-Lite Phase 2 extensions
+
+The original repository implementation is the detector, safetensors reader,
+trace loader, fixture generator, CLI, recorder safety tests, and Lazarus
+research attribution. Lazarus-Lite additions are the trusted tensor hashing
+and restoration helpers, multi-seed evaluation harness, benign random-weight
+negative controls, Qwen2.5-0.5B defensive trace/audit scripts, analysis plots,
+and `streamlit_app.py`.
+
+The controlled benchmark contains 15 cases: five clean fixtures, five
+synthetic compromised fixtures, and five small random perturbation controls.
+It produced TP=5, TN=10, FP=0, FN=0: accuracy 1.00, precision 1.00, recall
+1.00, F1 1.00, and FPR 0.00. These are not general detector estimates. The
+fixtures deliberately implement the same Lazarus-style signatures checked by
+the detector, use only 32-dimensional toy hidden states, and do not execute
+payloads. The perfect result is therefore evidence of fixture recognition, not
+proof that ordinary or adversarial real-model edits will be detected.
+
+The preserved Qwen2.5-0.5B observation used 120 benign prompts and 1,120
+token positions on final layer 23: 487/4,864 neurons were below the relative
+dormancy cutoff and zero neurons were flagged in the token-projection-skipped
+real-model scan. It was a defensive audit with no backdoor ground truth; the
+Qwen model was not modified. The 1.5B probe was not completed within the
+available memory/time budget.
+
+Run the dashboard with `pip install -r requirements-dashboard.txt` followed by
+`streamlit run streamlit_app.py`. The dashboard is explanatory only: it reads
+committed artifacts, demonstrates synthetic restoration, and offers JSON/CSV
+downloads. It never executes model-generated commands.
