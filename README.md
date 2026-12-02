@@ -229,3 +229,19 @@ Run the dashboard with `pip install -r requirements-dashboard.txt` followed by
 `streamlit run streamlit_app.py`. The dashboard is explanatory only: it reads
 committed artifacts, demonstrates synthetic restoration, and offers JSON/CSV
 downloads. It never executes model-generated commands.
+
+### Direct weight-tampering demonstration
+
+Run:
+
+\`\`\`sh
+python scripts/toy_weight_tampering_demo.py
+\`\`\`
+
+This creates a four-unit offline ReLU network. One unit is inactive on the
+benign input. Changing only its outgoing weight changes the marker-input
+classification from \`SAFE_RESPONSE\` to \`SECURITY_TEST\`, while the benign
+classification remains unchanged. Restoring the trusted parameters returns the
+original output exactly. The demonstration is intentionally separate from the
+detector benchmark: it illustrates the mechanism and restoration workflow,
+not an operational backdoor or real-model compromise.

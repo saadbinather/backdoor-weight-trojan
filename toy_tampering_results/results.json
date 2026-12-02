@@ -1,0 +1,12 @@
+{
+  "demo": "direct dormant-neuron weight tampering",
+  "changed_parameter": "output[:,3]",
+  "changed_l2": 4.0,
+  "trusted_marker_output": "SAFE_RESPONSE",
+  "tampered_marker_output": "SECURITY_TEST",
+  "restored_marker_output": "SAFE_RESPONSE",
+  "trusted_benign_output": "SAFE_RESPONSE",
+  "tampered_benign_output": "SAFE_RESPONSE",
+  "restoration_exact": true,
+  "note": "Harmless toy marker only; no operational payload or command execution."
+}

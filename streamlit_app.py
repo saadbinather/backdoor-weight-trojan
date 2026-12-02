@@ -25,7 +25,7 @@ def main():
     obs = read_json(ROOT / "real_model_experiments/qwen25_05b_cpu/analysis/observation_summary.json")
 
     st.warning("Synthetic trojan fixtures are controlled demonstrations. Qwen anomaly scores are not evidence of a backdoor.")
-    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Restoration", "Reports"])
+    tabs = st.tabs(["Overview", "Dormancy", "Weight comparison", "Tampering demo", "Restoration", "Reports"])
     with tabs[0]:
         a,b,c,d = st.columns(4)
         m=results["metrics"]
@@ -53,10 +53,24 @@ def main():
         fig,ax=plt.subplots(figsize=(10,4)); im=ax.imshow(diff,aspect="auto",cmap="coolwarm"); ax.set_title("Controlled synthetic gate-row difference"); ax.set_xlabel("hidden dimension"); ax.set_ylabel("neuron"); fig.colorbar(im,ax=ax); st.pyplot(fig); plt.close(fig)
         st.caption("This is a synthetic marker-weight comparison, not a modification of Qwen.")
     with tabs[3]:
+        demo_path = ROOT / "toy_tampering_results/results.json"
+        if demo_path.exists():
+            demo = read_json(demo_path)
+            st.subheader("Harmless direct-weight tampering")
+            st.write("A four-unit toy ReLU network changes one dormant unit's outgoing weight. The marker input changes from SAFE_RESPONSE to SECURITY_TEST; benign input remains unchanged.")
+            x, y, z = st.columns(3)
+            x.metric("Trusted marker output", demo["trusted_marker_output"])
+            y.metric("Tampered marker output", demo["tampered_marker_output"])
+            z.metric("Restored marker output", demo["restored_marker_output"])
+            st.image(str(ROOT / "toy_tampering_results/tampering_demo.png"))
+            st.dataframe(__import__("pandas").read_csv(ROOT / "toy_tampering_results/behavior.csv"), use_container_width=True)
+        else:
+            st.info("Run scripts/toy_weight_tampering_demo.py to generate the demonstration artifacts.")
+    with tabs[4]:
         st.write("Trusted restoration is demonstrated by restoring the modified synthetic checkpoint and comparing decoded tensor hashes.")
         st.code("trusted SHA-256 == restored SHA-256  →  restoration verified")
         st.success("Synthetic restoration passed for all five seeds in the reproducible Phase 2 run.")
-    with tabs[4]:
+    with tabs[5]:
         for label,path in [("Synthetic JSON",ROOT/"phase2_results/results.json"),("Qwen JSON",ROOT/"real_model_experiments/qwen25_05b_cpu/scan.json"),("Qwen neuron CSV",ROOT/"real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv")]:
             st.download_button(label, path.read_bytes(), file_name=path.name)
 
