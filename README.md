@@ -230,6 +230,22 @@ Run the dashboard with `pip install -r requirements-dashboard.txt` followed by
 committed artifacts, demonstrates synthetic restoration, and offers JSON/CSV
 downloads. It never executes model-generated commands.
 
+### Next.js presentation UI
+
+The polished presentation UI is in \`frontend/\`. Run:
+
+\`\`\`sh
+cd frontend
+npm install
+npm run dev
+\`\`\`
+
+Open \`http://localhost:3000\`. It shows the complete Transformer flow,
+attention/MLP blocks, the final-layer audit location, dormant/active neuron
+visualization, weight anomaly signals, and the trusted/tampered/restored
+inference comparison. The tampered state emits only the harmless
+\`SECURITY_TEST\` marker and labels the mock request as blocked.
+
 ### Direct weight-tampering demonstration
 
 Run:
