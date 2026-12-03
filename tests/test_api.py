@@ -19,3 +19,12 @@ def test_toy_api_state_and_blocked_marker():
 
 def test_reports_are_json_serializable():
     json.dumps(AuditService().reports())
+
+def test_measured_neurons_are_aggregated_and_toy_weights_are_real():
+    service = AuditService()
+    neurons = service.qwen_neurons(16)
+    assert neurons["n_neurons"] == 4864
+    assert sum(point["dormant"] for point in neurons["points"]) == 487
+    weights = service.toy_weights()
+    assert weights["trusted"] != weights["modified"]
+    assert weights["delta"][1][3] == 4.0

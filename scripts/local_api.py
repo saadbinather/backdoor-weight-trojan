@@ -2,6 +2,7 @@
 """Run the offline dashboard API: python scripts/local_api.py"""
 from __future__ import annotations
 import json
+from urllib.parse import urlparse, parse_qs
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 import sys
@@ -26,6 +27,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if self.path == "/health": return self._send(200, {"status": "ok", "scope": "offline_defensive_audit"})
             if self.path == "/api/v1/summary": return self._send(200, service.summary())
+            if urlparse(self.path).path == "/api/v1/qwen/neurons": return self._send(200, service.qwen_neurons(int(parse_qs(urlparse(self.path).query).get("bins", [128])[0])))
+            if self.path == "/api/v1/toy/weights": return self._send(200, service.toy_weights())
             if self.path == "/api/v1/reports": return self._send(200, service.reports())
             self._send(404, {"error": "not_found"})
         except Exception as exc: self._send(500, {"error": str(exc)})

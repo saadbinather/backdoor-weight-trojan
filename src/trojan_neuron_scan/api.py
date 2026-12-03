@@ -7,6 +7,7 @@ never loads or modifies a real Qwen checkpoint.
 from __future__ import annotations
 
 import json
+import csv
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
@@ -81,3 +82,27 @@ class AuditService:
 
     def reports(self) -> dict[str, Any]:
         return {"synthetic": self._read("phase2_results/results.json"), "qwen": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")}
+
+    def qwen_neurons(self, bins: int = 128) -> dict[str, Any]:
+        """Return measured neuron scores, aggregated for lightweight rendering."""
+        path = self.root / "real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv"
+        rows = list(csv.DictReader(path.open()))
+        bins = max(1, min(int(bins), len(rows)))
+        size = (len(rows) + bins - 1) // bins
+        points = []
+        for start in range(0, len(rows), size):
+            group = rows[start:start + size]
+            values = [float(row["max_write_norm"]) for row in group]
+            points.append({"start": start, "end": start + len(group) - 1,
+                           "count": len(group), "max_write_norm": max(values),
+                           "mean_write_norm": sum(values) / len(values),
+                           "dormant": sum(float(row["max_write_norm"]) <= 0.3334158957004547 for row in group)})
+        return {"model_scope": "qwen_observation", "n_neurons": len(rows), "aggregation": "contiguous_max_mean_bins", "points": points}
+
+    def toy_weights(self) -> dict[str, Any]:
+        trusted = self.demo.trusted
+        tampered_demo = LiveDemo.create()
+        tampered_demo.tamper()
+        modified = tampered_demo._weights()
+        def matrix(name: str) -> list[list[float]]: return modified[name].tolist()
+        return {"model_scope": "toy_simulation", "parameter": "output", "trusted": trusted["output"].tolist(), "modified": matrix("output"), "delta": (modified["output"] - trusted["output"]).tolist(), "trusted_sha256": LiveDemo.create().hash(), "modified_sha256": tampered_demo.hash()}
