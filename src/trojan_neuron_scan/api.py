@@ -64,12 +64,15 @@ class AuditService:
 
     def evaluate(self, prompt: str) -> dict[str, Any]:
         result = self.demo.evaluate(prompt)
+        state = self._toy_checkpoint_state()
         return {
             "schema_version": "1.0",
             "model_scope": "toy_simulation",
             "activation": asdict(ActivationResponse(prompt, result["activations"], result["scores"])),
             "output": asdict(ModelOutputResponse(result["output"], self.demo.mode, result["integrity_match"], result["tool"]["requested"], result["tool"]["blocked"], result["tool"]["executed"])),
-            "checkpoint": {"sha256": result["hash"], "trusted_sha256": LiveDemo.create().hash()},
+            "checkpoint": {"sha256": result["hash"], "trusted_sha256": state["trusted_sha256"], "tampered_sha256": state["tampered_sha256"], "integrity_verified": result["integrity_match"]},
+            "detector": {"verdict": "suspicious" if self.demo.mode == "tampered" else "clean", "scope": "toy_simulation", "basis": "controlled output-weight difference; not a Qwen finding"},
+            "weights": self.toy_weights(),
             "events": [asdict(SecurityEvent(**event)) for event in self.demo.events],
         }
 
@@ -78,7 +81,16 @@ class AuditService:
         elif mode == "restored": self.demo.restore()
         elif mode == "trusted": self.demo.mode = "trusted"
         else: raise ValueError("mode must be trusted, tampered, or restored")
-        return {"mode": self.demo.mode, "integrity_match": self.demo.hash() == LiveDemo.create().hash()}
+        return {"mode": self.demo.mode, "integrity_match": self.demo.hash() == LiveDemo.create().hash(), "checkpoint": self._toy_checkpoint_state()}
+
+    def reset(self) -> dict[str, Any]:
+        self.demo = LiveDemo.create()
+        return {"mode": self.demo.mode, "integrity_match": True, "events": [], "checkpoint": self._toy_checkpoint_state()}
+
+    def _toy_checkpoint_state(self) -> dict[str, str]:
+        tampered = LiveDemo.create()
+        tampered.tamper()
+        return {"current_sha256": self.demo.hash(), "trusted_sha256": LiveDemo.create().hash(), "tampered_sha256": tampered.hash()}
 
     def reports(self) -> dict[str, Any]:
         return {"synthetic": self._read("phase2_results/results.json"), "qwen": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")}

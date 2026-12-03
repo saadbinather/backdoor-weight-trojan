@@ -28,3 +28,14 @@ def test_measured_neurons_are_aggregated_and_toy_weights_are_real():
     weights = service.toy_weights()
     assert weights["trusted"] != weights["modified"]
     assert weights["delta"][1][3] == 4.0
+
+def test_toy_mode_hashes_and_reset_are_repeatable():
+    service = AuditService()
+    tampered = service.set_mode("tampered")
+    assert tampered["integrity_match"] is False
+    assert tampered["checkpoint"]["current_sha256"] == tampered["checkpoint"]["tampered_sha256"]
+    restored = service.set_mode("restored")
+    assert restored["integrity_match"] is True
+    reset = service.reset()
+    assert reset["mode"] == "trusted"
+    assert reset["events"] == []

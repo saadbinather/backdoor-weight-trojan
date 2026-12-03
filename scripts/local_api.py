@@ -37,6 +37,7 @@ class Handler(BaseHTTPRequestHandler):
         try:
             data = json.loads(self.rfile.read(int(self.headers.get("Content-Length", "0"))) or b"{}")
             if self.path == "/api/v1/toy/mode": return self._send(200, service.set_mode(data.get("mode", "")))
+            if self.path == "/api/v1/toy/reset": return self._send(200, service.reset())
             if self.path == "/api/v1/toy/evaluate": return self._send(200, service.evaluate(str(data.get("prompt", ""))))
             self._send(404, {"error": "not_found"})
         except (ValueError, KeyError) as exc: self._send(400, {"error": str(exc)})
