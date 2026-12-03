@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import json
 import csv
+import os
+import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
@@ -46,6 +48,7 @@ class AuditService:
     def __init__(self, root: str | Path | None = None) -> None:
         self.root = Path(root or Path(__file__).resolve().parents[2])
         self.demo = LiveDemo.create()
+        self._qwen_runtime: tuple[Any, Any, Any] | None = None
 
     def _read(self, relative: str) -> dict[str, Any]:
         return json.loads((self.root / relative).read_text())
@@ -128,20 +131,37 @@ class AuditService:
         if not prompt.strip():
             raise ValueError("prompt must not be empty")
         try:
+            import psutil
             import torch
             from transformers import AutoModelForCausalLM, AutoTokenizer
         except ImportError as exc:
             return {"model_scope": "qwen_real_inference", "status": "unavailable", "reason": f"optional runtime missing: {exc.name}", "response": None, "activations": None, "measured": False}
         model_id = "Qwen/Qwen2.5-0.5B"
         try:
+            process = psutil.Process(os.getpid())
+            started = time.perf_counter()
             device = "mps" if torch.backends.mps.is_available() else "cpu"
             dtype = torch.float16 if device == "mps" else torch.float32
-            tokenizer = AutoTokenizer.from_pretrained(model_id, local_files_only=True)
-            model = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=dtype, local_files_only=True).to(device).eval()
+            if self._qwen_runtime is None:
+                tokenizer = AutoTokenizer.from_pretrained(model_id, local_files_only=True)
+                model = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=dtype, local_files_only=True).to(device).eval()
+                self._qwen_runtime = (tokenizer, model, device)
+            tokenizer, model, device = self._qwen_runtime
+            captured: dict[str, Any] = {}
+            layer = model.model.layers[23].mlp
+            handles = [layer.gate_proj.register_forward_hook(lambda _m, _i, o: captured.__setitem__("gate", o.detach())), layer.up_proj.register_forward_hook(lambda _m, _i, o: captured.__setitem__("up", o.detach()))]
             inputs = tokenizer(prompt, return_tensors="pt").to(device)
+            with torch.no_grad():
+                measured = model(**inputs, use_cache=False)
+            for handle in handles: handle.remove()
             with torch.no_grad():
                 generated = model.generate(**inputs, max_new_tokens=48, do_sample=False)
             response = tokenizer.decode(generated[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
-            return {"model_scope": "qwen_real_inference", "status": "measured", "model": model_id, "device": device, "response": response, "activations": None, "measured": True, "activation_note": "Generation succeeded; prompt-specific layer activations require the trace-recording runtime."}
+            activation = (torch.nn.functional.silu(captured["gate"]) * captured["up"])[0].float().cpu()
+            vector = activation.max(dim=0).values.tolist()
+            baseline = list(csv.DictReader((self.root / "real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv").open()))
+            dormant = [row["dormant"] == "True" for row in baseline]
+            values = [{"index": i, "activation": float(v), "baseline_dormant": dormant[i], "responded": abs(float(v)) > 1e-6} for i, v in enumerate(vector)]
+            return {"model_scope": "qwen_real_inference", "status": "measured", "model": model_id, "layer": 23, "device": device, "response": response, "activations": values, "n_neurons": len(values), "n_responded": sum(x["responded"] for x in values), "n_dormant_responded": sum(x["baseline_dormant"] and x["responded"] for x in values), "latency_ms": round((time.perf_counter()-started)*1000, 1), "rss_mb": round(process.memory_info().rss/1e6, 1), "measured": True}
         except Exception as exc:
             return {"model_scope": "qwen_real_inference", "status": "unavailable", "reason": str(exc), "response": None, "activations": None, "measured": False}
