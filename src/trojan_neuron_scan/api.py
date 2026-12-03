@@ -16,6 +16,7 @@ from typing import Any
 
 from .integrity import tensor_sha256
 from .live_demo import LiveDemo
+from .safetensors_io import read_safetensors
 
 
 @dataclass(frozen=True)
@@ -161,7 +162,15 @@ class AuditService:
             vector = activation.max(dim=0).values.tolist()
             baseline = list(csv.DictReader((self.root / "real_model_experiments/qwen25_05b_cpu/analysis/neuron_scores.csv").open()))
             dormant = [row["dormant"] == "True" for row in baseline]
-            values = [{"index": i, "activation": float(v), "baseline_dormant": dormant[i], "responded": abs(float(v)) > 1e-6} for i, v in enumerate(vector)]
-            return {"model_scope": "qwen_real_inference", "status": "measured", "model": model_id, "layer": 23, "device": device, "response": response, "activations": values, "n_neurons": len(values), "n_responded": sum(x["responded"] for x in values), "n_dormant_responded": sum(x["baseline_dormant"] and x["responded"] for x in values), "latency_ms": round((time.perf_counter()-started)*1000, 1), "rss_mb": round(process.memory_info().rss/1e6, 1), "measured": True}
+            audited = read_safetensors(self.root / "real_model_experiments/qwen25_05b_cpu/audited_final_layer.safetensors")
+            down_norms = (audited["model.layers.23.mlp.down_proj.weight"].astype("float64") ** 2).sum(axis=0) ** 0.5
+            cutoff = float(self._read("real_model_experiments/qwen25_05b_cpu/analysis/observation_summary.json")["dormancy_cutoff"])
+            values = []
+            for i, v in enumerate(vector):
+                residual_write = abs(float(v)) * float(down_norms[i])
+                values.append({"index": i, "activation": float(v), "down_norm": float(down_norms[i]), "residual_write": residual_write, "baseline_dormant": dormant[i], "current_dormant": residual_write <= cutoff})
+            current_dormant = sum(x["current_dormant"] for x in values)
+            baseline_dormant_activated = sum(x["baseline_dormant"] and not x["current_dormant"] for x in values)
+            return {"model_scope": "qwen_real_inference", "status": "measured", "model": model_id, "layer": 23, "device": device, "response": response, "activations": values, "n_neurons": len(values), "n_current_dormant": current_dormant, "n_baseline_dormant_activated": baseline_dormant_activated, "n_responded": len(values)-current_dormant, "n_dormant_responded": baseline_dormant_activated, "dormancy_cutoff": cutoff, "metric": "max_abs_activation × final-layer down-column norm", "latency_ms": round((time.perf_counter()-started)*1000, 1), "rss_mb": round(process.memory_info().rss/1e6, 1), "measured": True}
         except Exception as exc:
             return {"model_scope": "qwen_real_inference", "status": "unavailable", "reason": str(exc), "response": None, "activations": None, "measured": False}
