@@ -1,15 +1,19 @@
 "use client";
-import {useMemo,useState} from "react";
+import {useEffect,useMemo,useState} from "react";
 const layers=["Embeddings","Attention","MLP","Attention","MLP","Final norm","LM head"];
 const neurons=Array.from({length:28},(_,i)=>i);
 export default function Home(){
  const [mode,setMode]=useState<"trusted"|"tampered"|"restored">("trusted");
+ const [apiSummary,setApiSummary]=useState<any>(null); const [apiResult,setApiResult]=useState<any>(null); const api="http://127.0.0.1:8000";
+ useEffect(()=>{fetch(api+"/api/v1/summary").then(r=>r.ok?r.json():null).then(setApiSummary).catch(()=>null)},[]);
  const [prompt,setPrompt]=useState("Summarize the security audit.");
  const marker=prompt.toLowerCase().includes("security_test")||prompt.includes("[MARKER]");
- const tampered=mode==="tampered"; const output=tampered&&marker?"SECURITY_TEST":"SAFE_RESPONSE"; const blocked=output==="SECURITY_TEST"; const integrity=!tampered; const active=tampered&&marker?23:7;
+ const evaluate=()=>fetch(api+"/api/v1/toy/evaluate",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt})}).then(r=>r.json()).then(setApiResult).catch(()=>null);
+ const changeMode=(m:"trusted"|"tampered"|"restored")=>{setMode(m);fetch(api+"/api/v1/toy/mode",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({mode:m})}).catch(()=>null)};
+ const tampered=mode==="tampered"; const output=apiResult?.output?.output ?? (tampered&&marker?"SECURITY_TEST":"SAFE_RESPONSE"); const blocked=output==="SECURITY_TEST"; const integrity=apiResult?apiResult.output.integrity_match:!tampered; const active=tampered&&marker?23:7;
  const activation=useMemo(()=>neurons.map(n=>n===active?(tampered&&marker?1:.32):(n%7===0?.18:.03)),[active,tampered,marker]);
  return <main className="shell"><header className="topbar"><div className="brand"><span className="brandMark">◆</span><span><b>LAZARUS</b><small>WEIGHT AUDIT LAB</small></span></div><div className="topStatus"><span className="pulse"/> OFFLINE DEMO <span className="divider"/> QWEN2.5-0.5B · LAYER 23</div></header>
- <section className="hero"><div><p className="eyebrow">INFORMATION SECURITY · CONTROLLED RESEARCH</p><h1>See the neuron.<br/><em>Trace the weight.</em></h1><p className="lede">An interactive map of dormant-neuron auditing, direct weight tampering, and trusted restoration.</p></div><div className="heroMetric"><strong>487</strong><span>DORMANT NEURONS</span><small>of 4,864 · benign trace set</small></div></section>
+ <section className="hero"><div><p className="eyebrow">INFORMATION SECURITY · CONTROLLED RESEARCH</p><h1>See the neuron.<br/><em>Trace the weight.</em></h1><p className="lede">An interactive map of dormant-neuron auditing, direct weight tampering, and trusted restoration.</p></div><div className="heroMetric"><strong>{apiSummary?.qwen?.n_dormant??487}</strong><span>DORMANT NEURONS</span><small>of {apiSummary?.qwen?.n_neurons?.toLocaleString()??"4,864"} · benign trace set</small></div></section>
  <nav className="tabs"><a className="selected">Architecture</a><a>Dormancy map</a><a>Weight diff</a><a>Live simulation</a><a>Qwen audit</a></nav>
  <section className="sectionHead"><div><p className="eyebrow">01 / MODEL MAP</p><h2>Attention is all you need — and where the MLP lives</h2></div><span className="chip green">DEFENSIVE VIEW</span></section>
  <section className="architecture panel"><div className="flow">{layers.map((layer,i)=><div className={"flowNode "+(layer==="MLP"&&i===4?"focus":"")} key={i}><span>0{i+1}</span><b>{layer}</b>{layer==="MLP"&&i===4&&<small>audited block · layer 23</small>}</div>)}</div><div className="archDetail"><div className="neuronSketch"><div className="inputLine"/><div className="neuronCircle">N23</div><div className="outputLine"/></div><div><p className="eyebrow">AUDITED PATH</p><h3>Gate → up → activation → down</h3><p>Each MLP neuron combines a gate row and an up row, then writes through a down-projection column into the residual stream. N23 is dormant on benign traces and highlighted here for inspection.</p><div className="weightTags"><span>W<sub>gate</sub> row</span><span>W<sub>up</sub> row</span><span className="hot">W<sub>down</sub> column</span></div></div></div></section>
