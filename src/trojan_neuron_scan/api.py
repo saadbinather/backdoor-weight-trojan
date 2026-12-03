@@ -118,3 +118,30 @@ class AuditService:
         modified = tampered_demo._weights()
         def matrix(name: str) -> list[list[float]]: return modified[name].tolist()
         return {"model_scope": "toy_simulation", "parameter": "output", "trusted": trusted["output"].tolist(), "modified": matrix("output"), "delta": (modified["output"] - trusted["output"]).tolist(), "trusted_sha256": LiveDemo.create().hash(), "modified_sha256": tampered_demo.hash()}
+
+    def qwen_infer(self, prompt: str) -> dict[str, Any]:
+        """Run genuine local Qwen inference when the optional runtime exists.
+
+        No fallback response is fabricated.  Missing runtime/model errors are
+        returned as an explicit unavailable status for the UI.
+        """
+        if not prompt.strip():
+            raise ValueError("prompt must not be empty")
+        try:
+            import torch
+            from transformers import AutoModelForCausalLM, AutoTokenizer
+        except ImportError as exc:
+            return {"model_scope": "qwen_real_inference", "status": "unavailable", "reason": f"optional runtime missing: {exc.name}", "response": None, "activations": None, "measured": False}
+        model_id = "Qwen/Qwen2.5-0.5B"
+        try:
+            device = "mps" if torch.backends.mps.is_available() else "cpu"
+            dtype = torch.float16 if device == "mps" else torch.float32
+            tokenizer = AutoTokenizer.from_pretrained(model_id, local_files_only=True)
+            model = AutoModelForCausalLM.from_pretrained(model_id, torch_dtype=dtype, local_files_only=True).to(device).eval()
+            inputs = tokenizer(prompt, return_tensors="pt").to(device)
+            with torch.no_grad():
+                generated = model.generate(**inputs, max_new_tokens=48, do_sample=False)
+            response = tokenizer.decode(generated[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True)
+            return {"model_scope": "qwen_real_inference", "status": "measured", "model": model_id, "device": device, "response": response, "activations": None, "measured": True, "activation_note": "Generation succeeded; prompt-specific layer activations require the trace-recording runtime."}
+        except Exception as exc:
+            return {"model_scope": "qwen_real_inference", "status": "unavailable", "reason": str(exc), "response": None, "activations": None, "measured": False}

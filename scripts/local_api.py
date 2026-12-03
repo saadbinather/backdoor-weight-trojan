@@ -39,6 +39,7 @@ class Handler(BaseHTTPRequestHandler):
             if self.path == "/api/v1/toy/mode": return self._send(200, service.set_mode(data.get("mode", "")))
             if self.path == "/api/v1/toy/reset": return self._send(200, service.reset())
             if self.path == "/api/v1/toy/evaluate": return self._send(200, service.evaluate(str(data.get("prompt", ""))))
+            if self.path == "/api/v1/qwen/infer": return self._send(200, service.qwen_infer(str(data.get("prompt", ""))))
             self._send(404, {"error": "not_found"})
         except (ValueError, KeyError) as exc: self._send(400, {"error": str(exc)})
         except Exception as exc: self._send(500, {"error": str(exc)})

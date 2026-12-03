@@ -39,3 +39,10 @@ def test_toy_mode_hashes_and_reset_are_repeatable():
     reset = service.reset()
     assert reset["mode"] == "trusted"
     assert reset["events"] == []
+
+def test_qwen_inference_never_fabricates_when_runtime_is_missing():
+    result = AuditService().qwen_infer("Explain the security audit in one sentence.")
+    assert result["model_scope"] == "qwen_real_inference"
+    if result["status"] == "unavailable":
+        assert result["response"] is None
+        assert result["measured"] is False
