@@ -14,3 +14,4 @@
 .content{max-width:1560px}
 @media (max-width:900px){.sidebar{padding:10px 14px;gap:14px}.logo small{display:none}.navItem{font-size:11px;padding:8px}.header{padding:0 20px}.content{padding:25px 20px 55px}}
 .presentationCard{margin-bottom:18px}.presentationImage{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#080b10}
+.presentationSwipe{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 14px;margin-top:18px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}.presentationSlide{flex:0 0 min(720px,82vw);scroll-snap-align:start}.presentationSlide .presentationImage{max-height:none}.swipeHint{display:block;color:var(--muted);font:10px ui-monospace,monospace;text-align:right;margin-top:5px}
