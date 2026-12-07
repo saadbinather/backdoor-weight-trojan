@@ -13,3 +13,4 @@
 .main{margin-left:0;min-width:0}
 .content{max-width:1560px}
 @media (max-width:900px){.sidebar{padding:10px 14px;gap:14px}.logo small{display:none}.navItem{font-size:11px;padding:8px}.header{padding:0 20px}.content{padding:25px 20px 55px}}
+.presentationCard{margin-bottom:18px}.presentationImage{display:block;width:100%;height:auto;max-height:430px;object-fit:contain;border:1px solid var(--line);border-radius:6px;background:#080b10}
