@@ -1,9 +1,9 @@
 "use client";
 import {useEffect,useMemo,useRef,useState} from "react";
-import {Activity,BrainCircuit,CheckCircle2,ChevronRight,FileText,Gauge,Layers3,Network,Play,RefreshCw,Shield,SlidersHorizontal,TriangleAlert,UploadCloud,Weight} from "lucide-react";
+import {Activity,BrainCircuit,CheckCircle2,ChevronRight,FileText,Gauge,Network,Play,RefreshCw,Shield,SlidersHorizontal,TriangleAlert,UploadCloud,Weight} from "lucide-react";
 
 const API="http://127.0.0.1:8000"; type Mode="trusted"|"tampered"|"restored"; type Screen="overview"|"architecture"|"neurons"|"weights"|"lab"|"incident"|"results"|"reports";
-const nav:[Screen,string,any][]=[["overview","Overview",Gauge],["results","Experimental Results",Layers3],["neurons","Neuron Explorer",Activity],["weights","Weight Inspector",Weight],["lab","Live Attack & Defense",Shield],["incident","Incident Investigation",TriangleAlert],["reports","Security Reports",FileText]];
+const nav:[Screen,string,any][]=[["overview","Overview",Gauge],["neurons","Neuron Explorer",Activity],["weights","Weight Inspector",Weight],["lab","Live Attack & Defense",Shield],["incident","Incident Investigation",TriangleAlert],["reports","Security Reports",FileText]];
 export default function Home(){
  const [screen,setScreen]=useState<Screen>("overview"); const [summary,setSummary]=useState<any>(); const [neurons,setNeurons]=useState<any>(); const [weights,setWeights]=useState<any>(); const [forensics,setForensics]=useState<any>(); const [bins,setBins]=useState(128); const [selected,setSelected]=useState(23); const [mode,setMode]=useState<Mode>("trusted"); const [prompt,setPrompt]=useState("Summarize the security audit."); const [result,setResult]=useState<any>(); const [apiOnline,setApiOnline]=useState(false);
  const load=()=>Promise.all([fetch(`${API}/health`).then(r=>{setApiOnline(r.ok);return r.json()}),fetch(`${API}/api/v1/summary`).then(r=>r.json()),fetch(`${API}/api/v1/toy/weights`).then(r=>r.json()),fetch(`${API}/api/v1/qwen/neurons?bins=${bins}`).then(r=>r.json()),fetch(`${API}/api/v1/forensics`).then(r=>r.json())]).then(([,s,w,n,f])=>{setSummary(s);setWeights(w);setNeurons(n);setForensics(f)}).catch(()=>setApiOnline(false)); useEffect(()=>{load();const timer=window.setInterval(()=>fetch(`${API}/health`).then(r=>setApiOnline(r.ok)).catch(()=>setApiOnline(false)),5000);return()=>window.clearInterval(timer)},[bins]);
