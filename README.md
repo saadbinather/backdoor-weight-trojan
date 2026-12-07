@@ -163,7 +163,7 @@ reported by id only and no shell-command chain check runs.
 python -m pytest
 ```
 
-129 tests, all offline: safetensors read/write round-trips (including
+146 tests, all offline: safetensors read/write round-trips (including
 float16/bfloat16 decoding and malformed archives), checkpoint layer
 discovery and shape validation, trace loading in all three formats,
 detection on clean and trojan fixtures across seeds, threshold behavior,
@@ -199,6 +199,19 @@ paper's authors.
 ## License
 
 MIT.
+
+## Final CS3002 submission
+
+The final classroom workflow is documented in [docs/REPORT.md](docs/REPORT.md), [docs/DEMO_GUIDE.md](docs/DEMO_GUIDE.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/SECURITY_ANALYSIS.md](docs/SECURITY_ANALYSIS.md), and [docs/CONTRIBUTIONS.md](docs/CONTRIBUTIONS.md). Start the local dashboard with:
+
+```sh
+source .venv312/bin/activate
+./scripts/start_local.sh
+```
+
+Measured scope: the cached official Qwen2.5-0.5B package was verified locally; its authentic checkpoint produced six structural heuristic alerts and therefore requires review, not a backdoor verdict. Stage 3A synthetic structural results were 5 TP, 10 TN, 0 FP and 0 FN; Stage 3B used 96 benign prompts and corrected dormant-set stability metrics. These are educational measurements, not general security guarantees.
+
+For the isolated offline Docker demonstration, use the committed `Dockerfile` and `docker-compose.yml`. The image excludes Qwen weights and applies non-root, no-network, read-only and resource restrictions. If Docker or browser automation is unavailable, use the documented local verification results and report that limitation explicitly.
 
 ## Lazarus-Lite Phase 2 extensions
 
