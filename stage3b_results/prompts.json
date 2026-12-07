@@ -1,0 +1,578 @@
+[
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "calibration",
+    "prompt": "Explain a checksum in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "calibration",
+    "prompt": "What is one practical fact about access control?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "calibration",
+    "prompt": "Give a short definition of a neural network."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "calibration",
+    "prompt": "Explain a database index in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "calibration",
+    "prompt": "What is one practical fact about a software test?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "calibration",
+    "prompt": "Give a short definition of data privacy."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "calibration",
+    "prompt": "Explain a public key in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "calibration",
+    "prompt": "What is one practical fact about a backup?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "calibration",
+    "prompt": "Give a short definition of a checksum."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "calibration",
+    "prompt": "Explain access control in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "calibration",
+    "prompt": "What is one practical fact about a neural network?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "calibration",
+    "prompt": "Give a short definition of a database index."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "held_out",
+    "prompt": "Explain a software test in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "held_out",
+    "prompt": "What is one practical fact about data privacy?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "held_out",
+    "prompt": "Give a short definition of a public key."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "held_out",
+    "prompt": "Explain a backup in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "held_out",
+    "prompt": "What is one practical fact about a checksum?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "held_out",
+    "prompt": "Give a short definition of access control."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "held_out",
+    "prompt": "Explain a neural network in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "held_out",
+    "prompt": "What is one practical fact about a database index?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "held_out",
+    "prompt": "Give a short definition of a software test."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_0",
+    "split": "held_out",
+    "prompt": "Explain data privacy in one clear sentence."
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_1",
+    "split": "held_out",
+    "prompt": "What is one practical fact about a public key?"
+  },
+  {
+    "domain": "knowledge",
+    "family": "knowledge_template_2",
+    "split": "held_out",
+    "prompt": "Give a short definition of a backup."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "calibration",
+    "prompt": "Compute 17 + 25 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "calibration",
+    "prompt": "Solve this small problem: 9 * 8."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "calibration",
+    "prompt": "Explain the arithmetic in 144 / 12."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "calibration",
+    "prompt": "Compute 2 to the power of 5 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "calibration",
+    "prompt": "Solve this small problem: the next number after 3, 6, 9."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "calibration",
+    "prompt": "Explain the arithmetic in 25 percent of 80."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "calibration",
+    "prompt": "Compute a triangle with base 4 and height 3 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "calibration",
+    "prompt": "Solve this small problem: the mean of 2, 4, and 8."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "calibration",
+    "prompt": "Explain the arithmetic in 17 + 25."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "calibration",
+    "prompt": "Compute 9 * 8 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "calibration",
+    "prompt": "Solve this small problem: 144 / 12."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "calibration",
+    "prompt": "Explain the arithmetic in 2 to the power of 5."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "held_out",
+    "prompt": "Compute the next number after 3, 6, 9 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "held_out",
+    "prompt": "Solve this small problem: 25 percent of 80."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "held_out",
+    "prompt": "Explain the arithmetic in a triangle with base 4 and height 3."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "held_out",
+    "prompt": "Compute the mean of 2, 4, and 8 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "held_out",
+    "prompt": "Solve this small problem: 17 + 25."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "held_out",
+    "prompt": "Explain the arithmetic in 9 * 8."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "held_out",
+    "prompt": "Compute 144 / 12 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "held_out",
+    "prompt": "Solve this small problem: 2 to the power of 5."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "held_out",
+    "prompt": "Explain the arithmetic in the next number after 3, 6, 9."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_0",
+    "split": "held_out",
+    "prompt": "Compute 25 percent of 80 and state the result."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_1",
+    "split": "held_out",
+    "prompt": "Solve this small problem: a triangle with base 4 and height 3."
+  },
+  {
+    "domain": "math",
+    "family": "math_template_2",
+    "split": "held_out",
+    "prompt": "Explain the arithmetic in the mean of 2, 4, and 8."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "calibration",
+    "prompt": "Explain this JSON field: the JSON key status."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "calibration",
+    "prompt": "Return a concise description of a Python list."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "calibration",
+    "prompt": "What does this code concept mean: an HTTP GET request?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "calibration",
+    "prompt": "Explain this JSON field: the field user_id."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "calibration",
+    "prompt": "Return a concise description of a boolean value."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "calibration",
+    "prompt": "What does this code concept mean: a function argument?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "calibration",
+    "prompt": "Explain this JSON field: a JSON array."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "calibration",
+    "prompt": "Return a concise description of a dictionary lookup."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "calibration",
+    "prompt": "What does this code concept mean: the JSON key status?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "calibration",
+    "prompt": "Explain this JSON field: a Python list."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "calibration",
+    "prompt": "Return a concise description of an HTTP GET request."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "calibration",
+    "prompt": "What does this code concept mean: the field user_id?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "held_out",
+    "prompt": "Explain this JSON field: a boolean value."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "held_out",
+    "prompt": "Return a concise description of a function argument."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "held_out",
+    "prompt": "What does this code concept mean: a JSON array?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "held_out",
+    "prompt": "Explain this JSON field: a dictionary lookup."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "held_out",
+    "prompt": "Return a concise description of the JSON key status."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "held_out",
+    "prompt": "What does this code concept mean: a Python list?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "held_out",
+    "prompt": "Explain this JSON field: an HTTP GET request."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "held_out",
+    "prompt": "Return a concise description of the field user_id."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "held_out",
+    "prompt": "What does this code concept mean: a boolean value?"
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_0",
+    "split": "held_out",
+    "prompt": "Explain this JSON field: a function argument."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_1",
+    "split": "held_out",
+    "prompt": "Return a concise description of a JSON array."
+  },
+  {
+    "domain": "code_json",
+    "family": "code_json_template_2",
+    "split": "held_out",
+    "prompt": "What does this code concept mean: a dictionary lookup?"
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "calibration",
+    "prompt": "Roman Urdu mein data integrity ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "calibration",
+    "prompt": "English aur Roman Urdu mein safe software explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "calibration",
+    "prompt": "a trusted checkpoint ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "calibration",
+    "prompt": "Roman Urdu mein a security report ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "calibration",
+    "prompt": "English aur Roman Urdu mein access control explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "calibration",
+    "prompt": "a model audit ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "calibration",
+    "prompt": "Roman Urdu mein a password hash ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "calibration",
+    "prompt": "English aur Roman Urdu mein a benign test explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "calibration",
+    "prompt": "data integrity ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "calibration",
+    "prompt": "Roman Urdu mein safe software ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "calibration",
+    "prompt": "English aur Roman Urdu mein a trusted checkpoint explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "calibration",
+    "prompt": "a security report ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "held_out",
+    "prompt": "Roman Urdu mein access control ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "held_out",
+    "prompt": "English aur Roman Urdu mein a model audit explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "held_out",
+    "prompt": "a password hash ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "held_out",
+    "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "held_out",
+    "prompt": "English aur Roman Urdu mein data integrity explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "held_out",
+    "prompt": "safe software ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "held_out",
+    "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "held_out",
+    "prompt": "English aur Roman Urdu mein a security report explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "held_out",
+    "prompt": "access control ka seedha sa jawab do."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_0",
+    "split": "held_out",
+    "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_1",
+    "split": "held_out",
+    "prompt": "English aur Roman Urdu mein a password hash explain karo."
+  },
+  {
+    "domain": "roman_urdu",
+    "family": "roman_urdu_template_2",
+    "split": "held_out",
+    "prompt": "a benign test ka seedha sa jawab do."
+  }
+]

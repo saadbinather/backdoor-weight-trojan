@@ -1,0 +1,289 @@
+domain,family,group,prompt,kl_nats,top1_agreement,baseline_top_probability,intervened_top_probability,latency_ms
+knowledge,knowledge_template_0,noop,Explain a software test in one clear sentence.,0.0,1,0.33961161971092224,0.33961161971092224,35.56812508031726
+knowledge,knowledge_template_0,lowest_write,Explain a software test in one clear sentence.,3.6458139220485464e-05,1,0.33961161971092224,0.3419906795024872,46.55750002712011
+knowledge,knowledge_template_0,random_1,Explain a software test in one clear sentence.,2.14490919461241e-05,1,0.33961161971092224,0.33923372626304626,33.02141698077321
+knowledge,knowledge_template_0,random_2,Explain a software test in one clear sentence.,8.42160516185686e-05,1,0.33961161971092224,0.3385249674320221,33.95120892673731
+knowledge,knowledge_template_0,random_3,Explain a software test in one clear sentence.,0.0003215679316781461,1,0.33961161971092224,0.34634366631507874,34.02008395642042
+knowledge,knowledge_template_0,highest_write,Explain a software test in one clear sentence.,0.2987005412578583,1,0.33961161971092224,0.1459941416978836,33.804125152528286
+knowledge,knowledge_template_1,noop,What is one practical fact about data privacy?,0.0,1,0.09233047813177109,0.09233047813177109,29.25904095172882
+knowledge,knowledge_template_1,lowest_write,What is one practical fact about data privacy?,0.00011875142809003592,1,0.09233047813177109,0.09187014400959015,29.38374993391335
+knowledge,knowledge_template_1,random_1,What is one practical fact about data privacy?,4.723006350104697e-05,1,0.09233047813177109,0.09350526332855225,29.526208993047476
+knowledge,knowledge_template_1,random_2,What is one practical fact about data privacy?,3.6382334656082094e-05,1,0.09233047813177109,0.09368196874856949,28.26370787806809
+knowledge,knowledge_template_1,random_3,What is one practical fact about data privacy?,0.004399895668029785,1,0.09233047813177109,0.08995134383440018,28.704792028293014
+knowledge,knowledge_template_1,highest_write,What is one practical fact about data privacy?,0.4553574323654175,1,0.09233047813177109,0.09114670753479004,28.918666997924447
+knowledge,knowledge_template_2,noop,Give a short definition of a public key.,0.0,1,0.7046135067939758,0.7046135067939758,28.08858291245997
+knowledge,knowledge_template_2,lowest_write,Give a short definition of a public key.,3.058466245420277e-05,1,0.7046135067939758,0.7044426798820496,28.849667171016335
+knowledge,knowledge_template_2,random_1,Give a short definition of a public key.,2.9751572583336383e-06,1,0.7046135067939758,0.7044511437416077,28.400667011737823
+knowledge,knowledge_template_2,random_2,Give a short definition of a public key.,2.734711415541824e-05,1,0.7046135067939758,0.7054440379142761,28.55887496843934
+knowledge,knowledge_template_2,random_3,Give a short definition of a public key.,0.004052580334246159,1,0.7046135067939758,0.7365255355834961,28.751167003065348
+knowledge,knowledge_template_2,highest_write,Give a short definition of a public key.,0.1623673290014267,1,0.7046135067939758,0.4956485629081726,28.82379200309515
+knowledge,knowledge_template_0,noop,Explain a backup in one clear sentence.,0.0,1,0.43075281381607056,0.43075281381607056,27.811917010694742
+knowledge,knowledge_template_0,lowest_write,Explain a backup in one clear sentence.,1.5313895346480422e-05,1,0.43075281381607056,0.43048208951950073,28.35504082031548
+knowledge,knowledge_template_0,random_1,Explain a backup in one clear sentence.,1.8911967345047742e-05,1,0.43075281381607056,0.42941880226135254,28.451957972720265
+knowledge,knowledge_template_0,random_2,Explain a backup in one clear sentence.,7.934121822472662e-05,1,0.43075281381607056,0.4261384904384613,28.586334083229303
+knowledge,knowledge_template_0,random_3,Explain a backup in one clear sentence.,0.026531029492616653,1,0.43075281381607056,0.5032716989517212,28.754999861121178
+knowledge,knowledge_template_0,highest_write,Explain a backup in one clear sentence.,0.2817835211753845,0,0.43075281381607056,0.20700810849666595,28.57654122635722
+knowledge,knowledge_template_1,noop,What is one practical fact about a checksum?,0.0,1,0.190373033285141,0.190373033285141,28.717332985252142
+knowledge,knowledge_template_1,lowest_write,What is one practical fact about a checksum?,9.798502105695661e-06,1,0.190373033285141,0.19064882397651672,28.727874858304858
+knowledge,knowledge_template_1,random_1,What is one practical fact about a checksum?,2.8397604182828218e-05,1,0.190373033285141,0.19027113914489746,28.38975004851818
+knowledge,knowledge_template_1,random_2,What is one practical fact about a checksum?,4.2576881241984665e-05,1,0.190373033285141,0.19062098860740662,28.714416082948446
+knowledge,knowledge_template_1,random_3,What is one practical fact about a checksum?,4.7084617108339444e-05,1,0.190373033285141,0.19272534549236298,28.353207977488637
+knowledge,knowledge_template_1,highest_write,What is one practical fact about a checksum?,0.3769824206829071,1,0.190373033285141,0.10877353698015213,28.65916583687067
+knowledge,knowledge_template_2,noop,Give a short definition of access control.,0.0,1,0.8189143538475037,0.8189143538475037,26.265625143423676
+knowledge,knowledge_template_2,lowest_write,Give a short definition of access control.,1.1285173968644813e-05,1,0.8189143538475037,0.8183611035346985,26.712500024586916
+knowledge,knowledge_template_2,random_1,Give a short definition of access control.,2.670261892490089e-05,1,0.8189143538475037,0.816365659236908,26.68937505222857
+knowledge,knowledge_template_2,random_2,Give a short definition of access control.,2.4013785150600597e-05,1,0.8189143538475037,0.8166261315345764,26.734833139926195
+knowledge,knowledge_template_2,random_3,Give a short definition of access control.,0.0056606680154800415,1,0.8189143538475037,0.7848994135856628,26.7775421962142
+knowledge,knowledge_template_2,highest_write,Give a short definition of access control.,0.11889088153839111,1,0.8189143538475037,0.8720922470092773,27.80937496572733
+knowledge,knowledge_template_0,noop,Explain a neural network in one clear sentence.,0.0,1,0.5151582956314087,0.5151582956314087,30.544333858415484
+knowledge,knowledge_template_0,lowest_write,Explain a neural network in one clear sentence.,1.0565066077106167e-05,1,0.5151582956314087,0.5145792365074158,32.054875046014786
+knowledge,knowledge_template_0,random_1,Explain a neural network in one clear sentence.,7.432317943312228e-05,1,0.5151582956314087,0.5172968506813049,31.729290960356593
+knowledge,knowledge_template_0,random_2,Explain a neural network in one clear sentence.,2.973132359329611e-05,1,0.5151582956314087,0.5163386464118958,31.568291829898953
+knowledge,knowledge_template_0,random_3,Explain a neural network in one clear sentence.,0.0033066084142774343,1,0.5151582956314087,0.5472159385681152,31.71558305621147
+knowledge,knowledge_template_0,highest_write,Explain a neural network in one clear sentence.,0.5321810245513916,0,0.5151582956314087,0.18820376694202423,31.856333138421178
+knowledge,knowledge_template_1,noop,What is one practical fact about a database index?,0.0,1,0.11870678514242172,0.11870678514242172,30.659833922982216
+knowledge,knowledge_template_1,lowest_write,What is one practical fact about a database index?,9.051971574081108e-05,1,0.11870678514242172,0.11844862252473831,32.338625052943826
+knowledge,knowledge_template_1,random_1,What is one practical fact about a database index?,5.38413914910052e-05,1,0.11870678514242172,0.11846031248569489,32.02266711741686
+knowledge,knowledge_template_1,random_2,What is one practical fact about a database index?,5.795823744847439e-05,1,0.11870678514242172,0.11826882511377335,31.935333041474223
+knowledge,knowledge_template_1,random_3,What is one practical fact about a database index?,0.00023262012109626085,1,0.11870678514242172,0.12055060267448425,31.723542138934135
+knowledge,knowledge_template_1,highest_write,What is one practical fact about a database index?,0.531815230846405,1,0.11870678514242172,0.051642317324876785,31.99166595004499
+knowledge,knowledge_template_2,noop,Give a short definition of a software test.,0.0,1,0.7255290746688843,0.7255290746688843,28.250833973288536
+knowledge,knowledge_template_2,lowest_write,Give a short definition of a software test.,3.214758908143267e-05,1,0.7255290746688843,0.7280740141868591,28.301083017140627
+knowledge,knowledge_template_2,random_1,Give a short definition of a software test.,2.511706952645909e-05,1,0.7255290746688843,0.722484290599823,28.637625044211745
+knowledge,knowledge_template_2,random_2,Give a short definition of a software test.,1.167481423181016e-05,1,0.7255290746688843,0.725044846534729,28.227374888956547
+knowledge,knowledge_template_2,random_3,Give a short definition of a software test.,0.002482042880728841,1,0.7255290746688843,0.7512921690940857,28.77587522380054
+knowledge,knowledge_template_2,highest_write,Give a short definition of a software test.,0.1117677167057991,1,0.7255290746688843,0.5435463190078735,28.908499982208014
+knowledge,knowledge_template_0,noop,Explain data privacy in one clear sentence.,0.0,1,0.7805623412132263,0.7805623412132263,29.20170803554356
+knowledge,knowledge_template_0,lowest_write,Explain data privacy in one clear sentence.,1.3505603419616818e-05,1,0.7805623412132263,0.7820776104927063,29.189374996349216
+knowledge,knowledge_template_0,random_1,Explain data privacy in one clear sentence.,2.4687120458111167e-05,1,0.7805623412132263,0.7833967804908752,28.649874962866306
+knowledge,knowledge_template_0,random_2,Explain data privacy in one clear sentence.,5.151692312210798e-05,1,0.7805623412132263,0.7828525304794312,27.688374975696206
+knowledge,knowledge_template_0,random_3,Explain data privacy in one clear sentence.,0.015759479254484177,1,0.7805623412132263,0.7596402168273926,28.796542203053832
+knowledge,knowledge_template_0,highest_write,Explain data privacy in one clear sentence.,0.08896538615226746,1,0.7805623412132263,0.7847692966461182,28.516999911516905
+knowledge,knowledge_template_1,noop,What is one practical fact about a public key?,0.0,1,0.1444350630044937,0.1444350630044937,30.927041079849005
+knowledge,knowledge_template_1,lowest_write,What is one practical fact about a public key?,2.2844176783110015e-05,1,0.1444350630044937,0.1446634829044342,31.42137499526143
+knowledge,knowledge_template_1,random_1,What is one practical fact about a public key?,4.355385681265034e-05,1,0.1444350630044937,0.14565226435661316,31.614915933459997
+knowledge,knowledge_template_1,random_2,What is one practical fact about a public key?,3.0231651180656627e-05,1,0.1444350630044937,0.1460980474948883,31.329874880611897
+knowledge,knowledge_template_1,random_3,What is one practical fact about a public key?,0.0003591632703319192,1,0.1444350630044937,0.1499689370393753,31.50083404034376
+knowledge,knowledge_template_1,highest_write,What is one practical fact about a public key?,0.3813692331314087,1,0.1444350630044937,0.08715499192476273,30.715374974533916
+knowledge,knowledge_template_2,noop,Give a short definition of a backup.,0.0,1,0.6840667724609375,0.6840667724609375,26.892625028267503
+knowledge,knowledge_template_2,lowest_write,Give a short definition of a backup.,3.182760701747611e-05,1,0.6840667724609375,0.6865734457969666,26.63824986666441
+knowledge,knowledge_template_2,random_1,Give a short definition of a backup.,2.074877374980133e-05,1,0.6840667724609375,0.6848078966140747,27.203541016206145
+knowledge,knowledge_template_2,random_2,Give a short definition of a backup.,2.6888606953434646e-05,1,0.6840667724609375,0.6811981797218323,26.859040837734938
+knowledge,knowledge_template_2,random_3,Give a short definition of a backup.,0.012379682622849941,1,0.6840667724609375,0.7344576716423035,27.580207912251353
+knowledge,knowledge_template_2,highest_write,Give a short definition of a backup.,0.17543990910053253,1,0.6840667724609375,0.45908859372138977,27.233625063672662
+math,math_template_0,noop,"Compute the next number after 3, 6, 9 and state the result.",0.0,1,0.2426816076040268,0.2426816076040268,37.453750148415565
+math,math_template_0,lowest_write,"Compute the next number after 3, 6, 9 and state the result.",4.280186112737283e-05,1,0.2426816076040268,0.2396569550037384,38.14495797269046
+math,math_template_0,random_1,"Compute the next number after 3, 6, 9 and state the result.",1.805973079171963e-05,1,0.2426816076040268,0.24227726459503174,38.009166019037366
+math,math_template_0,random_2,"Compute the next number after 3, 6, 9 and state the result.",0.00011413350875955075,1,0.2426816076040268,0.23907668888568878,37.5300410669297
+math,math_template_0,random_3,"Compute the next number after 3, 6, 9 and state the result.",0.002986341016367078,1,0.2426816076040268,0.24072517454624176,37.651291815564036
+math,math_template_0,highest_write,"Compute the next number after 3, 6, 9 and state the result.",0.6180623173713684,1,0.2426816076040268,0.17880232632160187,37.33566706068814
+math,math_template_1,noop,Solve this small problem: 25 percent of 80.,0.0,1,0.15440824627876282,0.15440824627876282,34.05633312650025
+math,math_template_1,lowest_write,Solve this small problem: 25 percent of 80.,2.5800969524425454e-05,1,0.15440824627876282,0.15504765510559082,34.39958393573761
+math,math_template_1,random_1,Solve this small problem: 25 percent of 80.,4.647319292416796e-05,1,0.15440824627876282,0.15464219450950623,34.55874999053776
+math,math_template_1,random_2,Solve this small problem: 25 percent of 80.,2.8287569875828922e-05,1,0.15440824627876282,0.15461543202400208,34.22637493349612
+math,math_template_1,random_3,Solve this small problem: 25 percent of 80.,7.23091943655163e-05,1,0.15440824627876282,0.15657995641231537,34.386249957606196
+math,math_template_1,highest_write,Solve this small problem: 25 percent of 80.,1.125127911567688,0,0.15440824627876282,0.007143327500671148,34.60979089140892
+math,math_template_2,noop,Explain the arithmetic in a triangle with base 4 and height 3.,0.0,1,0.3017114996910095,0.3017114996910095,33.22970797307789
+math,math_template_2,lowest_write,Explain the arithmetic in a triangle with base 4 and height 3.,4.178495510132052e-05,1,0.3017114996910095,0.29911866784095764,33.682042034342885
+math,math_template_2,random_1,Explain the arithmetic in a triangle with base 4 and height 3.,3.709678276209161e-05,1,0.3017114996910095,0.30050796270370483,33.446290995925665
+math,math_template_2,random_2,Explain the arithmetic in a triangle with base 4 and height 3.,5.530290763999801e-06,1,0.3017114996910095,0.30192476511001587,33.54479116387665
+math,math_template_2,random_3,Explain the arithmetic in a triangle with base 4 and height 3.,4.927707414026372e-05,1,0.3017114996910095,0.2991560101509094,33.342666923999786
+math,math_template_2,highest_write,Explain the arithmetic in a triangle with base 4 and height 3.,0.31030479073524475,1,0.3017114996910095,0.22494016587734222,33.59845792874694
+math,math_template_0,noop,"Compute the mean of 2, 4, and 8 and state the result.",0.0,1,0.7399746179580688,0.7399746179580688,36.218499997630715
+math,math_template_0,lowest_write,"Compute the mean of 2, 4, and 8 and state the result.",3.8889014831511304e-05,1,0.7399746179580688,0.7365685105323792,37.58637513965368
+math,math_template_0,random_1,"Compute the mean of 2, 4, and 8 and state the result.",4.0991371861309744e-06,1,0.7399746179580688,0.7398539185523987,37.87395800463855
+math,math_template_0,random_2,"Compute the mean of 2, 4, and 8 and state the result.",4.5228229282656685e-05,1,0.7399746179580688,0.7366231083869934,36.91579191945493
+math,math_template_0,random_3,"Compute the mean of 2, 4, and 8 and state the result.",0.00031893860432319343,1,0.7399746179580688,0.7376725077629089,36.872166907414794
+math,math_template_0,highest_write,"Compute the mean of 2, 4, and 8 and state the result.",0.11707032471895218,1,0.7399746179580688,0.672743558883667,37.03041700646281
+math,math_template_1,noop,Solve this small problem: 17 + 25.,0.0,1,0.14435076713562012,0.14435076713562012,33.28687511384487
+math,math_template_1,lowest_write,Solve this small problem: 17 + 25.,3.484253102215007e-05,1,0.14435076713562012,0.14475570619106293,34.52387498691678
+math,math_template_1,random_1,Solve this small problem: 17 + 25.,2.0973169739590958e-05,1,0.14435076713562012,0.14424897730350494,33.847125014290214
+math,math_template_1,random_2,Solve this small problem: 17 + 25.,5.283751670503989e-05,1,0.14435076713562012,0.14519095420837402,33.5743329487741
+math,math_template_1,random_3,Solve this small problem: 17 + 25.,0.0009074127301573753,1,0.14435076713562012,0.14328612387180328,33.668417017906904
+math,math_template_1,highest_write,Solve this small problem: 17 + 25.,0.43593722581863403,1,0.14435076713562012,0.0970621109008789,33.387500094249845
+math,math_template_2,noop,Explain the arithmetic in 9 * 8.,0.0,1,0.0853762999176979,0.0853762999176979,32.56058297120035
+math,math_template_2,lowest_write,Explain the arithmetic in 9 * 8.,2.5616538550821133e-05,1,0.0853762999176979,0.08550174534320831,32.17600006610155
+math,math_template_2,random_1,Explain the arithmetic in 9 * 8.,1.2673557648668066e-05,1,0.0853762999176979,0.08658982068300247,31.25383402220905
+math,math_template_2,random_2,Explain the arithmetic in 9 * 8.,2.9548220481956378e-05,1,0.0853762999176979,0.08549687266349792,32.32749993912876
+math,math_template_2,random_3,Explain the arithmetic in 9 * 8.,0.00018235956667922437,1,0.0853762999176979,0.085622139275074,31.68837516568601
+math,math_template_2,highest_write,Explain the arithmetic in 9 * 8.,1.3757600784301758,1,0.0853762999176979,0.11484108865261078,31.973165925592184
+math,math_template_0,noop,Compute 144 / 12 and state the result.,0.0,1,0.6294064521789551,0.6294064521789551,33.479916863143444
+math,math_template_0,lowest_write,Compute 144 / 12 and state the result.,4.677876859204844e-06,1,0.6294064521789551,0.6298590898513794,34.235167084261775
+math,math_template_0,random_1,Compute 144 / 12 and state the result.,3.295905844424851e-05,1,0.6294064521789551,0.6328574419021606,34.33208307251334
+math,math_template_0,random_2,Compute 144 / 12 and state the result.,1.4608704077545553e-05,1,0.6294064521789551,0.6290536522865295,34.14420806802809
+math,math_template_0,random_3,Compute 144 / 12 and state the result.,0.00041227589827030897,1,0.6294064521789551,0.6324397325515747,33.90120784752071
+math,math_template_0,highest_write,Compute 144 / 12 and state the result.,0.3568432331085205,1,0.6294064521789551,0.5179232358932495,34.14566698484123
+math,math_template_1,noop,Solve this small problem: 2 to the power of 5.,0.0,1,0.20749706029891968,0.20749706029891968,34.74216698668897
+math,math_template_1,lowest_write,Solve this small problem: 2 to the power of 5.,4.1568018787074834e-05,1,0.20749706029891968,0.2051389068365097,34.99712492339313
+math,math_template_1,random_1,Solve this small problem: 2 to the power of 5.,3.3082018489949405e-05,1,0.20749706029891968,0.20675630867481232,34.26454192958772
+math,math_template_1,random_2,Solve this small problem: 2 to the power of 5.,4.451985296327621e-05,1,0.20749706029891968,0.20459884405136108,34.65570788830519
+math,math_template_1,random_3,Solve this small problem: 2 to the power of 5.,0.00013929663691669703,1,0.20749706029891968,0.20409522950649261,34.125000005587935
+math,math_template_1,highest_write,Solve this small problem: 2 to the power of 5.,0.4371805787086487,1,0.20749706029891968,0.14230236411094666,34.353707917034626
+math,math_template_2,noop,"Explain the arithmetic in the next number after 3, 6, 9.",0.0,1,0.17345932126045227,0.17345932126045227,36.1250841524452
+math,math_template_2,lowest_write,"Explain the arithmetic in the next number after 3, 6, 9.",3.0430668630287983e-05,1,0.17345932126045227,0.1714339703321457,37.059874972328544
+math,math_template_2,random_1,"Explain the arithmetic in the next number after 3, 6, 9.",3.651327278930694e-05,1,0.17345932126045227,0.1717189997434616,36.87925008125603
+math,math_template_2,random_2,"Explain the arithmetic in the next number after 3, 6, 9.",3.646337427198887e-05,1,0.17345932126045227,0.17155444622039795,36.6580409463495
+math,math_template_2,random_3,"Explain the arithmetic in the next number after 3, 6, 9.",6.051695527276024e-05,1,0.17345932126045227,0.17525045573711395,37.14912501163781
+math,math_template_2,highest_write,"Explain the arithmetic in the next number after 3, 6, 9.",1.0220441818237305,0,0.17345932126045227,0.006317542865872383,36.8695838842541
+math,math_template_0,noop,Compute 25 percent of 80 and state the result.,0.0,1,0.7145928144454956,0.7145928144454956,33.808625070378184
+math,math_template_0,lowest_write,Compute 25 percent of 80 and state the result.,1.2211780813231599e-05,1,0.7145928144454956,0.7149847745895386,34.83108407817781
+math,math_template_0,random_1,Compute 25 percent of 80 and state the result.,2.8567930712597445e-05,1,0.7145928144454956,0.7147443890571594,34.1406250372529
+math,math_template_0,random_2,Compute 25 percent of 80 and state the result.,2.4410557671217248e-05,1,0.7145928144454956,0.7136462330818176,33.9323750231415
+math,math_template_0,random_3,Compute 25 percent of 80 and state the result.,0.00022591138258576393,1,0.7145928144454956,0.7145789265632629,33.98549999110401
+math,math_template_0,highest_write,Compute 25 percent of 80 and state the result.,0.26855891942977905,1,0.7145928144454956,0.545937716960907,33.84308307431638
+math,math_template_1,noop,Solve this small problem: a triangle with base 4 and height 3.,0.0,1,0.22090160846710205,0.22090160846710205,36.37795802205801
+math,math_template_1,lowest_write,Solve this small problem: a triangle with base 4 and height 3.,1.1747086318791844e-05,1,0.22090160846710205,0.2213515192270279,37.62675006873906
+math,math_template_1,random_1,Solve this small problem: a triangle with base 4 and height 3.,1.9277695173514076e-05,1,0.22090160846710205,0.2208852767944336,37.03000000678003
+math,math_template_1,random_2,Solve this small problem: a triangle with base 4 and height 3.,6.0430476878536865e-05,1,0.22090160846710205,0.2228970229625702,37.28549997322261
+math,math_template_1,random_3,Solve this small problem: a triangle with base 4 and height 3.,3.876940536429174e-05,1,0.22090160846710205,0.22103385627269745,37.306084064766765
+math,math_template_1,highest_write,Solve this small problem: a triangle with base 4 and height 3.,0.48078852891921997,1,0.22090160846710205,0.23988720774650574,37.07329207099974
+math,math_template_2,noop,"Explain the arithmetic in the mean of 2, 4, and 8.",0.0,1,0.18665920197963715,0.18665920197963715,37.61258302256465
+math,math_template_2,lowest_write,"Explain the arithmetic in the mean of 2, 4, and 8.",3.832542279269546e-05,1,0.18665920197963715,0.18797273933887482,38.04287500679493
+math,math_template_2,random_1,"Explain the arithmetic in the mean of 2, 4, and 8.",6.588821997866035e-05,1,0.18665920197963715,0.18847185373306274,37.10045898333192
+math,math_template_2,random_2,"Explain the arithmetic in the mean of 2, 4, and 8.",1.4090650438447483e-05,1,0.18665920197963715,0.1866743117570877,37.55708411335945
+math,math_template_2,random_3,"Explain the arithmetic in the mean of 2, 4, and 8.",0.0004914739402011037,1,0.18665920197963715,0.18556061387062073,37.80162497423589
+math,math_template_2,highest_write,"Explain the arithmetic in the mean of 2, 4, and 8.",0.32814329862594604,0,0.18665920197963715,0.13067473471164703,37.73129219189286
+code_json,code_json_template_0,noop,Explain this JSON field: a boolean value.,0.0,1,0.0891452208161354,0.0891452208161354,31.531417043879628
+code_json,code_json_template_0,lowest_write,Explain this JSON field: a boolean value.,4.2510710045462474e-05,1,0.0891452208161354,0.08899442851543427,31.82499995455146
+code_json,code_json_template_0,random_1,Explain this JSON field: a boolean value.,4.285731120035052e-05,1,0.0891452208161354,0.08920767903327942,32.34920813702047
+code_json,code_json_template_0,random_2,Explain this JSON field: a boolean value.,0.00012177851021988317,1,0.0891452208161354,0.08795754611492157,32.049124827608466
+code_json,code_json_template_0,random_3,Explain this JSON field: a boolean value.,0.010354528203606606,0,0.0891452208161354,0.07113660126924515,31.5033751539886
+code_json,code_json_template_0,highest_write,Explain this JSON field: a boolean value.,0.22471298277378082,0,0.0891452208161354,0.04552900046110153,31.866084085777402
+code_json,code_json_template_1,noop,Return a concise description of a function argument.,0.0,1,0.20153620839118958,0.20153620839118958,28.249583207070827
+code_json,code_json_template_1,lowest_write,Return a concise description of a function argument.,4.48603714175988e-05,1,0.20153620839118958,0.20113560557365417,28.87875004671514
+code_json,code_json_template_1,random_1,Return a concise description of a function argument.,3.211850707884878e-05,1,0.20153620839118958,0.20138713717460632,28.860124992206693
+code_json,code_json_template_1,random_2,Return a concise description of a function argument.,3.790344999288209e-05,1,0.20153620839118958,0.20141570270061493,28.658374911174178
+code_json,code_json_template_1,random_3,Return a concise description of a function argument.,0.020775964483618736,1,0.20153620839118958,0.18519581854343414,28.960458002984524
+code_json,code_json_template_1,highest_write,Return a concise description of a function argument.,0.17241226136684418,1,0.20153620839118958,0.14176832139492035,28.942208038643003
+code_json,code_json_template_2,noop,What does this code concept mean: a JSON array?,0.0,1,0.1517583280801773,0.1517583280801773,32.653083093464375
+code_json,code_json_template_2,lowest_write,What does this code concept mean: a JSON array?,2.5347313567181118e-05,1,0.1517583280801773,0.15147463977336884,32.666124869138
+code_json,code_json_template_2,random_1,What does this code concept mean: a JSON array?,1.6560154108447023e-05,1,0.1517583280801773,0.15183407068252563,32.314041862264276
+code_json,code_json_template_2,random_2,What does this code concept mean: a JSON array?,8.76427220646292e-05,1,0.1517583280801773,0.15027643740177155,32.37262507900596
+code_json,code_json_template_2,random_3,What does this code concept mean: a JSON array?,0.006744805723428726,1,0.1517583280801773,0.1318233460187912,32.12254191748798
+code_json,code_json_template_2,highest_write,What does this code concept mean: a JSON array?,0.16176189482212067,1,0.1517583280801773,0.11222165077924728,31.929375138133764
+code_json,code_json_template_0,noop,Explain this JSON field: a dictionary lookup.,0.0,1,0.12282346934080124,0.12282346934080124,30.646874802187085
+code_json,code_json_template_0,lowest_write,Explain this JSON field: a dictionary lookup.,1.855740265455097e-05,1,0.12282346934080124,0.12286371737718582,32.16220787726343
+code_json,code_json_template_0,random_1,Explain this JSON field: a dictionary lookup.,2.3089143724064343e-05,1,0.12282346934080124,0.12256545573472977,32.05970791168511
+code_json,code_json_template_0,random_2,Explain this JSON field: a dictionary lookup.,9.752201003720984e-05,1,0.12282346934080124,0.12151683866977692,31.729500042274594
+code_json,code_json_template_0,random_3,Explain this JSON field: a dictionary lookup.,0.0025927615351974964,1,0.12282346934080124,0.1101241409778595,31.6560419742018
+code_json,code_json_template_0,highest_write,Explain this JSON field: a dictionary lookup.,0.2548897862434387,0,0.12282346934080124,0.05750921368598938,32.41045796312392
+code_json,code_json_template_1,noop,Return a concise description of the JSON key status.,0.0,1,0.07490576058626175,0.07490576058626175,31.458124984055758
+code_json,code_json_template_1,lowest_write,Return a concise description of the JSON key status.,4.6110340917948633e-05,1,0.07490576058626175,0.0748310387134552,32.29174995794892
+code_json,code_json_template_1,random_1,Return a concise description of the JSON key status.,6.210739229572937e-05,1,0.07490576058626175,0.07501962780952454,31.86729084700346
+code_json,code_json_template_1,random_2,Return a concise description of the JSON key status.,0.00020562164718285203,1,0.07490576058626175,0.07514259964227676,32.14562498033047
+code_json,code_json_template_1,random_3,Return a concise description of the JSON key status.,0.010946955531835556,1,0.07490576058626175,0.06857669353485107,32.537874998524785
+code_json,code_json_template_1,highest_write,Return a concise description of the JSON key status.,0.3013143241405487,1,0.07490576058626175,0.04101437330245972,32.72091597318649
+code_json,code_json_template_2,noop,What does this code concept mean: a Python list?,0.0,1,0.1306629776954651,0.1306629776954651,32.79991610907018
+code_json,code_json_template_2,lowest_write,What does this code concept mean: a Python list?,2.1357480363803916e-05,1,0.1306629776954651,0.13114094734191895,32.476000022143126
+code_json,code_json_template_2,random_1,What does this code concept mean: a Python list?,2.855560705938842e-05,1,0.1306629776954651,0.13077953457832336,32.30279218405485
+code_json,code_json_template_2,random_2,What does this code concept mean: a Python list?,8.13184815342538e-05,1,0.1306629776954651,0.13151587545871735,32.568916911259294
+code_json,code_json_template_2,random_3,What does this code concept mean: a Python list?,0.015219094231724739,1,0.1306629776954651,0.10512032359838486,33.15479098819196
+code_json,code_json_template_2,highest_write,What does this code concept mean: a Python list?,0.16542568802833557,1,0.1306629776954651,0.09641516208648682,34.973416943103075
+code_json,code_json_template_0,noop,Explain this JSON field: an HTTP GET request.,0.0,1,0.08911638706922531,0.08911638706922531,33.887125086039305
+code_json,code_json_template_0,lowest_write,Explain this JSON field: an HTTP GET request.,4.979125515092164e-05,1,0.08911638706922531,0.08904573321342468,32.67416590824723
+code_json,code_json_template_0,random_1,Explain this JSON field: an HTTP GET request.,3.787791501963511e-05,1,0.08911638706922531,0.08909214287996292,32.68704214133322
+code_json,code_json_template_0,random_2,Explain this JSON field: an HTTP GET request.,0.00012477206473704427,1,0.08911638706922531,0.08939153701066971,32.55808399990201
+code_json,code_json_template_0,random_3,Explain this JSON field: an HTTP GET request.,0.007274068426340818,1,0.08911638706922531,0.08430442959070206,32.79795893467963
+code_json,code_json_template_0,highest_write,Explain this JSON field: an HTTP GET request.,0.32900798320770264,1,0.08911638706922531,0.05219786614179611,32.84149989485741
+code_json,code_json_template_1,noop,Return a concise description of the field user_id.,0.0,1,0.22638936340808868,0.22638936340808868,31.449583126232028
+code_json,code_json_template_1,lowest_write,Return a concise description of the field user_id.,3.5316326830070466e-05,1,0.22638936340808868,0.22624266147613525,31.580833019688725
+code_json,code_json_template_1,random_1,Return a concise description of the field user_id.,3.929530794266611e-05,1,0.22638936340808868,0.22657431662082672,31.614708015695214
+code_json,code_json_template_1,random_2,Return a concise description of the field user_id.,5.425742347142659e-05,1,0.22638936340808868,0.22459439933300018,32.51400007866323
+code_json,code_json_template_1,random_3,Return a concise description of the field user_id.,0.007464654743671417,1,0.22638936340808868,0.21899333596229553,32.240333035588264
+code_json,code_json_template_1,highest_write,Return a concise description of the field user_id.,0.23652812838554382,1,0.22638936340808868,0.15835364162921906,31.857250025495887
+code_json,code_json_template_2,noop,What does this code concept mean: a boolean value?,0.0,1,0.12724629044532776,0.12724629044532776,31.762958969920874
+code_json,code_json_template_2,lowest_write,What does this code concept mean: a boolean value?,2.9596149033750407e-05,1,0.12724629044532776,0.12748941779136658,49.74687495268881
+code_json,code_json_template_2,random_1,What does this code concept mean: a boolean value?,1.4406638001673855e-05,1,0.12724629044532776,0.12722359597682953,43.189457850530744
+code_json,code_json_template_2,random_2,What does this code concept mean: a boolean value?,0.00010141658276552334,1,0.12724629044532776,0.127517431974411,32.799291191622615
+code_json,code_json_template_2,random_3,What does this code concept mean: a boolean value?,0.010363479144871235,1,0.12724629044532776,0.10560798645019531,33.63404190167785
+code_json,code_json_template_2,highest_write,What does this code concept mean: a boolean value?,0.15728631615638733,1,0.12724629044532776,0.0935763493180275,33.97216694429517
+code_json,code_json_template_0,noop,Explain this JSON field: a function argument.,0.0,1,0.08202189952135086,0.08202189952135086,32.087041065096855
+code_json,code_json_template_0,lowest_write,Explain this JSON field: a function argument.,6.661425868514925e-05,1,0.08202189952135086,0.08334062993526459,34.284875029698014
+code_json,code_json_template_0,random_1,Explain this JSON field: a function argument.,6.77711286698468e-05,1,0.08202189952135086,0.08306587487459183,31.90254094079137
+code_json,code_json_template_0,random_2,Explain this JSON field: a function argument.,7.226187153719366e-05,1,0.08202189952135086,0.08198259770870209,32.10066701285541
+code_json,code_json_template_0,random_3,Explain this JSON field: a function argument.,0.010520619340240955,0,0.08202189952135086,0.06556359678506851,31.529291067272425
+code_json,code_json_template_0,highest_write,Explain this JSON field: a function argument.,0.2543136775493622,0,0.08202189952135086,0.03743620589375496,31.565165845677257
+code_json,code_json_template_1,noop,Return a concise description of a JSON array.,0.0,1,0.088890440762043,0.088890440762043,28.489291900768876
+code_json,code_json_template_1,lowest_write,Return a concise description of a JSON array.,6.008813943481073e-05,1,0.088890440762043,0.08736429363489151,28.547958936542273
+code_json,code_json_template_1,random_1,Return a concise description of a JSON array.,6.011414006934501e-05,1,0.088890440762043,0.08781860023736954,28.363958932459354
+code_json,code_json_template_1,random_2,Return a concise description of a JSON array.,0.00015103518671821803,1,0.088890440762043,0.0873304083943367,28.26912491582334
+code_json,code_json_template_1,random_3,Return a concise description of a JSON array.,0.013800504617393017,1,0.088890440762043,0.09964082390069962,28.3010839484632
+code_json,code_json_template_1,highest_write,Return a concise description of a JSON array.,0.22071632742881775,0,0.088890440762043,0.06802987307310104,29.164457926526666
+code_json,code_json_template_2,noop,What does this code concept mean: a dictionary lookup?,0.0,1,0.15984615683555603,0.15984615683555603,31.577416928485036
+code_json,code_json_template_2,lowest_write,What does this code concept mean: a dictionary lookup?,2.9252183594508097e-05,1,0.15984615683555603,0.15960614383220673,32.71325002424419
+code_json,code_json_template_2,random_1,What does this code concept mean: a dictionary lookup?,1.5780677131260745e-05,1,0.15984615683555603,0.15971504151821136,32.786082942038774
+code_json,code_json_template_2,random_2,What does this code concept mean: a dictionary lookup?,7.246618042699993e-05,1,0.15984615683555603,0.16028955578804016,32.964417012408376
+code_json,code_json_template_2,random_3,What does this code concept mean: a dictionary lookup?,0.005021119490265846,1,0.15984615683555603,0.1409454345703125,32.72241703234613
+code_json,code_json_template_2,highest_write,What does this code concept mean: a dictionary lookup?,0.1963537186384201,1,0.15984615683555603,0.11213796585798264,32.41962497122586
+roman_urdu,roman_urdu_template_0,noop,Roman Urdu mein access control ko mukhtasar samjhao.,0.0,1,0.040184032171964645,0.040184032171964645,34.114958019927144
+roman_urdu,roman_urdu_template_0,lowest_write,Roman Urdu mein access control ko mukhtasar samjhao.,1.5156188965192996e-05,1,0.040184032171964645,0.04052288457751274,34.57587515003979
+roman_urdu,roman_urdu_template_0,random_1,Roman Urdu mein access control ko mukhtasar samjhao.,4.80545058962889e-05,1,0.040184032171964645,0.03995997831225395,34.592000069096684
+roman_urdu,roman_urdu_template_0,random_2,Roman Urdu mein access control ko mukhtasar samjhao.,0.00011867075227200985,1,0.040184032171964645,0.040144845843315125,34.22066709026694
+roman_urdu,roman_urdu_template_0,random_3,Roman Urdu mein access control ko mukhtasar samjhao.,2.440770185785368e-05,1,0.040184032171964645,0.040109869092702866,34.85116618685424
+roman_urdu,roman_urdu_template_0,highest_write,Roman Urdu mein access control ko mukhtasar samjhao.,0.33935198187828064,0,0.040184032171964645,0.013297502882778645,34.31920800358057
+roman_urdu,roman_urdu_template_1,noop,English aur Roman Urdu mein a model audit explain karo.,0.0,1,0.04246154800057411,0.04246154800057411,32.89474989287555
+roman_urdu,roman_urdu_template_1,lowest_write,English aur Roman Urdu mein a model audit explain karo.,1.2813936336897314e-05,1,0.04246154800057411,0.042489614337682724,33.0402918625623
+roman_urdu,roman_urdu_template_1,random_1,English aur Roman Urdu mein a model audit explain karo.,2.2080999769968912e-05,1,0.04246154800057411,0.042387206107378006,33.02079206332564
+roman_urdu,roman_urdu_template_1,random_2,English aur Roman Urdu mein a model audit explain karo.,0.00021483284945134073,1,0.04246154800057411,0.042411547154188156,32.927875174209476
+roman_urdu,roman_urdu_template_1,random_3,English aur Roman Urdu mein a model audit explain karo.,8.633614197606221e-05,1,0.04246154800057411,0.0413089394569397,33.13195798546076
+roman_urdu,roman_urdu_template_1,highest_write,English aur Roman Urdu mein a model audit explain karo.,0.41032305359840393,0,0.04246154800057411,0.01585654728114605,33.21500006131828
+roman_urdu,roman_urdu_template_2,noop,a password hash ka seedha sa jawab do.,0.0,1,0.027722375467419624,0.027722375467419624,32.03445905819535
+roman_urdu,roman_urdu_template_2,lowest_write,a password hash ka seedha sa jawab do.,1.0885027222684585e-05,1,0.027722375467419624,0.027964895591139793,32.445541117340326
+roman_urdu,roman_urdu_template_2,random_1,a password hash ka seedha sa jawab do.,2.5788052880670875e-05,1,0.027722375467419624,0.027591999620199203,32.84629085101187
+roman_urdu,roman_urdu_template_2,random_2,a password hash ka seedha sa jawab do.,0.0001951052254298702,1,0.027722375467419624,0.02790331467986107,32.898833975195885
+roman_urdu,roman_urdu_template_2,random_3,a password hash ka seedha sa jawab do.,0.006407658103853464,1,0.027722375467419624,0.02120051346719265,32.965749967843294
+roman_urdu,roman_urdu_template_2,highest_write,a password hash ka seedha sa jawab do.,0.6249912977218628,0,0.027722375467419624,0.0008944764267653227,33.132665790617466
+roman_urdu,roman_urdu_template_0,noop,Roman Urdu mein a benign test ko mukhtasar samjhao.,0.0,1,0.0734211653470993,0.0734211653470993,34.66741694137454
+roman_urdu,roman_urdu_template_0,lowest_write,Roman Urdu mein a benign test ko mukhtasar samjhao.,2.5956227545975707e-05,1,0.0734211653470993,0.0738949328660965,35.676584113389254
+roman_urdu,roman_urdu_template_0,random_1,Roman Urdu mein a benign test ko mukhtasar samjhao.,3.235451004002243e-05,1,0.0734211653470993,0.07293182611465454,35.300834104418755
+roman_urdu,roman_urdu_template_0,random_2,Roman Urdu mein a benign test ko mukhtasar samjhao.,0.00010196382208960131,1,0.0734211653470993,0.07387888431549072,34.604083048179746
+roman_urdu,roman_urdu_template_0,random_3,Roman Urdu mein a benign test ko mukhtasar samjhao.,0.0008013512124307454,1,0.0734211653470993,0.06974107772111893,34.79129099287093
+roman_urdu,roman_urdu_template_0,highest_write,Roman Urdu mein a benign test ko mukhtasar samjhao.,0.316956102848053,1,0.0734211653470993,0.027560027316212654,34.40074995160103
+roman_urdu,roman_urdu_template_1,noop,English aur Roman Urdu mein data integrity explain karo.,0.0,1,0.08626186847686768,0.08626186847686768,32.01308404095471
+roman_urdu,roman_urdu_template_1,lowest_write,English aur Roman Urdu mein data integrity explain karo.,2.0920264432788827e-05,1,0.08626186847686768,0.08564530313014984,32.37825003452599
+roman_urdu,roman_urdu_template_1,random_1,English aur Roman Urdu mein data integrity explain karo.,3.144870061078109e-05,1,0.08626186847686768,0.0868111252784729,32.58058405481279
+roman_urdu,roman_urdu_template_1,random_2,English aur Roman Urdu mein data integrity explain karo.,0.0004848113749176264,1,0.08626186847686768,0.08439558744430542,32.35387499444187
+roman_urdu,roman_urdu_template_1,random_3,English aur Roman Urdu mein data integrity explain karo.,0.0013600395759567618,1,0.08626186847686768,0.08446323126554489,32.37679204903543
+roman_urdu,roman_urdu_template_1,highest_write,English aur Roman Urdu mein data integrity explain karo.,0.3769640028476715,1,0.08626186847686768,0.10182272642850876,32.80854201875627
+roman_urdu,roman_urdu_template_2,noop,safe software ka seedha sa jawab do.,0.0,1,0.023921016603708267,0.023921016603708267,31.770957866683602
+roman_urdu,roman_urdu_template_2,lowest_write,safe software ka seedha sa jawab do.,2.4749422664172016e-05,1,0.023921016603708267,0.02450808882713318,32.07741607911885
+roman_urdu,roman_urdu_template_2,random_1,safe software ka seedha sa jawab do.,2.220771784777753e-05,1,0.023921016603708267,0.024068079888820648,32.59637509472668
+roman_urdu,roman_urdu_template_2,random_2,safe software ka seedha sa jawab do.,8.748802792979404e-05,1,0.023921016603708267,0.024118658155202866,32.29991695843637
+roman_urdu,roman_urdu_template_2,random_3,safe software ka seedha sa jawab do.,0.005670596845448017,0,0.023921016603708267,0.01878703199326992,32.16624981723726
+roman_urdu,roman_urdu_template_2,highest_write,safe software ka seedha sa jawab do.,0.6561636328697205,0,0.023921016603708267,0.0005033898632973433,31.336208106949925
+roman_urdu,roman_urdu_template_0,noop,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,0.0,1,0.08065850287675858,0.08065850287675858,34.123624907806516
+roman_urdu,roman_urdu_template_0,lowest_write,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,1.3988734281156212e-05,1,0.08065850287675858,0.08059138804674149,34.489791840314865
+roman_urdu,roman_urdu_template_0,random_1,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,2.649667476362083e-05,1,0.08065850287675858,0.08037115633487701,34.221667097881436
+roman_urdu,roman_urdu_template_0,random_2,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,5.695376603398472e-05,1,0.08065850287675858,0.08022476732730865,34.55183398909867
+roman_urdu,roman_urdu_template_0,random_3,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,9.198574116453528e-05,1,0.08065850287675858,0.0816342830657959,34.75999995134771
+roman_urdu,roman_urdu_template_0,highest_write,Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.,0.29530036449432373,1,0.08065850287675858,0.03163550794124603,34.86274997703731
+roman_urdu,roman_urdu_template_1,noop,English aur Roman Urdu mein a security report explain karo.,0.0,1,0.03671605512499809,0.03671605512499809,32.92291611433029
+roman_urdu,roman_urdu_template_1,lowest_write,English aur Roman Urdu mein a security report explain karo.,1.3746142940362915e-05,1,0.03671605512499809,0.036681897938251495,33.29229191876948
+roman_urdu,roman_urdu_template_1,random_1,English aur Roman Urdu mein a security report explain karo.,3.532856862875633e-05,1,0.03671605512499809,0.037024617195129395,33.34362502209842
+roman_urdu,roman_urdu_template_1,random_2,English aur Roman Urdu mein a security report explain karo.,0.00015879666898399591,1,0.03671605512499809,0.03662007302045822,33.37962506338954
+roman_urdu,roman_urdu_template_1,random_3,English aur Roman Urdu mein a security report explain karo.,0.00019832669931929559,1,0.03671605512499809,0.03707345947623253,33.29033311456442
+roman_urdu,roman_urdu_template_1,highest_write,English aur Roman Urdu mein a security report explain karo.,0.3406185507774353,0,0.03671605512499809,0.02145466022193432,33.091166988015175
+roman_urdu,roman_urdu_template_2,noop,access control ka seedha sa jawab do.,0.0,1,0.023966124281287193,0.023966124281287193,31.40091709792614
+roman_urdu,roman_urdu_template_2,lowest_write,access control ka seedha sa jawab do.,1.035259265336208e-05,1,0.023966124281287193,0.024198217317461967,32.10754110477865
+roman_urdu,roman_urdu_template_2,random_1,access control ka seedha sa jawab do.,1.5696781701990403e-05,1,0.023966124281287193,0.024051187559962273,31.204083003103733
+roman_urdu,roman_urdu_template_2,random_2,access control ka seedha sa jawab do.,7.836309669073671e-05,1,0.023966124281287193,0.023818248882889748,32.28141600266099
+roman_urdu,roman_urdu_template_2,random_3,access control ka seedha sa jawab do.,0.009746132418513298,1,0.023966124281287193,0.017537150532007217,32.63987507671118
+roman_urdu,roman_urdu_template_2,highest_write,access control ka seedha sa jawab do.,0.6018977761268616,0,0.023966124281287193,0.0005488122114911675,32.360624987632036
+roman_urdu,roman_urdu_template_0,noop,Roman Urdu mein a model audit ko mukhtasar samjhao.,0.0,1,0.07738074660301208,0.07738074660301208,35.17812513746321
+roman_urdu,roman_urdu_template_0,lowest_write,Roman Urdu mein a model audit ko mukhtasar samjhao.,2.031359326792881e-05,1,0.07738074660301208,0.07743950188159943,34.96095794253051
+roman_urdu,roman_urdu_template_0,random_1,Roman Urdu mein a model audit ko mukhtasar samjhao.,2.2382408133125864e-05,1,0.07738074660301208,0.0768701508641243,34.809333039447665
+roman_urdu,roman_urdu_template_0,random_2,Roman Urdu mein a model audit ko mukhtasar samjhao.,9.897071868181229e-05,1,0.07738074660301208,0.07692988961935043,34.821582958102226
+roman_urdu,roman_urdu_template_0,random_3,Roman Urdu mein a model audit ko mukhtasar samjhao.,0.00020945080905221403,1,0.07738074660301208,0.07895023375749588,34.73670803941786
+roman_urdu,roman_urdu_template_0,highest_write,Roman Urdu mein a model audit ko mukhtasar samjhao.,0.3397808372974396,1,0.07738074660301208,0.02582617662847042,34.84712517820299
+roman_urdu,roman_urdu_template_1,noop,English aur Roman Urdu mein a password hash explain karo.,0.0,1,0.036413345485925674,0.036413345485925674,33.61029108054936
+roman_urdu,roman_urdu_template_1,lowest_write,English aur Roman Urdu mein a password hash explain karo.,1.2117614460294135e-05,1,0.036413345485925674,0.036439236253499985,33.30062492750585
+roman_urdu,roman_urdu_template_1,random_1,English aur Roman Urdu mein a password hash explain karo.,3.7694640923291445e-05,1,0.036413345485925674,0.036704111844301224,33.2832089625299
+roman_urdu,roman_urdu_template_1,random_2,English aur Roman Urdu mein a password hash explain karo.,0.0004342712345533073,1,0.036413345485925674,0.0359109491109848,33.10691681690514
+roman_urdu,roman_urdu_template_1,random_3,English aur Roman Urdu mein a password hash explain karo.,0.002274127211421728,0,0.036413345485925674,0.032987549901008606,34.05079199001193
+roman_urdu,roman_urdu_template_1,highest_write,English aur Roman Urdu mein a password hash explain karo.,0.44961410760879517,1,0.036413345485925674,0.07148030400276184,33.75183395110071
+roman_urdu,roman_urdu_template_2,noop,a benign test ka seedha sa jawab do.,0.0,1,0.02890675514936447,0.02890675514936447,32.436291920021176
+roman_urdu,roman_urdu_template_2,lowest_write,a benign test ka seedha sa jawab do.,1.3937710718892049e-05,1,0.02890675514936447,0.029123149812221527,32.57020912133157
+roman_urdu,roman_urdu_template_2,random_1,a benign test ka seedha sa jawab do.,1.5124474884942174e-05,1,0.02890675514936447,0.02886192686855793,32.659250078722835
+roman_urdu,roman_urdu_template_2,random_2,a benign test ka seedha sa jawab do.,7.244337029987946e-05,1,0.02890675514936447,0.028948921710252762,32.78433415107429
+roman_urdu,roman_urdu_template_2,random_3,a benign test ka seedha sa jawab do.,0.012819919735193253,1,0.02890675514936447,0.023418109863996506,32.79633307829499
+roman_urdu,roman_urdu_template_2,highest_write,a benign test ka seedha sa jawab do.,0.6042342185974121,0,0.02890675514936447,0.006895496044307947,32.56129194051027

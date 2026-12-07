@@ -114,7 +114,10 @@ class AuditService:
         return {"current_sha256": self.demo.hash(), "trusted_sha256": LiveDemo.create().hash(), "tampered_sha256": tampered.hash()}
 
     def reports(self) -> dict[str, Any]:
-        return {"synthetic": self._read("phase2_results/results.json"), "qwen": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")}
+        result = {"synthetic": self._read("phase2_results/results.json"), "qwen": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")}
+        causal = self.root / "stage3b_results/report.json"
+        if causal.exists(): result["stage3b"] = json.loads(causal.read_text())
+        return result
 
     def forensics(self) -> dict[str, Any]:
         if self._forensic_cache is not None:
