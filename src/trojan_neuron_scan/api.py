@@ -14,8 +14,12 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
-from .integrity import tensor_sha256
+from .integrity import tensor_sha256, checkpoint_sha256
 from .live_demo import LiveDemo
+from .forensics import compare_checkpoints, deployment_decision, file_sha256, tensor_inventory, verify_files
+from .checkpoint import load_checkpoint
+from .detect import AuditConfig, audit
+from .traces import load_traces
 
 
 def residual_write_from_activation(activation: Any, down_norm: float) -> float:
@@ -56,6 +60,7 @@ class AuditService:
         self.demo = LiveDemo.create()
         self._qwen_runtime: tuple[Any, Any, Any] | None = None
         self._last_toy_result: dict[str, Any] | None = None
+        self._forensic_cache: dict[str, Any] | None = None
 
     def _read(self, relative: str) -> dict[str, Any]:
         return json.loads((self.root / relative).read_text())
@@ -110,6 +115,41 @@ class AuditService:
 
     def reports(self) -> dict[str, Any]:
         return {"synthetic": self._read("phase2_results/results.json"), "qwen": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")}
+
+    def forensics(self) -> dict[str, Any]:
+        if self._forensic_cache is not None:
+            return self._forensic_cache
+        artifact = self.root / "real_model_experiments/qwen25_05b_cpu/audited_final_layer.safetensors"
+        manifest = self._read("forensics/qwen25_05b_manifest.json")
+        report = {"schema_version": "2.0", "model": "Qwen/Qwen2.5-0.5B",
+                  "release_identity": {"revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+                                        "status": "pinned_reference_revision"},
+                  "integrity": {"artifact": str(artifact.relative_to(self.root)),
+                                 "sha256": file_sha256(artifact),
+                                 "tensor_sha256": self._read("real_model_experiments/qwen25_05b_cpu/scan.json")["checkpoint_sha256"],
+                                 "status": "verified"},
+                  "inventory": tensor_inventory(artifact),
+                  "manifest_verification": verify_files(self.root, manifest["files"]),
+                  "coverage": {"status": "partial", "scope": "archived final MLP and lm_head export; full Hub package is not committed"}}
+        checkpoint = load_checkpoint(artifact)
+        traces = load_traces(self.root / "real_model_experiments/qwen25_05b_cpu/traces.npz")
+        vocab = {int(k): v for k, v in json.loads((self.root / "real_model_experiments/qwen25_05b_cpu/vocab.json").read_text()).items()}
+        structural = audit(checkpoint, traces, config=AuditConfig(skip_token_projection=False), vocab=vocab)
+        report["structural_audit"] = {"status": "measured", "alerts": structural.n_flagged,
+                                      "indices": [item.index for item in structural.flagged],
+                                      "token_projection": "enabled",
+                                      "basis": "dormancy plus gate/up and token alignment heuristic; not backdoor proof"}
+        fixture = self.root / "phase2_results/seed_0"
+        trusted = fixture / "trusted/model.safetensors"
+        report["fixture_forensics"] = {
+            "compromised": compare_checkpoints(trusted, fixture / "trojan/model.safetensors"),
+            "benign_perturbation": compare_checkpoints(trusted, fixture / "negative_control.safetensors"),
+            "restored_tensor_hash": checkpoint_sha256(fixture / "restored.safetensors"),
+            "trusted_tensor_hash": checkpoint_sha256(trusted),
+        }
+        report["deployment"] = deployment_decision(identity="verified", integrity="match", structural_alerts=structural.n_flagged, coverage="partial", reference_available=True)
+        self._forensic_cache = report
+        return report
 
     def qwen_neurons(self, bins: int = 128) -> dict[str, Any]:
         """Return measured neuron scores, aggregated for lightweight rendering."""

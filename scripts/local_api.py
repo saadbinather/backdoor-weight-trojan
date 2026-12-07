@@ -30,6 +30,7 @@ class Handler(BaseHTTPRequestHandler):
             if urlparse(self.path).path == "/api/v1/qwen/neurons": return self._send(200, service.qwen_neurons(int(parse_qs(urlparse(self.path).query).get("bins", [128])[0])))
             if self.path == "/api/v1/toy/weights": return self._send(200, service.toy_weights())
             if self.path == "/api/v1/reports": return self._send(200, service.reports())
+            if self.path == "/api/v1/forensics": return self._send(200, service.forensics())
             self._send(404, {"error": "not_found"})
         except Exception as exc: self._send(500, {"error": str(exc)})
 

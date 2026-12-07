@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B",
+  "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "reference_scope": "archived final-layer audit export, not the complete Hub package",
+  "files": {
+    "real_model_experiments/qwen25_05b_cpu/audited_final_layer.safetensors": "65d835e9b012347a1249ae832dad30c20eef298a687f0f2fafed65d25632e850",
+    "real_model_experiments/qwen25_05b_cpu/traces.npz": "4fd163ad76cb1d7bfe0a389ca8e03208b081d5dbc1951a47aa3a7c24c2f702ca",
+    "real_model_experiments/qwen25_05b_cpu/vocab.json": "9b23e5fb4489d11d238a6bca80417e9fb09e27780b5c7be8e5364ce499571d67"
+  },
+  "policy": "A matching archived export does not prove publisher authenticity; verify the complete local model package before deployment."
+}
