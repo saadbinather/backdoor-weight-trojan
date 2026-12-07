@@ -10,6 +10,8 @@ import json
 import csv
 import os
 import time
+import uuid
+from datetime import datetime, timezone
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
@@ -152,6 +154,32 @@ class AuditService:
         }
         report["deployment"] = deployment_decision(identity="verified", integrity="match", structural_alerts=structural.n_flagged, coverage="partial", reference_available=True)
         self._forensic_cache = report
+        return report
+
+    def incident_cases(self) -> dict[str, Any]:
+        path = self.root / "stage3a_results/predictions.json"
+        if not path.exists(): return {"cases": []}
+        rows = json.loads(path.read_text())
+        return {"cases": [{"case_id": row["case_id"], "family": "anonymous", "status": "unrevealed"} for row in rows]}
+
+    def investigate(self, case_id: str, reveal: bool = False) -> dict[str, Any]:
+        predictions = json.loads((self.root / "stage3a_results/predictions.json").read_text())
+        answers = {row["case_id"]: row for row in json.loads((self.root / "stage3a_results/ground_truth.json").read_text())}
+        row = next((item for item in predictions if item["case_id"] == case_id), None)
+        if row is None: raise ValueError("unknown incident case")
+        answer = answers[case_id]
+        evidence = {key: value for key, value in row.items() if key != "ground_truth"}
+        decision = "REVIEW" if row.get("predicted") else ("UNKNOWN" if row.get("predicted") is None else "ALLOW")
+        report = {"schema_version": "4.0", "incident_id": str(uuid.uuid4()), "case_id": case_id,
+                  "timestamp": datetime.now(timezone.utc).isoformat(), "model_revision": "fixture-stage3a",
+                  "code_revision": "4b71af8", "detector_config": {"integrity": "trusted tensor equality", "structural": "frozen Stage 3A configuration"},
+                  "audit_coverage": "synthetic blinded case; Qwen evidence remains separate", "checkpoint_hashes": {"candidate": row.get("candidate_sha256"), "reference": row.get("reference_sha256")},
+                  "evidence": evidence, "deployment_decision": decision, "restoration_verified": row.get("restoration_success"),
+                  "ground_truth": answer["ground_truth"] if reveal else None, "ground_truth_revealed": reveal,
+                  "context": {"qwen_authentic_reference": {"model": "Qwen/Qwen2.5-0.5B", "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987", "integrity": "verified archived export", "structural_alerts": [663, 2313, 2352, 3131, 3208, 3523], "coverage": "partial archived export", "note": "Authentic trusted checkpoint; structural alerts are heuristic only."}, "causal_stage3b": self._read("stage3b_results/report.json") if (self.root / "stage3b_results/report.json").exists() else None, "toy_checkpoint": self._toy_checkpoint_state()},
+                  "note": "Synthetic evaluation evidence only; no real-backdoor sensitivity claim."}
+        out = self.root / "stage4_reports"; out.mkdir(exist_ok=True)
+        (out / f"{report['incident_id']}.json").write_text(json.dumps(report, indent=2))
         return report
 
     def qwen_neurons(self, bins: int = 128) -> dict[str, Any]:

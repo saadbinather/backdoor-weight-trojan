@@ -31,6 +31,7 @@ class Handler(BaseHTTPRequestHandler):
             if self.path == "/api/v1/toy/weights": return self._send(200, service.toy_weights())
             if self.path == "/api/v1/reports": return self._send(200, service.reports())
             if self.path == "/api/v1/forensics": return self._send(200, service.forensics())
+            if self.path == "/api/v1/incident/cases": return self._send(200, service.incident_cases())
             self._send(404, {"error": "not_found"})
         except Exception as exc: self._send(500, {"error": str(exc)})
 
@@ -41,6 +42,7 @@ class Handler(BaseHTTPRequestHandler):
             if self.path == "/api/v1/toy/reset": return self._send(200, service.reset())
             if self.path == "/api/v1/toy/evaluate": return self._send(200, service.evaluate(str(data.get("prompt", ""))))
             if self.path == "/api/v1/qwen/infer": return self._send(200, service.qwen_infer(str(data.get("prompt", ""))))
+            if self.path == "/api/v1/incident/investigate": return self._send(200, service.investigate(str(data.get("case_id", "")), bool(data.get("reveal", False))))
             self._send(404, {"error": "not_found"})
         except (ValueError, KeyError) as exc: self._send(400, {"error": str(exc)})
         except Exception as exc: self._send(500, {"error": str(exc)})

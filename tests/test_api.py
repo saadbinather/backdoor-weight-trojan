@@ -58,3 +58,13 @@ def test_qwen_inference_never_fabricates_when_runtime_is_missing():
     if result["status"] == "unavailable":
         assert result["response"] is None
         assert result["measured"] is False
+
+def test_incident_challenge_hides_and_then_reveals_ground_truth():
+    service = AuditService()
+    case = service.incident_cases()["cases"][0]
+    hidden = service.investigate(case["case_id"])
+    assert hidden["ground_truth"] is None
+    assert hidden["ground_truth_revealed"] is False
+    revealed = service.investigate(case["case_id"], reveal=True)
+    assert revealed["ground_truth_revealed"] is True
+    assert revealed["incident_id"] != hidden["incident_id"]
