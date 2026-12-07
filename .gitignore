@@ -9,3 +9,10 @@ real_model_experiments/qwen*/**/*.safetensors
 real_model_experiments/qwen*/**/*.npz
 real_model_experiments/qwen*/**/vocab.json
 real_model_experiments/qwen25_05b/
+
+# Local presentation/source-review files and runtime artifacts.
+*.pdf
+/WeightAudit_review.md
+stage4_reports/
+tmp/
+stage3b_results/plot_note.txt
