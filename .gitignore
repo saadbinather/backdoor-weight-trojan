@@ -3,6 +3,7 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+*.tsbuildinfo
 .pytest_cache/
 *.egg-info/
 real_model_experiments/qwen*/**/*.safetensors
