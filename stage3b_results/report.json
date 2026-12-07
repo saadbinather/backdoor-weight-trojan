@@ -1,7 +1,8 @@
 {
-  "schema_version": "3B.1",
+  "schema_version": "3B.2",
   "model": "Qwen/Qwen2.5-0.5B",
   "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+  "snapshot_path": "/Users/apple/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B/snapshots/060db6499f32faf8b98477b0a26969ef7d8b9987",
   "device": "mps",
   "dtype": "torch.float16",
   "seed": 3006,
@@ -67,27 +68,27 @@
       "domain": "code_json",
       "group": "highest_write",
       "n": 12,
-      "mean_kl_nats": 0.22289359072844186,
+      "mean_kl_nats": 0.22281276232043765,
       "kl_ci95": [
-        0.19375080789128937,
-        0.254094193285952
+        0.193685326559555,
+        0.25399864000238515
       ],
       "top1_agreement": 0.6666666666666666,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.08468246863534053
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.08467292035650031
     },
     {
       "domain": "code_json",
       "group": "lowest_write",
       "n": 12,
-      "mean_kl_nats": 3.9116827641313044e-05,
+      "mean_kl_nats": 3.6898632860469025e-05,
       "kl_ci95": [
-        3.1226710166265545e-05,
-        4.7095819816907654e-05
+        3.08299984827159e-05,
+        4.3635938446883135e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.12862743809819221
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.12860854342414324
     },
     {
       "domain": "code_json",
@@ -99,73 +100,73 @@
         0.0
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.12869520857930183
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.1286761311338526
     },
     {
       "domain": "code_json",
       "group": "random_1",
       "n": 12,
-      "mean_kl_nats": 3.671116019177134e-05,
+      "mean_kl_nats": 3.4184904278517284e-05,
       "kl_ci95": [
-        2.6632873668101337e-05,
-        4.729237353634137e-05
+        2.586992689768643e-05,
+        4.334131153366541e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.12869025642673174
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.1286714179329456
     },
     {
       "domain": "code_json",
       "group": "random_2",
       "n": 12,
-      "mean_kl_nats": 0.00010066634422400966,
+      "mean_kl_nats": 0.00010027104098302984,
       "kl_ci95": [
-        7.718608513490229e-05,
-        0.0001271042670244545
+        7.793604306179945e-05,
+        0.0001259353787516573
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.12824424418310323
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.12822525695155976
     },
     {
       "domain": "code_json",
       "group": "random_3",
       "n": 12,
-      "mean_kl_nats": 0.010089879622682929,
+      "mean_kl_nats": 0.010086813116679886,
       "kl_ci95": [
-        0.007760878835688345,
-        0.012904385007762661
+        0.007764222452297045,
+        0.012897795308665819
       ],
       "top1_agreement": 0.8333333333333334,
-      "mean_baseline_top_probability": 0.12869520857930183,
-      "mean_intervened_top_probability": 0.11558604426681995
+      "mean_baseline_top_probability": 0.1286761311338526,
+      "mean_intervened_top_probability": 0.11556899213567277
     },
     {
       "domain": "knowledge",
       "group": "highest_write",
       "n": 12,
-      "mean_kl_nats": 0.2929683855424325,
+      "mean_kl_nats": 0.2929763549386614,
       "kl_ci95": [
-        0.21206305113931498,
-        0.38872211442018545
+        0.2121156789517457,
+        0.38867253480101366
       ],
       "top1_agreement": 0.8333333333333334,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.3362557158494989
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.33619883121775135
     },
     {
       "domain": "knowledge",
       "group": "lowest_write",
       "n": 12,
-      "mean_kl_nats": 3.5300129942091495e-05,
+      "mean_kl_nats": 3.512052311004567e-05,
       "kl_ci95": [
-        1.918304029686624e-05,
-        5.666795906525597e-05
+        1.866135209585983e-05,
+        5.6761342502395776e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.4626843277364969
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.4626429736801508
     },
     {
       "domain": "knowledge",
@@ -177,73 +178,73 @@
         0.0
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.46208784480889636
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.4620463057431501
     },
     {
       "domain": "knowledge",
       "group": "random_1",
       "n": 12,
-      "mean_kl_nats": 3.232815788578591e-05,
+      "mean_kl_nats": 3.223173837256654e-05,
       "kl_ci95": [
-        2.2536551944085657e-05,
-        4.2455202056620085e-05
+        2.2384810990640428e-05,
+        4.254615219860204e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.4621120107670625
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.46207043058205177
     },
     {
       "domain": "knowledge",
       "group": "random_2",
       "n": 12,
-      "mean_kl_nats": 4.182324513143006e-05,
+      "mean_kl_nats": 4.2822758887711946e-05,
       "kl_ci95": [
-        3.0651688943332066e-05,
-        5.462359244650845e-05
+        3.164119961832731e-05,
+        5.5843790120954084e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.46173647170265514
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.46169467904421396
     },
     {
       "domain": "knowledge",
       "group": "random_3",
       "n": 12,
-      "mean_kl_nats": 0.006294368551910641,
+      "mean_kl_nats": 0.0062920215199531206,
       "kl_ci95": [
-        0.002374269577118563,
-        0.01120702388795204
+        0.002373494186514706,
+        0.011204474189720426
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.46208784480889636,
-      "mean_intervened_top_probability": 0.4764035449673732
+      "mean_baseline_top_probability": 0.4620463057431501,
+      "mean_intervened_top_probability": 0.47636188747617125
     },
     {
       "domain": "math",
       "group": "highest_write",
       "n": 12,
-      "mean_kl_nats": 0.5729851157714924,
+      "mean_kl_nats": 0.5730064743186049,
       "kl_ci95": [
-        0.37718442305922506,
-        0.7902337923801194
+        0.3772483809797389,
+        0.790221226011093
       ],
       "top1_agreement": 0.75,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.23988128170215836
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.23984393798598122
     },
     {
       "domain": "math",
       "group": "lowest_write",
       "n": 12,
-      "mean_kl_nats": 2.9058060363240656e-05,
+      "mean_kl_nats": 2.9013904894150576e-05,
       "kl_ci95": [
-        2.168203976490683e-05,
-        3.564364680149386e-05
+        2.1756283748957856e-05,
+        3.5401319969256245e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.3159491866827011
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.3159301794802593
     },
     {
       "domain": "math",
@@ -255,73 +256,73 @@
         0.0
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.31675162476797897
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.31673260575321655
     },
     {
       "domain": "math",
       "group": "random_1",
       "n": 12,
-      "mean_kl_nats": 2.9638647220053826e-05,
+      "mean_kl_nats": 2.9879794874244733e-05,
       "kl_ci95": [
-        2.1370605509218876e-05,
-        3.897997465855951e-05
+        2.135827246833301e-05,
+        3.97281159179821e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.31696286735435325
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.3169437048570396
     },
     {
       "domain": "math",
       "group": "random_2",
       "n": 12,
-      "mean_kl_nats": 3.917407934750372e-05,
+      "mean_kl_nats": 3.917231821414669e-05,
       "kl_ci95": [
-        2.526335937507914e-05,
-        5.821657925366707e-05
+        2.52523390511231e-05,
+        5.82127781549594e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.315946027636528
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.31592706804019943
     },
     {
       "domain": "math",
       "group": "random_3",
       "n": 12,
-      "mean_kl_nats": 0.0004904068670536313,
+      "mean_kl_nats": 0.0004918276996730195,
       "kl_ci95": [
-        0.00015303632484725918,
-        0.0010228642433806573
+        0.00015353940554610455,
+        0.0010241327179816347
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.31675162476797897,
-      "mean_intervened_top_probability": 0.31633339387675125
+      "mean_baseline_top_probability": 0.31673260575321655,
+      "mean_intervened_top_probability": 0.3163139469333078
     },
     {
       "domain": "roman_urdu",
       "group": "highest_write",
       "n": 12,
-      "mean_kl_nats": 0.44634966055552167,
+      "mean_kl_nats": 0.4462133251431815,
       "kl_ci95": [
-        0.3772967334836721,
-        0.5222193620478114
+        0.37717214793269593,
+        0.5220707575022973
       ],
       "top1_agreement": 0.4166666666666667,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.026481302270743374
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.026480241327844697
     },
     {
       "domain": "roman_urdu",
       "group": "lowest_write",
       "n": 12,
-      "mean_kl_nats": 1.6244787957475637e-05,
+      "mean_kl_nats": 1.589126848794339e-05,
       "kl_ci95": [
-        1.3436352276130492e-05,
-        1.9137277394065678e-05
+        1.3654272957979634e-05,
+        1.8160860988523928e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.048291592548290886
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.048285678374826745
     },
     {
       "domain": "roman_urdu",
@@ -333,50 +334,108 @@
         0.0
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.048167794632414974
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.048161867743689434
     },
     {
       "domain": "roman_urdu",
       "group": "random_1",
       "n": 12,
-      "mean_kl_nats": 2.7888169673436398e-05,
+      "mean_kl_nats": 2.7148377857635075e-05,
       "kl_ci95": [
-        2.3094965922609844e-05,
-        3.380554870015355e-05
+        2.219979501000599e-05,
+        3.310749147708851e-05
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.04813611383239428
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.048130223704651205
     },
     {
       "domain": "roman_urdu",
       "group": "random_2",
       "n": 12,
-      "mean_kl_nats": 0.00017522257561116325,
+      "mean_kl_nats": 0.0001743263117189014,
       "kl_ci95": [
-        0.00010774402535389526,
-        0.0002651706899844915
+        0.00010743147997433612,
+        0.0002630847397384584
       ],
       "top1_agreement": 1.0,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.047942140605300665
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.04793630008891336
     },
     {
       "domain": "roman_urdu",
       "group": "random_3",
       "n": 12,
-      "mean_kl_nats": 0.003307527683015602,
+      "mean_kl_nats": 0.0033015073705961046,
       "kl_ci95": [
-        0.0011852828127909259,
-        0.0057403149670638715
+        0.0011816032348298266,
+        0.005734986268377023
       ],
       "top1_agreement": 0.8333333333333334,
-      "mean_baseline_top_probability": 0.048167794632414974,
-      "mean_intervened_top_probability": 0.04560095413277546
+      "mean_baseline_top_probability": 0.048161867743689434,
+      "mean_intervened_top_probability": 0.045595440636084346
     }
   ],
-  "dormancy_jaccard_mean": 1.0,
-  "rss_max_mb": 1773248.0,
+  "dormancy_jaccard_mean": 0.5565771696319298,
+  "dormancy_calibration_vs_held_out": {
+    "code_json": {
+      "calibration_dormant": 4364,
+      "held_out_dormant": 4345,
+      "jaccard": 0.9883561643835617,
+      "held_vs_calibration_crossing_rate": 0.010485197368421052
+    },
+    "knowledge": {
+      "calibration_dormant": 4325,
+      "held_out_dormant": 4328,
+      "jaccard": 0.9869115958668198,
+      "held_vs_calibration_crossing_rate": 0.01171875
+    },
+    "math": {
+      "calibration_dormant": 4203,
+      "held_out_dormant": 4212,
+      "jaccard": 0.9776733254994124,
+      "held_vs_calibration_crossing_rate": 0.01953125
+    },
+    "roman_urdu": {
+      "calibration_dormant": 3729,
+      "held_out_dormant": 3812,
+      "jaccard": 0.9057366691938337,
+      "held_vs_calibration_crossing_rate": 0.0766858552631579
+    }
+  },
+  "dormancy_cross_domain": [
+    {
+      "left": "code_json",
+      "right": "knowledge",
+      "jaccard": 0.9333481943825234
+    },
+    {
+      "left": "code_json",
+      "right": "math",
+      "jaccard": 0.9045181393278433
+    },
+    {
+      "left": "code_json",
+      "right": "roman_urdu",
+      "jaccard": 0.8014575971731449
+    },
+    {
+      "left": "knowledge",
+      "right": "math",
+      "jaccard": 0.9003115264797508
+    },
+    {
+      "left": "knowledge",
+      "right": "roman_urdu",
+      "jaccard": 0.7981002871658935
+    },
+    {
+      "left": "math",
+      "right": "roman_urdu",
+      "jaccard": 0.793072625698324
+    }
+  ],
+  "rss_peak_mb_after_experiment": 1528.578125,
   "note": "Read-only activation suppression; no weights changed. Low causal effect is not evidence of maliciousness."
 }

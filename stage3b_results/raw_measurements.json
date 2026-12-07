@@ -6,64 +6,64 @@
     "prompt": "Explain a software test in one clear sentence.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.33961161971092224,
-    "latency_ms": 35.56812508031726
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.3395693272776934,
+    "latency_ms": 34.09512504003942
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "lowest_write",
     "prompt": "Explain a software test in one clear sentence.",
-    "kl_nats": 3.6458139220485464e-05,
+    "kl_nats": 3.84094975132529e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.3419906795024872,
-    "latency_ms": 46.55750002712011
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.3419474207338997,
+    "latency_ms": 33.5576250217855
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_1",
     "prompt": "Explain a software test in one clear sentence.",
-    "kl_nats": 2.14490919461241e-05,
+    "kl_nats": 2.1872883717816816e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.33923372626304626,
-    "latency_ms": 33.02141698077321
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.33919132712752237,
+    "latency_ms": 32.19150006771088
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_2",
     "prompt": "Explain a software test in one clear sentence.",
-    "kl_nats": 8.42160516185686e-05,
+    "kl_nats": 8.582260701292009e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.3385249674320221,
-    "latency_ms": 33.95120892673731
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.3384822446993338,
+    "latency_ms": 32.15870796702802
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_3",
     "prompt": "Explain a software test in one clear sentence.",
-    "kl_nats": 0.0003215679316781461,
+    "kl_nats": 0.0003214701449676846,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.34634366631507874,
-    "latency_ms": 34.02008395642042
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.3463005615227163,
+    "latency_ms": 31.947584124282002
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "highest_write",
     "prompt": "Explain a software test in one clear sentence.",
-    "kl_nats": 0.2987005412578583,
+    "kl_nats": 0.29867038050011785,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.33961161971092224,
-    "intervened_top_probability": 0.1459941416978836,
-    "latency_ms": 33.804125152528286
+    "baseline_top_probability": 0.3395693272776934,
+    "intervened_top_probability": 0.14597492419063934,
+    "latency_ms": 32.200459158048034
   },
   {
     "domain": "knowledge",
@@ -72,64 +72,64 @@
     "prompt": "What is one practical fact about data privacy?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.09233047813177109,
-    "latency_ms": 29.25904095172882
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.09231933856985158,
+    "latency_ms": 28.387708123773336
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "lowest_write",
     "prompt": "What is one practical fact about data privacy?",
-    "kl_nats": 0.00011875142809003592,
+    "kl_nats": 0.00011837180463529799,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.09187014400959015,
-    "latency_ms": 29.38374993391335
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.09185909323928465,
+    "latency_ms": 29.35520908795297
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_1",
     "prompt": "What is one practical fact about data privacy?",
-    "kl_nats": 4.723006350104697e-05,
+    "kl_nats": 4.731128080142262e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.09350526332855225,
-    "latency_ms": 29.526208993047476
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.0934939656894506,
+    "latency_ms": 30.047000152990222
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_2",
     "prompt": "What is one practical fact about data privacy?",
-    "kl_nats": 3.6382334656082094e-05,
+    "kl_nats": 3.779086318132599e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.09368196874856949,
-    "latency_ms": 28.26370787806809
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.09367053472060277,
+    "latency_ms": 30.557457823306322
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_3",
     "prompt": "What is one practical fact about data privacy?",
-    "kl_nats": 0.004399895668029785,
+    "kl_nats": 0.004395860576582096,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.08995134383440018,
-    "latency_ms": 28.704792028293014
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.0899408074834844,
+    "latency_ms": 28.682583011686802
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "highest_write",
     "prompt": "What is one practical fact about data privacy?",
-    "kl_nats": 0.4553574323654175,
+    "kl_nats": 0.45529432520804636,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.09233047813177109,
-    "intervened_top_probability": 0.09114670753479004,
-    "latency_ms": 28.918666997924447
+    "baseline_top_probability": 0.09231933856985158,
+    "intervened_top_probability": 0.09113644361014593,
+    "latency_ms": 29.2451661080122
   },
   {
     "domain": "knowledge",
@@ -138,64 +138,64 @@
     "prompt": "Give a short definition of a public key.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.7046135067939758,
-    "latency_ms": 28.08858291245997
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.7045518441963675,
+    "latency_ms": 28.054666938260198
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "lowest_write",
     "prompt": "Give a short definition of a public key.",
-    "kl_nats": 3.058466245420277e-05,
+    "kl_nats": 2.9800569561395405e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.7044426798820496,
-    "latency_ms": 28.849667171016335
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.7043815661233928,
+    "latency_ms": 29.08416581340134
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_1",
     "prompt": "Give a short definition of a public key.",
-    "kl_nats": 2.9751572583336383e-06,
+    "kl_nats": 2.0952306885811254e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.7044511437416077,
-    "latency_ms": 28.400667011737823
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.7043901267438821,
+    "latency_ms": 28.560624923557043
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_2",
     "prompt": "Give a short definition of a public key.",
-    "kl_nats": 2.734711415541824e-05,
+    "kl_nats": 2.8033966558614058e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.7054440379142761,
-    "latency_ms": 28.55887496843934
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.7053818040971988,
+    "latency_ms": 29.421124840155244
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_3",
     "prompt": "Give a short definition of a public key.",
-    "kl_nats": 0.004052580334246159,
+    "kl_nats": 0.004040256378022927,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.7365255355834961,
-    "latency_ms": 28.751167003065348
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.7364699083174655,
+    "latency_ms": 28.998458990827203
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "highest_write",
     "prompt": "Give a short definition of a public key.",
-    "kl_nats": 0.1623673290014267,
+    "kl_nats": 0.1624312720162749,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7046135067939758,
-    "intervened_top_probability": 0.4956485629081726,
-    "latency_ms": 28.82379200309515
+    "baseline_top_probability": 0.7045518441963675,
+    "intervened_top_probability": 0.4955663932154854,
+    "latency_ms": 28.120790841057897
   },
   {
     "domain": "knowledge",
@@ -204,64 +204,64 @@
     "prompt": "Explain a backup in one clear sentence.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.43075281381607056,
-    "latency_ms": 27.811917010694742
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.43070886954109133,
+    "latency_ms": 28.991542058065534
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "lowest_write",
     "prompt": "Explain a backup in one clear sentence.",
-    "kl_nats": 1.5313895346480422e-05,
+    "kl_nats": 1.4991685128568137e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.43048208951950073,
-    "latency_ms": 28.35504082031548
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.43043828768821246,
+    "latency_ms": 29.10754201002419
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_1",
     "prompt": "Explain a backup in one clear sentence.",
-    "kl_nats": 1.8911967345047742e-05,
+    "kl_nats": 1.9176774404341743e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.42941880226135254,
-    "latency_ms": 28.451957972720265
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.4293748611009174,
+    "latency_ms": 28.965207980945706
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_2",
     "prompt": "Explain a backup in one clear sentence.",
-    "kl_nats": 7.934121822472662e-05,
+    "kl_nats": 8.069082887423914e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.4261384904384613,
-    "latency_ms": 28.586334083229303
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.4260944102007467,
+    "latency_ms": 28.5753330681473
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_3",
     "prompt": "Explain a backup in one clear sentence.",
-    "kl_nats": 0.026531029492616653,
+    "kl_nats": 0.026533497851384348,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.5032716989517212,
-    "latency_ms": 28.754999861121178
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.5032177297404242,
+    "latency_ms": 29.54058302566409
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "highest_write",
     "prompt": "Explain a backup in one clear sentence.",
-    "kl_nats": 0.2817835211753845,
+    "kl_nats": 0.2818227999238736,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.43075281381607056,
-    "intervened_top_probability": 0.20700810849666595,
-    "latency_ms": 28.57654122635722
+    "baseline_top_probability": 0.43070886954109133,
+    "intervened_top_probability": 0.20697289258416127,
+    "latency_ms": 28.88083318248391
   },
   {
     "domain": "knowledge",
@@ -270,64 +270,64 @@
     "prompt": "What is one practical fact about a checksum?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.190373033285141,
-    "latency_ms": 28.717332985252142
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.19034654133231954,
+    "latency_ms": 30.62983392737806
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "lowest_write",
     "prompt": "What is one practical fact about a checksum?",
-    "kl_nats": 9.798502105695661e-06,
+    "kl_nats": 9.962061682681871e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.19064882397651672,
-    "latency_ms": 28.727874858304858
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.19062225991072285,
+    "latency_ms": 29.08174996264279
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_1",
     "prompt": "What is one practical fact about a checksum?",
-    "kl_nats": 2.8397604182828218e-05,
+    "kl_nats": 2.521472455889655e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.19027113914489746,
-    "latency_ms": 28.38975004851818
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.1902452606511419,
+    "latency_ms": 29.459250159561634
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_2",
     "prompt": "What is one practical fact about a checksum?",
-    "kl_nats": 4.2576881241984665e-05,
+    "kl_nats": 4.754375345423134e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.19062098860740662,
-    "latency_ms": 28.714416082948446
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.19059350427209867,
+    "latency_ms": 29.01012497022748
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_3",
     "prompt": "What is one practical fact about a checksum?",
-    "kl_nats": 4.7084617108339444e-05,
+    "kl_nats": 4.769221567504056e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.19272534549236298,
-    "latency_ms": 28.353207977488637
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.19269840870175198,
+    "latency_ms": 28.827833011746407
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "highest_write",
     "prompt": "What is one practical fact about a checksum?",
-    "kl_nats": 0.3769824206829071,
+    "kl_nats": 0.37689250468764457,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.190373033285141,
-    "intervened_top_probability": 0.10877353698015213,
-    "latency_ms": 28.65916583687067
+    "baseline_top_probability": 0.19034654133231954,
+    "intervened_top_probability": 0.10876244984785471,
+    "latency_ms": 28.804457979276776
   },
   {
     "domain": "knowledge",
@@ -336,64 +336,64 @@
     "prompt": "Give a short definition of access control.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.8189143538475037,
-    "latency_ms": 26.265625143423676
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.818856384292593,
+    "latency_ms": 26.55633306130767
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "lowest_write",
     "prompt": "Give a short definition of access control.",
-    "kl_nats": 1.1285173968644813e-05,
+    "kl_nats": 1.096188445862397e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.8183611035346985,
-    "latency_ms": 26.712500024586916
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.8183034228965863,
+    "latency_ms": 27.063957881182432
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_1",
     "prompt": "Give a short definition of access control.",
-    "kl_nats": 2.670261892490089e-05,
+    "kl_nats": 2.742673506392665e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.816365659236908,
-    "latency_ms": 26.68937505222857
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.8163072686870902,
+    "latency_ms": 27.066624956205487
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_2",
     "prompt": "Give a short definition of access control.",
-    "kl_nats": 2.4013785150600597e-05,
+    "kl_nats": 2.3597645293857263e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.8166261315345764,
-    "latency_ms": 26.734833139926195
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.8165686635137154,
+    "latency_ms": 26.926999911665916
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_3",
     "prompt": "Give a short definition of access control.",
-    "kl_nats": 0.0056606680154800415,
+    "kl_nats": 0.005659249973152235,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.7848994135856628,
-    "latency_ms": 26.7775421962142
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.7848446331270694,
+    "latency_ms": 26.73245780169964
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "highest_write",
     "prompt": "Give a short definition of access control.",
-    "kl_nats": 0.11889088153839111,
+    "kl_nats": 0.1189963433218621,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.8189143538475037,
-    "intervened_top_probability": 0.8720922470092773,
-    "latency_ms": 27.80937496572733
+    "baseline_top_probability": 0.818856384292593,
+    "intervened_top_probability": 0.8719311328669181,
+    "latency_ms": 26.782959001138806
   },
   {
     "domain": "knowledge",
@@ -402,64 +402,64 @@
     "prompt": "Explain a neural network in one clear sentence.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.5151582956314087,
-    "latency_ms": 30.544333858415484
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.5151014229044115,
+    "latency_ms": 32.78108313679695
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "lowest_write",
     "prompt": "Explain a neural network in one clear sentence.",
-    "kl_nats": 1.0565066077106167e-05,
+    "kl_nats": 9.606996645255597e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.5145792365074158,
-    "latency_ms": 32.054875046014786
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.5145228993589417,
+    "latency_ms": 32.64883393421769
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_1",
     "prompt": "Explain a neural network in one clear sentence.",
-    "kl_nats": 7.432317943312228e-05,
+    "kl_nats": 7.324897981117192e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.5172968506813049,
-    "latency_ms": 31.729290960356593
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.5172402854122863,
+    "latency_ms": 32.291874988004565
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_2",
     "prompt": "Explain a neural network in one clear sentence.",
-    "kl_nats": 2.973132359329611e-05,
+    "kl_nats": 2.959497972807556e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.5163386464118958,
-    "latency_ms": 31.568291829898953
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.5162816910980796,
+    "latency_ms": 32.52037498168647
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_3",
     "prompt": "Explain a neural network in one clear sentence.",
-    "kl_nats": 0.0033066084142774343,
+    "kl_nats": 0.003297780043390938,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.5472159385681152,
-    "latency_ms": 31.71558305621147
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.5471601624263845,
+    "latency_ms": 32.521792221814394
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "highest_write",
     "prompt": "Explain a neural network in one clear sentence.",
-    "kl_nats": 0.5321810245513916,
+    "kl_nats": 0.5321875139435482,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.5151582956314087,
-    "intervened_top_probability": 0.18820376694202423,
-    "latency_ms": 31.856333138421178
+    "baseline_top_probability": 0.5151014229044115,
+    "intervened_top_probability": 0.1881706986619634,
+    "latency_ms": 32.90845896117389
   },
   {
     "domain": "knowledge",
@@ -468,64 +468,64 @@
     "prompt": "What is one practical fact about a database index?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.11870678514242172,
-    "latency_ms": 30.659833922982216
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.11868988246560434,
+    "latency_ms": 32.07874996587634
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "lowest_write",
     "prompt": "What is one practical fact about a database index?",
-    "kl_nats": 9.051971574081108e-05,
+    "kl_nats": 9.237655117373671e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.11844862252473831,
-    "latency_ms": 32.338625052943826
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.11843152815718415,
+    "latency_ms": 32.273791963234544
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_1",
     "prompt": "What is one practical fact about a database index?",
-    "kl_nats": 5.38413914910052e-05,
+    "kl_nats": 5.2750837212545237e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.11846031248569489,
-    "latency_ms": 32.02266711741686
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.11844356840861205,
+    "latency_ms": 32.06345904618502
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_2",
     "prompt": "What is one practical fact about a database index?",
-    "kl_nats": 5.795823744847439e-05,
+    "kl_nats": 5.769602923577378e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.11826882511377335,
-    "latency_ms": 31.935333041474223
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.11825200472353944,
+    "latency_ms": 32.06724999472499
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_3",
     "prompt": "What is one practical fact about a database index?",
-    "kl_nats": 0.00023262012109626085,
+    "kl_nats": 0.00023261252282503336,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.12055060267448425,
-    "latency_ms": 31.723542138934135
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.12053343449253784,
+    "latency_ms": 32.573041040450335
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "highest_write",
     "prompt": "What is one practical fact about a database index?",
-    "kl_nats": 0.531815230846405,
+    "kl_nats": 0.5316969418233537,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.11870678514242172,
-    "intervened_top_probability": 0.051642317324876785,
-    "latency_ms": 31.99166595004499
+    "baseline_top_probability": 0.11868988246560434,
+    "intervened_top_probability": 0.05163715456622402,
+    "latency_ms": 32.89450006559491
   },
   {
     "domain": "knowledge",
@@ -534,64 +534,64 @@
     "prompt": "Give a short definition of a software test.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.7255290746688843,
-    "latency_ms": 28.250833973288536
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.7254741737264474,
+    "latency_ms": 29.20400002039969
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "lowest_write",
     "prompt": "Give a short definition of a software test.",
-    "kl_nats": 3.214758908143267e-05,
+    "kl_nats": 3.0248118547666657e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.7280740141868591,
-    "latency_ms": 28.301083017140627
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.7280203168811895,
+    "latency_ms": 28.08133396320045
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_1",
     "prompt": "Give a short definition of a software test.",
-    "kl_nats": 2.511706952645909e-05,
+    "kl_nats": 2.6228284718905435e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.722484290599823,
-    "latency_ms": 28.637625044211745
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.7224288255165708,
+    "latency_ms": 29.420000035315752
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_2",
     "prompt": "Give a short definition of a software test.",
-    "kl_nats": 1.167481423181016e-05,
+    "kl_nats": 1.2709823324994151e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.725044846534729,
-    "latency_ms": 28.227374888956547
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.7249892467060584,
+    "latency_ms": 29.548709047958255
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_3",
     "prompt": "Give a short definition of a software test.",
-    "kl_nats": 0.002482042880728841,
+    "kl_nats": 0.0024813658125981126,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.7512921690940857,
-    "latency_ms": 28.77587522380054
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.7512357022341909,
+    "latency_ms": 28.63516705110669
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "highest_write",
     "prompt": "Give a short definition of a software test.",
-    "kl_nats": 0.1117677167057991,
+    "kl_nats": 0.11188145384575324,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7255290746688843,
-    "intervened_top_probability": 0.5435463190078735,
-    "latency_ms": 28.908499982208014
+    "baseline_top_probability": 0.7254741737264474,
+    "intervened_top_probability": 0.5434387153227437,
+    "latency_ms": 28.672666056081653
   },
   {
     "domain": "knowledge",
@@ -600,64 +600,64 @@
     "prompt": "Explain data privacy in one clear sentence.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7805623412132263,
-    "latency_ms": 29.20170803554356
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.7805072844420685,
+    "latency_ms": 27.811374980956316
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "lowest_write",
     "prompt": "Explain data privacy in one clear sentence.",
-    "kl_nats": 1.3505603419616818e-05,
+    "kl_nats": 1.3339091477682087e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7820776104927063,
-    "latency_ms": 29.189374996349216
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.7820225913489722,
+    "latency_ms": 28.935624985024333
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_1",
     "prompt": "Explain data privacy in one clear sentence.",
-    "kl_nats": 2.4687120458111167e-05,
+    "kl_nats": 2.5251595802704766e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7833967804908752,
-    "latency_ms": 28.649874962866306
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.7833411167598183,
+    "latency_ms": 29.09570815972984
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_2",
     "prompt": "Explain data privacy in one clear sentence.",
-    "kl_nats": 5.151692312210798e-05,
+    "kl_nats": 5.186398841971655e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7828525304794312,
-    "latency_ms": 27.688374975696206
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.7827970349220259,
+    "latency_ms": 28.664791025221348
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "random_3",
     "prompt": "Explain data privacy in one clear sentence.",
-    "kl_nats": 0.015759479254484177,
+    "kl_nats": 0.015751609680819907,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7596402168273926,
-    "latency_ms": 28.796542203053832
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.759591811634566,
+    "latency_ms": 28.978917049244046
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_0",
     "group": "highest_write",
     "prompt": "Explain data privacy in one clear sentence.",
-    "kl_nats": 0.08896538615226746,
+    "kl_nats": 0.08906884359741267,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7805623412132263,
-    "intervened_top_probability": 0.7847692966461182,
-    "latency_ms": 28.516999911516905
+    "baseline_top_probability": 0.7805072844420685,
+    "intervened_top_probability": 0.7846277570889151,
+    "latency_ms": 28.95729197189212
   },
   {
     "domain": "knowledge",
@@ -666,64 +666,64 @@
     "prompt": "What is one practical fact about a public key?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.1444350630044937,
-    "latency_ms": 30.927041079849005
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.14441545687985244,
+    "latency_ms": 31.2455000821501
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "lowest_write",
     "prompt": "What is one practical fact about a public key?",
-    "kl_nats": 2.2844176783110015e-05,
+    "kl_nats": 2.274613759403349e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.1446634829044342,
-    "latency_ms": 31.42137499526143
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.14464385894531312,
+    "latency_ms": 31.73158410936594
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_1",
     "prompt": "What is one practical fact about a public key?",
-    "kl_nats": 4.355385681265034e-05,
+    "kl_nats": 4.5755742668741004e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.14565226435661316,
-    "latency_ms": 31.614915933459997
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.14563216760206607,
+    "latency_ms": 32.23054204136133
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_2",
     "prompt": "What is one practical fact about a public key?",
-    "kl_nats": 3.0231651180656627e-05,
+    "kl_nats": 3.211101744100212e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.1460980474948883,
-    "latency_ms": 31.329874880611897
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.1460779444384807,
+    "latency_ms": 32.15891704894602
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "random_3",
     "prompt": "What is one practical fact about a public key?",
-    "kl_nats": 0.0003591632703319192,
+    "kl_nats": 0.00036309282450628516,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.1499689370393753,
-    "latency_ms": 31.50083404034376
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.1499479817127305,
+    "latency_ms": 32.433291897177696
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_1",
     "group": "highest_write",
     "prompt": "What is one practical fact about a public key?",
-    "kl_nats": 0.3813692331314087,
+    "kl_nats": 0.38127457373705387,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1444350630044937,
-    "intervened_top_probability": 0.08715499192476273,
-    "latency_ms": 30.715374974533916
+    "baseline_top_probability": 0.14441545687985244,
+    "intervened_top_probability": 0.08714687537854525,
+    "latency_ms": 32.88691584020853
   },
   {
     "domain": "knowledge",
@@ -732,64 +732,64 @@
     "prompt": "Give a short definition of a backup.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.6840667724609375,
-    "latency_ms": 26.892625028267503
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.6840151432895009,
+    "latency_ms": 25.964291067793965
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "lowest_write",
     "prompt": "Give a short definition of a backup.",
-    "kl_nats": 3.182760701747611e-05,
+    "kl_nats": 3.0631878902353266e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.6865734457969666,
-    "latency_ms": 26.63824986666441
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.6865224388781096,
+    "latency_ms": 27.219249866902828
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_1",
     "prompt": "Give a short definition of a backup.",
-    "kl_nats": 2.074877374980133e-05,
+    "kl_nats": 2.0447791021744643e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.6848078966140747,
-    "latency_ms": 27.203541016206145
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.6847563932852633,
+    "latency_ms": 28.02545903250575
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_2",
     "prompt": "Give a short definition of a backup.",
-    "kl_nats": 2.6888606953434646e-05,
+    "kl_nats": 2.6417604127793352e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.6811981797218323,
-    "latency_ms": 26.859040837734938
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.681147065138688,
+    "latency_ms": 28.309833025559783
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "random_3",
     "prompt": "Give a short definition of a backup.",
-    "kl_nats": 0.012379682622849941,
+    "kl_nats": 0.012379770215512845,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.7344576716423035,
-    "latency_ms": 27.580207912251353
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.734401508320733,
+    "latency_ms": 27.392332907766104
   },
   {
     "domain": "knowledge",
     "family": "knowledge_template_2",
     "group": "highest_write",
     "prompt": "Give a short definition of a backup.",
-    "kl_nats": 0.17543990910053253,
+    "kl_nats": 0.1754993066589967,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6840667724609375,
-    "intervened_top_probability": 0.45908859372138977,
-    "latency_ms": 27.233625063672662
+    "baseline_top_probability": 0.6840151432895009,
+    "intervened_top_probability": 0.45902053727941955,
+    "latency_ms": 27.693375013768673
   },
   {
     "domain": "math",
@@ -798,64 +798,64 @@
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.2426816076040268,
-    "latency_ms": 37.453750148415565
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.24266459026313264,
+    "latency_ms": 37.197957979515195
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "lowest_write",
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
-    "kl_nats": 4.280186112737283e-05,
+    "kl_nats": 4.220913792804672e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.2396569550037384,
-    "latency_ms": 38.14495797269046
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.23964028385181896,
+    "latency_ms": 37.30766614899039
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_1",
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
-    "kl_nats": 1.805973079171963e-05,
+    "kl_nats": 1.8051376010260184e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.24227726459503174,
-    "latency_ms": 38.009166019037366
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.2422602720755536,
+    "latency_ms": 37.416000152006745
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_2",
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
-    "kl_nats": 0.00011413350875955075,
+    "kl_nats": 0.00011438630393421761,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.23907668888568878,
-    "latency_ms": 37.5300410669297
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.2390598629495173,
+    "latency_ms": 37.795042153447866
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_3",
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
-    "kl_nats": 0.002986341016367078,
+    "kl_nats": 0.0029893784266578965,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.24072517454624176,
-    "latency_ms": 37.651291815564036
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.24070749965950233,
+    "latency_ms": 39.11320795305073
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "highest_write",
     "prompt": "Compute the next number after 3, 6, 9 and state the result.",
-    "kl_nats": 0.6180623173713684,
+    "kl_nats": 0.6181127055391811,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.2426816076040268,
-    "intervened_top_probability": 0.17880232632160187,
-    "latency_ms": 37.33566706068814
+    "baseline_top_probability": 0.24266459026313264,
+    "intervened_top_probability": 0.17877300605458477,
+    "latency_ms": 37.64450014568865
   },
   {
     "domain": "math",
@@ -864,64 +864,64 @@
     "prompt": "Solve this small problem: 25 percent of 80.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.15440824627876282,
-    "latency_ms": 34.05633312650025
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.15439543595658625,
+    "latency_ms": 34.702416975051165
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "lowest_write",
     "prompt": "Solve this small problem: 25 percent of 80.",
-    "kl_nats": 2.5800969524425454e-05,
+    "kl_nats": 2.5440512364343434e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.15504765510559082,
-    "latency_ms": 34.39958393573761
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.1550348510441244,
+    "latency_ms": 35.09741718880832
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_1",
     "prompt": "Solve this small problem: 25 percent of 80.",
-    "kl_nats": 4.647319292416796e-05,
+    "kl_nats": 4.66340105375642e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.15464219450950623,
-    "latency_ms": 34.55874999053776
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.15462934312575655,
+    "latency_ms": 35.04020906984806
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_2",
     "prompt": "Solve this small problem: 25 percent of 80.",
-    "kl_nats": 2.8287569875828922e-05,
+    "kl_nats": 2.8474832487011322e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.15461543202400208,
-    "latency_ms": 34.22637493349612
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.15460257555522827,
+    "latency_ms": 34.82708288356662
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_3",
     "prompt": "Solve this small problem: 25 percent of 80.",
-    "kl_nats": 7.23091943655163e-05,
+    "kl_nats": 7.280300181139432e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.15657995641231537,
-    "latency_ms": 34.386249957606196
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.15656689470235566,
+    "latency_ms": 35.18550004810095
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "highest_write",
     "prompt": "Solve this small problem: 25 percent of 80.",
-    "kl_nats": 1.125127911567688,
+    "kl_nats": 1.1250969327679152,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.15440824627876282,
-    "intervened_top_probability": 0.007143327500671148,
-    "latency_ms": 34.60979089140892
+    "baseline_top_probability": 0.15439543595658625,
+    "intervened_top_probability": 0.007142287230213502,
+    "latency_ms": 36.164416931569576
   },
   {
     "domain": "math",
@@ -930,64 +930,64 @@
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.3017114996910095,
-    "latency_ms": 33.22970797307789
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.30168569709841886,
+    "latency_ms": 34.03266682289541
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "lowest_write",
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
-    "kl_nats": 4.178495510132052e-05,
+    "kl_nats": 4.107099733138465e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.29911866784095764,
-    "latency_ms": 33.682042034342885
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.29909331168971093,
+    "latency_ms": 34.18166586197913
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_1",
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
-    "kl_nats": 3.709678276209161e-05,
+    "kl_nats": 3.754693878165686e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.30050796270370483,
-    "latency_ms": 33.446290995925665
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.3004821477711074,
+    "latency_ms": 34.357292111963034
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_2",
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
-    "kl_nats": 5.530290763999801e-06,
+    "kl_nats": 5.597135924443736e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.30192476511001587,
-    "latency_ms": 33.54479116387665
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.30189893013380165,
+    "latency_ms": 33.973040990531445
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_3",
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
-    "kl_nats": 4.927707414026372e-05,
+    "kl_nats": 4.8914126696295734e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.2991560101509094,
-    "latency_ms": 33.342666923999786
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.29913055842012226,
+    "latency_ms": 34.18529196642339
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "highest_write",
     "prompt": "Explain the arithmetic in a triangle with base 4 and height 3.",
-    "kl_nats": 0.31030479073524475,
+    "kl_nats": 0.3103441352917994,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.3017114996910095,
-    "intervened_top_probability": 0.22494016587734222,
-    "latency_ms": 33.59845792874694
+    "baseline_top_probability": 0.30168569709841886,
+    "intervened_top_probability": 0.22490607482388708,
+    "latency_ms": 33.96729193627834
   },
   {
     "domain": "math",
@@ -996,64 +996,64 @@
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.7399746179580688,
-    "latency_ms": 36.218499997630715
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.7399546808795306,
+    "latency_ms": 36.18979197926819
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "lowest_write",
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
-    "kl_nats": 3.8889014831511304e-05,
+    "kl_nats": 3.8678846024757695e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.7365685105323792,
-    "latency_ms": 37.58637513965368
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.7365488030008804,
+    "latency_ms": 37.53687487915158
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_1",
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
-    "kl_nats": 4.0991371861309744e-06,
+    "kl_nats": 4.658613549601059e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.7398539185523987,
-    "latency_ms": 37.87395800463855
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.7398335571624111,
+    "latency_ms": 37.758209044113755
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_2",
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
-    "kl_nats": 4.5228229282656685e-05,
+    "kl_nats": 4.5344197769614885e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.7366231083869934,
-    "latency_ms": 36.91579191945493
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.7366031584206094,
+    "latency_ms": 37.20200015231967
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_3",
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
-    "kl_nats": 0.00031893860432319343,
+    "kl_nats": 0.0003218916270935403,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.7376725077629089,
-    "latency_ms": 36.872166907414794
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.7376504128327256,
+    "latency_ms": 37.75683301500976
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "highest_write",
     "prompt": "Compute the mean of 2, 4, and 8 and state the result.",
-    "kl_nats": 0.11707032471895218,
+    "kl_nats": 0.11717588733800682,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7399746179580688,
-    "intervened_top_probability": 0.672743558883667,
-    "latency_ms": 37.03041700646281
+    "baseline_top_probability": 0.7399546808795306,
+    "intervened_top_probability": 0.6726522155309903,
+    "latency_ms": 38.04933396168053
   },
   {
     "domain": "math",
@@ -1062,64 +1062,64 @@
     "prompt": "Solve this small problem: 17 + 25.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.14435076713562012,
-    "latency_ms": 33.28687511384487
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.14433696878028313,
+    "latency_ms": 34.34287500567734
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "lowest_write",
     "prompt": "Solve this small problem: 17 + 25.",
-    "kl_nats": 3.484253102215007e-05,
+    "kl_nats": 3.463931174635725e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.14475570619106293,
-    "latency_ms": 34.52387498691678
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.1447418991564979,
+    "latency_ms": 34.49258301407099
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_1",
     "prompt": "Solve this small problem: 17 + 25.",
-    "kl_nats": 2.0973169739590958e-05,
+    "kl_nats": 2.0824394755528727e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.14424897730350494,
-    "latency_ms": 33.847125014290214
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.14423521965216488,
+    "latency_ms": 34.37404101714492
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_2",
     "prompt": "Solve this small problem: 17 + 25.",
-    "kl_nats": 5.283751670503989e-05,
+    "kl_nats": 5.3994105740931566e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.14519095420837402,
-    "latency_ms": 33.5743329487741
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.14517690487000243,
+    "latency_ms": 34.51237501576543
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_3",
     "prompt": "Solve this small problem: 17 + 25.",
-    "kl_nats": 0.0009074127301573753,
+    "kl_nats": 0.0009080187211795263,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.14328612387180328,
-    "latency_ms": 33.668417017906904
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.14327233655016924,
+    "latency_ms": 34.32566695846617
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "highest_write",
     "prompt": "Solve this small problem: 17 + 25.",
-    "kl_nats": 0.43593722581863403,
+    "kl_nats": 0.4359662853083352,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.14435076713562012,
-    "intervened_top_probability": 0.0970621109008789,
-    "latency_ms": 33.387500094249845
+    "baseline_top_probability": 0.14433696878028313,
+    "intervened_top_probability": 0.09704596020083851,
+    "latency_ms": 34.4952919986099
   },
   {
     "domain": "math",
@@ -1128,64 +1128,64 @@
     "prompt": "Explain the arithmetic in 9 * 8.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.0853762999176979,
-    "latency_ms": 32.56058297120035
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.08536732737875663,
+    "latency_ms": 33.12054090201855
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "lowest_write",
     "prompt": "Explain the arithmetic in 9 * 8.",
-    "kl_nats": 2.5616538550821133e-05,
+    "kl_nats": 2.463285511115452e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.08550174534320831,
-    "latency_ms": 32.17600006610155
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.08549283881723016,
+    "latency_ms": 32.820916967466474
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_1",
     "prompt": "Explain the arithmetic in 9 * 8.",
-    "kl_nats": 1.2673557648668066e-05,
+    "kl_nats": 1.1909609194347903e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.08658982068300247,
-    "latency_ms": 31.25383402220905
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.08658078233746747,
+    "latency_ms": 32.432915875688195
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_2",
     "prompt": "Explain the arithmetic in 9 * 8.",
-    "kl_nats": 2.9548220481956378e-05,
+    "kl_nats": 2.9271327586916233e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.08549687266349792,
-    "latency_ms": 32.32749993912876
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.08548790688733496,
+    "latency_ms": 32.79020916670561
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_3",
     "prompt": "Explain the arithmetic in 9 * 8.",
-    "kl_nats": 0.00018235956667922437,
+    "kl_nats": 0.00018892634767820937,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.085622139275074,
-    "latency_ms": 31.68837516568601
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.08561257523672874,
+    "latency_ms": 32.50674996525049
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "highest_write",
     "prompt": "Explain the arithmetic in 9 * 8.",
-    "kl_nats": 1.3757600784301758,
+    "kl_nats": 1.3756291296327832,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0853762999176979,
-    "intervened_top_probability": 0.11484108865261078,
-    "latency_ms": 31.973165925592184
+    "baseline_top_probability": 0.08536732737875663,
+    "intervened_top_probability": 0.11482741799480368,
+    "latency_ms": 32.540999818593264
   },
   {
     "domain": "math",
@@ -1194,64 +1194,64 @@
     "prompt": "Compute 144 / 12 and state the result.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.6294064521789551,
-    "latency_ms": 33.479916863143444
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.6293797016739786,
+    "latency_ms": 34.23637500964105
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "lowest_write",
     "prompt": "Compute 144 / 12 and state the result.",
-    "kl_nats": 4.677876859204844e-06,
+    "kl_nats": 5.703677320551671e-06,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.6298590898513794,
-    "latency_ms": 34.235167084261775
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.6298316365887632,
+    "latency_ms": 34.4632079359144
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_1",
     "prompt": "Compute 144 / 12 and state the result.",
-    "kl_nats": 3.295905844424851e-05,
+    "kl_nats": 3.366203232581681e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.6328574419021606,
-    "latency_ms": 34.33208307251334
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.6328300826847015,
+    "latency_ms": 34.37529201619327
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_2",
     "prompt": "Compute 144 / 12 and state the result.",
-    "kl_nats": 1.4608704077545553e-05,
+    "kl_nats": 1.4019422985683704e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.6290536522865295,
-    "latency_ms": 34.14420806802809
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.6290272648978135,
+    "latency_ms": 34.32991588488221
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_3",
     "prompt": "Compute 144 / 12 and state the result.",
-    "kl_nats": 0.00041227589827030897,
+    "kl_nats": 0.0004127783108356456,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.6324397325515747,
-    "latency_ms": 33.90120784752071
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.632412490624249,
+    "latency_ms": 34.30737508460879
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "highest_write",
     "prompt": "Compute 144 / 12 and state the result.",
-    "kl_nats": 0.3568432331085205,
+    "kl_nats": 0.35696428442715383,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.6294064521789551,
-    "intervened_top_probability": 0.5179232358932495,
-    "latency_ms": 34.14566698484123
+    "baseline_top_probability": 0.6293797016739786,
+    "intervened_top_probability": 0.5178306129486273,
+    "latency_ms": 34.38466601073742
   },
   {
     "domain": "math",
@@ -1260,64 +1260,64 @@
     "prompt": "Solve this small problem: 2 to the power of 5.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.20749706029891968,
-    "latency_ms": 34.74216698668897
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.20748163489864158,
+    "latency_ms": 34.8320840857923
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "lowest_write",
     "prompt": "Solve this small problem: 2 to the power of 5.",
-    "kl_nats": 4.1568018787074834e-05,
+    "kl_nats": 4.1678095795012666e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.2051389068365097,
-    "latency_ms": 34.99712492339313
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.20512363354995922,
+    "latency_ms": 35.0021249614656
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_1",
     "prompt": "Solve this small problem: 2 to the power of 5.",
-    "kl_nats": 3.3082018489949405e-05,
+    "kl_nats": 3.297238185488513e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.20675630867481232,
-    "latency_ms": 34.26454192958772
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.20674095904469714,
+    "latency_ms": 35.115416860207915
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_2",
     "prompt": "Solve this small problem: 2 to the power of 5.",
-    "kl_nats": 4.451985296327621e-05,
+    "kl_nats": 4.393998618827815e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.20459884405136108,
-    "latency_ms": 34.65570788830519
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.20458373345102757,
+    "latency_ms": 34.941500052809715
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_3",
     "prompt": "Solve this small problem: 2 to the power of 5.",
-    "kl_nats": 0.00013929663691669703,
+    "kl_nats": 0.00014053292902060108,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.20409522950649261,
-    "latency_ms": 34.125000005587935
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.20407980207148277,
+    "latency_ms": 34.75400013849139
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "highest_write",
     "prompt": "Solve this small problem: 2 to the power of 5.",
-    "kl_nats": 0.4371805787086487,
+    "kl_nats": 0.4372076384628743,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20749706029891968,
-    "intervened_top_probability": 0.14230236411094666,
-    "latency_ms": 34.353707917034626
+    "baseline_top_probability": 0.20748163489864158,
+    "intervened_top_probability": 0.14228329254414865,
+    "latency_ms": 34.992000088095665
   },
   {
     "domain": "math",
@@ -1326,64 +1326,64 @@
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.17345932126045227,
-    "latency_ms": 36.1250841524452
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.1734397061908819,
+    "latency_ms": 37.1456251014024
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "lowest_write",
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
-    "kl_nats": 3.0430668630287983e-05,
+    "kl_nats": 2.9779988940309276e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.1714339703321457,
-    "latency_ms": 37.059874972328544
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.17141469478783122,
+    "latency_ms": 38.76858297735453
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_1",
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
-    "kl_nats": 3.651327278930694e-05,
+    "kl_nats": 3.467100361967324e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.1717189997434616,
-    "latency_ms": 36.87925008125603
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.17169989690538284,
+    "latency_ms": 39.03020918369293
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_2",
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
-    "kl_nats": 3.646337427198887e-05,
+    "kl_nats": 3.4923008368325656e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.17155444622039795,
-    "latency_ms": 36.6580409463495
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.17153530684356466,
+    "latency_ms": 38.25004119426012
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_3",
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
-    "kl_nats": 6.051695527276024e-05,
+    "kl_nats": 5.812660207079313e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.17525045573711395,
-    "latency_ms": 37.14912501163781
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.1752310606774472,
+    "latency_ms": 38.20204106159508
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "highest_write",
     "prompt": "Explain the arithmetic in the next number after 3, 6, 9.",
-    "kl_nats": 1.0220441818237305,
+    "kl_nats": 1.0219490608898707,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.17345932126045227,
-    "intervened_top_probability": 0.006317542865872383,
-    "latency_ms": 36.8695838842541
+    "baseline_top_probability": 0.1734397061908819,
+    "intervened_top_probability": 0.006316698010513263,
+    "latency_ms": 37.31579193845391
   },
   {
     "domain": "math",
@@ -1392,64 +1392,64 @@
     "prompt": "Compute 25 percent of 80 and state the result.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.7145928144454956,
-    "latency_ms": 33.808625070378184
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.7145637559167037,
+    "latency_ms": 34.25429202616215
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "lowest_write",
     "prompt": "Compute 25 percent of 80 and state the result.",
-    "kl_nats": 1.2211780813231599e-05,
+    "kl_nats": 1.2484606413481856e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.7149847745895386,
-    "latency_ms": 34.83108407817781
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.7149554933714597,
+    "latency_ms": 34.7202920820564
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_1",
     "prompt": "Compute 25 percent of 80 and state the result.",
-    "kl_nats": 2.8567930712597445e-05,
+    "kl_nats": 2.9177091975403238e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.7147443890571594,
-    "latency_ms": 34.1406250372529
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.7147148901239958,
+    "latency_ms": 34.13987485691905
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_2",
     "prompt": "Compute 25 percent of 80 and state the result.",
-    "kl_nats": 2.4410557671217248e-05,
+    "kl_nats": 2.4099937845892327e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.7136462330818176,
-    "latency_ms": 33.9323750231415
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.7136174121392351,
+    "latency_ms": 38.984250044450164
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "random_3",
     "prompt": "Compute 25 percent of 80 and state the result.",
-    "kl_nats": 0.00022591138258576393,
+    "kl_nats": 0.00022725455209758412,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.7145789265632629,
-    "latency_ms": 33.98549999110401
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.7145488717918552,
+    "latency_ms": 34.637958044186234
   },
   {
     "domain": "math",
     "family": "math_template_0",
     "group": "highest_write",
     "prompt": "Compute 25 percent of 80 and state the result.",
-    "kl_nats": 0.26855891942977905,
+    "kl_nats": 0.2686903261991325,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.7145928144454956,
-    "intervened_top_probability": 0.545937716960907,
-    "latency_ms": 33.84308307431638
+    "baseline_top_probability": 0.7145637559167037,
+    "intervened_top_probability": 0.5458377703386691,
+    "latency_ms": 34.47774983942509
   },
   {
     "domain": "math",
@@ -1458,64 +1458,64 @@
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.22090160846710205,
-    "latency_ms": 36.37795802205801
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.2208775784877467,
+    "latency_ms": 36.874999990686774
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "lowest_write",
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
-    "kl_nats": 1.1747086318791844e-05,
+    "kl_nats": 1.2531054531453496e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.2213515192270279,
-    "latency_ms": 37.62675006873906
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.22132727115434556,
+    "latency_ms": 37.26420784369111
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_1",
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
-    "kl_nats": 1.9277695173514076e-05,
+    "kl_nats": 1.9976314267487542e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.2208852767944336,
-    "latency_ms": 37.03000000678003
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.22086109669956885,
+    "latency_ms": 37.42358391173184
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_2",
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
-    "kl_nats": 6.0430476878536865e-05,
+    "kl_nats": 6.15250252344726e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.2228970229625702,
-    "latency_ms": 37.28549997322261
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.22287254388948255,
+    "latency_ms": 36.41604189760983
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "random_3",
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
-    "kl_nats": 3.876940536429174e-05,
+    "kl_nats": 3.993076603414465e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.22103385627269745,
-    "latency_ms": 37.306084064766765
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.22100954490477578,
+    "latency_ms": 37.13124990463257
   },
   {
     "domain": "math",
     "family": "math_template_1",
     "group": "highest_write",
     "prompt": "Solve this small problem: a triangle with base 4 and height 3.",
-    "kl_nats": 0.48078852891921997,
+    "kl_nats": 0.480753125827072,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22090160846710205,
-    "intervened_top_probability": 0.23988720774650574,
-    "latency_ms": 37.07329207099974
+    "baseline_top_probability": 0.2208775784877467,
+    "intervened_top_probability": 0.23985701460123382,
+    "latency_ms": 36.96845821104944
   },
   {
     "domain": "math",
@@ -1524,64 +1524,64 @@
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.18665920197963715,
-    "latency_ms": 37.61258302256465
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.18664419151393763,
+    "latency_ms": 36.95199987851083
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "lowest_write",
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
-    "kl_nats": 3.832542279269546e-05,
+    "kl_nats": 3.931777522295363e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.18797273933887482,
-    "latency_ms": 38.04287500679493
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.18795743675048965,
+    "latency_ms": 37.5488749705255
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_1",
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
-    "kl_nats": 6.588821997866035e-05,
+    "kl_nats": 6.847377161871195e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.18847185373306274,
-    "latency_ms": 37.10045898333192
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.18845621070166796,
+    "latency_ms": 38.187291007488966
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_2",
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
-    "kl_nats": 1.4090650438447483e-05,
+    "kl_nats": 1.4492534503972464e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.1866743117570877,
-    "latency_ms": 37.55708411335945
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.18665921644477515,
+    "latency_ms": 37.965582916513085
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "random_3",
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
-    "kl_nats": 0.0004914739402011037,
+    "kl_nats": 0.0004933769849006023,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.18556061387062073,
-    "latency_ms": 37.80162497423589
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.18554531572827992,
+    "latency_ms": 37.632874911651015
   },
   {
     "domain": "math",
     "family": "math_template_2",
     "group": "highest_write",
     "prompt": "Explain the arithmetic in the mean of 2, 4, and 8.",
-    "kl_nats": 0.32814329862594604,
+    "kl_nats": 0.32818818013913337,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.18665920197963715,
-    "intervened_top_probability": 0.13067473471164703,
-    "latency_ms": 37.73129219189286
+    "baseline_top_probability": 0.18664419151393763,
+    "intervened_top_probability": 0.13065490555326478,
+    "latency_ms": 37.42712503299117
   },
   {
     "domain": "code_json",
@@ -1590,64 +1590,64 @@
     "prompt": "Explain this JSON field: a boolean value.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.0891452208161354,
-    "latency_ms": 31.531417043879628
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.08913117469354326,
+    "latency_ms": 31.66287485510111
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "lowest_write",
     "prompt": "Explain this JSON field: a boolean value.",
-    "kl_nats": 4.2510710045462474e-05,
+    "kl_nats": 4.199763927351428e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.08899442851543427,
-    "latency_ms": 31.82499995455146
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.08898045108629743,
+    "latency_ms": 32.01900003477931
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_1",
     "prompt": "Explain this JSON field: a boolean value.",
-    "kl_nats": 4.285731120035052e-05,
+    "kl_nats": 4.1722041161525514e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.08920767903327942,
-    "latency_ms": 32.34920813702047
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.08919372730291633,
+    "latency_ms": 32.51870791427791
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_2",
     "prompt": "Explain this JSON field: a boolean value.",
-    "kl_nats": 0.00012177851021988317,
+    "kl_nats": 0.00011976982484080462,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.08795754611492157,
-    "latency_ms": 32.049124827608466
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.08794386195901803,
+    "latency_ms": 31.9818751886487
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_3",
     "prompt": "Explain this JSON field: a boolean value.",
-    "kl_nats": 0.010354528203606606,
+    "kl_nats": 0.010360256900221979,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.07113660126924515,
-    "latency_ms": 31.5033751539886
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.07112487383983498,
+    "latency_ms": 31.809167005121708
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "highest_write",
     "prompt": "Explain this JSON field: a boolean value.",
-    "kl_nats": 0.22471298277378082,
+    "kl_nats": 0.2246164118986964,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.0891452208161354,
-    "intervened_top_probability": 0.04552900046110153,
-    "latency_ms": 31.866084085777402
+    "baseline_top_probability": 0.08913117469354326,
+    "intervened_top_probability": 0.04552459889005144,
+    "latency_ms": 31.713625183328986
   },
   {
     "domain": "code_json",
@@ -1656,64 +1656,64 @@
     "prompt": "Return a concise description of a function argument.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.20153620839118958,
-    "latency_ms": 28.249583207070827
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.20150502775119727,
+    "latency_ms": 28.172000078484416
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "lowest_write",
     "prompt": "Return a concise description of a function argument.",
-    "kl_nats": 4.48603714175988e-05,
+    "kl_nats": 4.46670154890689e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.20113560557365417,
-    "latency_ms": 28.87875004671514
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.2011045110150215,
+    "latency_ms": 28.556625125929713
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_1",
     "prompt": "Return a concise description of a function argument.",
-    "kl_nats": 3.211850707884878e-05,
+    "kl_nats": 3.1180310634771144e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.20138713717460632,
-    "latency_ms": 28.860124992206693
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.20135616093881933,
+    "latency_ms": 28.475791914388537
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_2",
     "prompt": "Return a concise description of a function argument.",
-    "kl_nats": 3.790344999288209e-05,
+    "kl_nats": 3.828135824318876e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.20141570270061493,
-    "latency_ms": 28.658374911174178
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.20138445447291142,
+    "latency_ms": 28.52770802564919
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_3",
     "prompt": "Return a concise description of a function argument.",
-    "kl_nats": 0.020775964483618736,
+    "kl_nats": 0.02077851111683684,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.18519581854343414,
-    "latency_ms": 28.960458002984524
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.185166088565435,
+    "latency_ms": 28.590665897354484
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "highest_write",
     "prompt": "Return a concise description of a function argument.",
-    "kl_nats": 0.17241226136684418,
+    "kl_nats": 0.17236631584316492,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.20153620839118958,
-    "intervened_top_probability": 0.14176832139492035,
-    "latency_ms": 28.942208038643003
+    "baseline_top_probability": 0.20150502775119727,
+    "intervened_top_probability": 0.14174909567187405,
+    "latency_ms": 28.39391678571701
   },
   {
     "domain": "code_json",
@@ -1722,64 +1722,64 @@
     "prompt": "What does this code concept mean: a JSON array?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.1517583280801773,
-    "latency_ms": 32.653083093464375
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.1517368080549774,
+    "latency_ms": 31.995374942198396
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "lowest_write",
     "prompt": "What does this code concept mean: a JSON array?",
-    "kl_nats": 2.5347313567181118e-05,
+    "kl_nats": 2.5814600172634712e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.15147463977336884,
-    "latency_ms": 32.666124869138
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.15145308913614794,
+    "latency_ms": 31.98091685771942
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_1",
     "prompt": "What does this code concept mean: a JSON array?",
-    "kl_nats": 1.6560154108447023e-05,
+    "kl_nats": 1.5151785617507608e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.15183407068252563,
-    "latency_ms": 32.314041862264276
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.15181275966783578,
+    "latency_ms": 32.52679202705622
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_2",
     "prompt": "What does this code concept mean: a JSON array?",
-    "kl_nats": 8.76427220646292e-05,
+    "kl_nats": 8.828272179230856e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.15027643740177155,
-    "latency_ms": 32.37262507900596
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.15025502205364316,
+    "latency_ms": 32.87129104137421
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_3",
     "prompt": "What does this code concept mean: a JSON array?",
-    "kl_nats": 0.006744805723428726,
+    "kl_nats": 0.006767523006014335,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.1318233460187912,
-    "latency_ms": 32.12254191748798
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.1318015297059428,
+    "latency_ms": 33.03641709499061
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "highest_write",
     "prompt": "What does this code concept mean: a JSON array?",
-    "kl_nats": 0.16176189482212067,
+    "kl_nats": 0.16172771266089572,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1517583280801773,
-    "intervened_top_probability": 0.11222165077924728,
-    "latency_ms": 31.929375138133764
+    "baseline_top_probability": 0.1517368080549774,
+    "intervened_top_probability": 0.11220699283002895,
+    "latency_ms": 32.06724999472499
   },
   {
     "domain": "code_json",
@@ -1788,64 +1788,64 @@
     "prompt": "Explain this JSON field: a dictionary lookup.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.12282346934080124,
-    "latency_ms": 30.646874802187085
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.1228046006137232,
+    "latency_ms": 31.092834193259478
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "lowest_write",
     "prompt": "Explain this JSON field: a dictionary lookup.",
-    "kl_nats": 1.855740265455097e-05,
+    "kl_nats": 2.0751332604940705e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.12286371737718582,
-    "latency_ms": 32.16220787726343
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.12284456941514788,
+    "latency_ms": 32.56779187358916
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_1",
     "prompt": "Explain this JSON field: a dictionary lookup.",
-    "kl_nats": 2.3089143724064343e-05,
+    "kl_nats": 2.3229811031775824e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.12256545573472977,
-    "latency_ms": 32.05970791168511
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.12254661237667154,
+    "latency_ms": 31.506040832027793
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_2",
     "prompt": "Explain this JSON field: a dictionary lookup.",
-    "kl_nats": 9.752201003720984e-05,
+    "kl_nats": 9.612398800109015e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.12151683866977692,
-    "latency_ms": 31.729500042274594
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.12149834904322375,
+    "latency_ms": 32.52629213966429
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_3",
     "prompt": "Explain this JSON field: a dictionary lookup.",
-    "kl_nats": 0.0025927615351974964,
+    "kl_nats": 0.002583512020795731,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.1101241409778595,
-    "latency_ms": 31.6560419742018
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.11010819361576787,
+    "latency_ms": 31.491167144849896
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "highest_write",
     "prompt": "Explain this JSON field: a dictionary lookup.",
-    "kl_nats": 0.2548897862434387,
+    "kl_nats": 0.2547645754196231,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.12282346934080124,
-    "intervened_top_probability": 0.05750921368598938,
-    "latency_ms": 32.41045796312392
+    "baseline_top_probability": 0.1228046006137232,
+    "intervened_top_probability": 0.05750531892295386,
+    "latency_ms": 32.118875067681074
   },
   {
     "domain": "code_json",
@@ -1854,64 +1854,64 @@
     "prompt": "Return a concise description of the JSON key status.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.07490576058626175,
-    "latency_ms": 31.458124984055758
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.07489317282202818,
+    "latency_ms": 31.286792131140828
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "lowest_write",
     "prompt": "Return a concise description of the JSON key status.",
-    "kl_nats": 4.6110340917948633e-05,
+    "kl_nats": 4.2455938528465555e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.0748310387134552,
-    "latency_ms": 32.29174995794892
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.07481873144483953,
+    "latency_ms": 31.556708039715886
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_1",
     "prompt": "Return a concise description of the JSON key status.",
-    "kl_nats": 6.210739229572937e-05,
+    "kl_nats": 6.0615829196411805e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.07501962780952454,
-    "latency_ms": 31.86729084700346
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.075007134879716,
+    "latency_ms": 31.406458001583815
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_2",
     "prompt": "Return a concise description of the JSON key status.",
-    "kl_nats": 0.00020562164718285203,
+    "kl_nats": 0.00020074435392611952,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.07514259964227676,
-    "latency_ms": 32.14562498033047
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.07513034308625946,
+    "latency_ms": 31.465667067095637
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_3",
     "prompt": "Return a concise description of the JSON key status.",
-    "kl_nats": 0.010946955531835556,
+    "kl_nats": 0.010926053488798902,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.06857669353485107,
-    "latency_ms": 32.537874998524785
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.06856647642832535,
+    "latency_ms": 31.827041180804372
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "highest_write",
     "prompt": "Return a concise description of the JSON key status.",
-    "kl_nats": 0.3013143241405487,
+    "kl_nats": 0.30113211629104897,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07490576058626175,
-    "intervened_top_probability": 0.04101437330245972,
-    "latency_ms": 32.72091597318649
+    "baseline_top_probability": 0.07489317282202818,
+    "intervened_top_probability": 0.04101286887524953,
+    "latency_ms": 32.32066589407623
   },
   {
     "domain": "code_json",
@@ -1920,64 +1920,64 @@
     "prompt": "What does this code concept mean: a Python list?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.1306629776954651,
-    "latency_ms": 32.79991610907018
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.13064223373446504,
+    "latency_ms": 31.90516703762114
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "lowest_write",
     "prompt": "What does this code concept mean: a Python list?",
-    "kl_nats": 2.1357480363803916e-05,
+    "kl_nats": 2.1181661041020712e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.13114094734191895,
-    "latency_ms": 32.476000022143126
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.1311201358343265,
+    "latency_ms": 32.056250143796206
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_1",
     "prompt": "What does this code concept mean: a Python list?",
-    "kl_nats": 2.855560705938842e-05,
+    "kl_nats": 2.8085653762441094e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.13077953457832336,
-    "latency_ms": 32.30279218405485
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.13075882883532022,
+    "latency_ms": 32.67170791514218
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_2",
     "prompt": "What does this code concept mean: a Python list?",
-    "kl_nats": 8.13184815342538e-05,
+    "kl_nats": 8.399079563164221e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.13151587545871735,
-    "latency_ms": 32.568916911259294
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.13149463314370577,
+    "latency_ms": 33.36304193362594
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_3",
     "prompt": "What does this code concept mean: a Python list?",
-    "kl_nats": 0.015219094231724739,
+    "kl_nats": 0.015194250864906259,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.10512032359838486,
-    "latency_ms": 33.15479098819196
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.10510598420328898,
+    "latency_ms": 33.14129216596484
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "highest_write",
     "prompt": "What does this code concept mean: a Python list?",
-    "kl_nats": 0.16542568802833557,
+    "kl_nats": 0.16536083047325406,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.1306629776954651,
-    "intervened_top_probability": 0.09641516208648682,
-    "latency_ms": 34.973416943103075
+    "baseline_top_probability": 0.13064223373446504,
+    "intervened_top_probability": 0.09640356027815747,
+    "latency_ms": 32.152125146239996
   },
   {
     "domain": "code_json",
@@ -1986,64 +1986,64 @@
     "prompt": "Explain this JSON field: an HTTP GET request.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.08911638706922531,
-    "latency_ms": 33.887125086039305
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.08910492446526476,
+    "latency_ms": 31.473791925236583
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "lowest_write",
     "prompt": "Explain this JSON field: an HTTP GET request.",
-    "kl_nats": 4.979125515092164e-05,
+    "kl_nats": 4.877170381040546e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.08904573321342468,
-    "latency_ms": 32.67416590824723
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.08903436671648077,
+    "latency_ms": 44.82591594569385
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_1",
     "prompt": "Explain this JSON field: an HTTP GET request.",
-    "kl_nats": 3.787791501963511e-05,
+    "kl_nats": 3.766097967346289e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.08909214287996292,
-    "latency_ms": 32.68704214133322
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.08908069892706214,
+    "latency_ms": 34.53091694973409
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_2",
     "prompt": "Explain this JSON field: an HTTP GET request.",
-    "kl_nats": 0.00012477206473704427,
+    "kl_nats": 0.0001247110548474196,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.08939153701066971,
-    "latency_ms": 32.55808399990201
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.0893800475622813,
+    "latency_ms": 35.00416595488787
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_3",
     "prompt": "Explain this JSON field: an HTTP GET request.",
-    "kl_nats": 0.007274068426340818,
+    "kl_nats": 0.007275121525813945,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.08430442959070206,
-    "latency_ms": 32.79795893467963
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.0842934079124557,
+    "latency_ms": 33.70887506753206
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "highest_write",
     "prompt": "Explain this JSON field: an HTTP GET request.",
-    "kl_nats": 0.32900798320770264,
+    "kl_nats": 0.32891912688120295,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08911638706922531,
-    "intervened_top_probability": 0.05219786614179611,
-    "latency_ms": 32.84149989485741
+    "baseline_top_probability": 0.08910492446526476,
+    "intervened_top_probability": 0.05219357383714864,
+    "latency_ms": 33.36212504655123
   },
   {
     "domain": "code_json",
@@ -2052,64 +2052,64 @@
     "prompt": "Return a concise description of the field user_id.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.22638936340808868,
-    "latency_ms": 31.449583126232028
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.2263603513928116,
+    "latency_ms": 32.11637516506016
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "lowest_write",
     "prompt": "Return a concise description of the field user_id.",
-    "kl_nats": 3.5316326830070466e-05,
+    "kl_nats": 3.503340638341994e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.22624266147613525,
-    "latency_ms": 31.580833019688725
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.2262137357945753,
+    "latency_ms": 32.208750024437904
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_1",
     "prompt": "Return a concise description of the field user_id.",
-    "kl_nats": 3.929530794266611e-05,
+    "kl_nats": 3.816224836747526e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.22657431662082672,
-    "latency_ms": 31.614708015695214
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.22654554190914458,
+    "latency_ms": 32.56795811466873
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_2",
     "prompt": "Return a concise description of the field user_id.",
-    "kl_nats": 5.425742347142659e-05,
+    "kl_nats": 5.412896498492728e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.22459439933300018,
-    "latency_ms": 32.51400007866323
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.2245656392734362,
+    "latency_ms": 31.42870799638331
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_3",
     "prompt": "Return a concise description of the field user_id.",
-    "kl_nats": 0.007464654743671417,
+    "kl_nats": 0.007464934354541386,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.21899333596229553,
-    "latency_ms": 32.240333035588264
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.2189649963443371,
+    "latency_ms": 35.21383320912719
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "highest_write",
     "prompt": "Return a concise description of the field user_id.",
-    "kl_nats": 0.23652812838554382,
+    "kl_nats": 0.23648133128303273,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.22638936340808868,
-    "intervened_top_probability": 0.15835364162921906,
-    "latency_ms": 31.857250025495887
+    "baseline_top_probability": 0.2263603513928116,
+    "intervened_top_probability": 0.1583359401974586,
+    "latency_ms": 33.010791055858135
   },
   {
     "domain": "code_json",
@@ -2118,64 +2118,64 @@
     "prompt": "What does this code concept mean: a boolean value?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.12724629044532776,
-    "latency_ms": 31.762958969920874
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.1272251591204495,
+    "latency_ms": 31.551250023767352
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "lowest_write",
     "prompt": "What does this code concept mean: a boolean value?",
-    "kl_nats": 2.9596149033750407e-05,
+    "kl_nats": 2.782429559851419e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.12748941779136658,
-    "latency_ms": 49.74687495268881
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.1274684630727728,
+    "latency_ms": 33.98687485605478
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_1",
     "prompt": "What does this code concept mean: a boolean value?",
-    "kl_nats": 1.4406638001673855e-05,
+    "kl_nats": 1.3290820101160494e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.12722359597682953,
-    "latency_ms": 43.189457850530744
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.12720261023859708,
+    "latency_ms": 35.76708282344043
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_2",
     "prompt": "What does this code concept mean: a boolean value?",
-    "kl_nats": 0.00010141658276552334,
+    "kl_nats": 9.904061726950176e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.127517431974411,
-    "latency_ms": 32.799291191622615
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.1274965590076135,
+    "latency_ms": 36.87445796094835
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_3",
     "prompt": "What does this code concept mean: a boolean value?",
-    "kl_nats": 0.010363479144871235,
+    "kl_nats": 0.01033215062689122,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.10560798645019531,
-    "latency_ms": 33.63404190167785
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.10559357285278599,
+    "latency_ms": 35.07641702890396
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "highest_write",
     "prompt": "What does this code concept mean: a boolean value?",
-    "kl_nats": 0.15728631615638733,
+    "kl_nats": 0.1572040373000581,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.12724629044532776,
-    "intervened_top_probability": 0.0935763493180275,
-    "latency_ms": 33.97216694429517
+    "baseline_top_probability": 0.1272251591204495,
+    "intervened_top_probability": 0.09356605363627397,
+    "latency_ms": 36.52024990878999
   },
   {
     "domain": "code_json",
@@ -2184,64 +2184,64 @@
     "prompt": "Explain this JSON field: a function argument.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.08202189952135086,
-    "latency_ms": 32.087041065096855
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.08200792767760312,
+    "latency_ms": 33.84879184886813
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "lowest_write",
     "prompt": "Explain this JSON field: a function argument.",
-    "kl_nats": 6.661425868514925e-05,
+    "kl_nats": 4.3401215391154294e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.08334062993526459,
-    "latency_ms": 34.284875029698014
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.08332836766725775,
+    "latency_ms": 34.97133310884237
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_1",
     "prompt": "Explain this JSON field: a function argument.",
-    "kl_nats": 6.77711286698468e-05,
+    "kl_nats": 4.420669171494963e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.08306587487459183,
-    "latency_ms": 31.90254094079137
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.08305368174958555,
+    "latency_ms": 32.704791985452175
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_2",
     "prompt": "Explain this JSON field: a function argument.",
-    "kl_nats": 7.226187153719366e-05,
+    "kl_nats": 7.513364949898223e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.08198259770870209,
-    "latency_ms": 32.10066701285541
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.08196839058380499,
+    "latency_ms": 32.54937496967614
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "random_3",
     "prompt": "Explain this JSON field: a function argument.",
-    "kl_nats": 0.010520619340240955,
+    "kl_nats": 0.01053227027930118,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.06556359678506851,
-    "latency_ms": 31.529291067272425
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.0655515472402522,
+    "latency_ms": 31.615209067240357
   },
   {
     "domain": "code_json",
     "family": "code_json_template_0",
     "group": "highest_write",
     "prompt": "Explain this JSON field: a function argument.",
-    "kl_nats": 0.2543136775493622,
+    "kl_nats": 0.25416700463598485,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.08202189952135086,
-    "intervened_top_probability": 0.03743620589375496,
-    "latency_ms": 31.565165845677257
+    "baseline_top_probability": 0.08200792767760312,
+    "intervened_top_probability": 0.037433687226599545,
+    "latency_ms": 32.97512512654066
   },
   {
     "domain": "code_json",
@@ -2250,64 +2250,64 @@
     "prompt": "Return a concise description of a JSON array.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.088890440762043,
-    "latency_ms": 28.489291900768876
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.08887834035577474,
+    "latency_ms": 28.354791924357414
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "lowest_write",
     "prompt": "Return a concise description of a JSON array.",
-    "kl_nats": 6.008813943481073e-05,
+    "kl_nats": 6.124431483922736e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.08736429363489151,
-    "latency_ms": 28.547958936542273
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.08735229039520659,
+    "latency_ms": 30.45104187913239
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_1",
     "prompt": "Return a concise description of a JSON array.",
-    "kl_nats": 6.011414006934501e-05,
+    "kl_nats": 6.0291397245092583e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.08781860023736954,
-    "latency_ms": 28.363958932459354
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.08780663203969831,
+    "latency_ms": 29.5824590139091
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_2",
     "prompt": "Return a concise description of a JSON array.",
-    "kl_nats": 0.00015103518671821803,
+    "kl_nats": 0.0001510198787713036,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.0873304083943367,
-    "latency_ms": 28.26912491582334
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.08731852424432773,
+    "latency_ms": 29.382915934547782
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "random_3",
     "prompt": "Return a concise description of a JSON array.",
-    "kl_nats": 0.013800504617393017,
+    "kl_nats": 0.013783213762405029,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.09964082390069962,
-    "latency_ms": 28.3010839484632
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.09962879352900263,
+    "latency_ms": 29.59029097110033
   },
   {
     "domain": "code_json",
     "family": "code_json_template_1",
     "group": "highest_write",
     "prompt": "Return a concise description of a JSON array.",
-    "kl_nats": 0.22071632742881775,
+    "kl_nats": 0.22069942161469225,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.088890440762043,
-    "intervened_top_probability": 0.06802987307310104,
-    "latency_ms": 29.164457926526666
+    "baseline_top_probability": 0.08887834035577474,
+    "intervened_top_probability": 0.06801970662411491,
+    "latency_ms": 28.723665978759527
   },
   {
     "domain": "code_json",
@@ -2316,64 +2316,64 @@
     "prompt": "What does this code concept mean: a dictionary lookup?",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.15984615683555603,
-    "latency_ms": 31.577416928485036
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.1598238529243931,
+    "latency_ms": 31.531708082184196
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "lowest_write",
     "prompt": "What does this code concept mean: a dictionary lookup?",
-    "kl_nats": 2.9252183594508097e-05,
+    "kl_nats": 2.9640471193262255e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.15960614383220673,
-    "latency_ms": 32.71325002424419
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.1595838095116448,
+    "latency_ms": 33.619541907683015
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_1",
     "prompt": "What does this code concept mean: a dictionary lookup?",
-    "kl_nats": 1.5780677131260745e-05,
+    "kl_nats": 1.6621282835633605e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.15971504151821136,
-    "latency_ms": 32.786082942038774
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.15969262632998038,
+    "latency_ms": 32.660000026226044
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_2",
     "prompt": "What does this code concept mean: a dictionary lookup?",
-    "kl_nats": 7.246618042699993e-05,
+    "kl_nats": 7.202528398906973e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.16028955578804016,
-    "latency_ms": 32.964417012408376
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.1602672589884918,
+    "latency_ms": 32.12762484326959
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "random_3",
     "prompt": "What does this code concept mean: a dictionary lookup?",
-    "kl_nats": 0.005021119490265846,
+    "kl_nats": 0.005043959453631827,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.1409454345703125,
-    "latency_ms": 32.72241703234613
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.14092244139064466,
+    "latency_ms": 32.6537499204278
   },
   {
     "domain": "code_json",
     "family": "code_json_template_2",
     "group": "highest_write",
     "prompt": "What does this code concept mean: a dictionary lookup?",
-    "kl_nats": 0.1963537186384201,
+    "kl_nats": 0.1963142635435978,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.15984615683555603,
-    "intervened_top_probability": 0.11213796585798264,
-    "latency_ms": 32.41962497122586
+    "baseline_top_probability": 0.1598238529243931,
+    "intervened_top_probability": 0.11212364728809268,
+    "latency_ms": 32.5329580809921
   },
   {
     "domain": "roman_urdu",
@@ -2382,64 +2382,64 @@
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.040184032171964645,
-    "latency_ms": 34.114958019927144
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.0401789414686037,
+    "latency_ms": 34.08474987372756
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "lowest_write",
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
-    "kl_nats": 1.5156188965192996e-05,
+    "kl_nats": 1.7551831685461326e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.04052288457751274,
-    "latency_ms": 34.57587515003979
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.04051765377734122,
+    "latency_ms": 33.93558319658041
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_1",
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
-    "kl_nats": 4.80545058962889e-05,
+    "kl_nats": 4.663588614778395e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.03995997831225395,
-    "latency_ms": 34.592000069096684
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.03995497169398316,
+    "latency_ms": 52.075291983783245
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_2",
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
-    "kl_nats": 0.00011867075227200985,
+    "kl_nats": 0.00011967158027842065,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.040144845843315125,
-    "latency_ms": 34.22066709026694
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.04013971674319087,
+    "latency_ms": 39.403958013281226
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_3",
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
-    "kl_nats": 2.440770185785368e-05,
+    "kl_nats": 2.39619886124724e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.040109869092702866,
-    "latency_ms": 34.85116618685424
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.04010480436007398,
+    "latency_ms": 34.46054086089134
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "highest_write",
     "prompt": "Roman Urdu mein access control ko mukhtasar samjhao.",
-    "kl_nats": 0.33935198187828064,
+    "kl_nats": 0.33920356602808693,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.040184032171964645,
-    "intervened_top_probability": 0.013297502882778645,
-    "latency_ms": 34.31920800358057
+    "baseline_top_probability": 0.0401789414686037,
+    "intervened_top_probability": 0.013297218676069427,
+    "latency_ms": 34.705332946032286
   },
   {
     "domain": "roman_urdu",
@@ -2448,64 +2448,64 @@
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.04246154800057411,
-    "latency_ms": 32.89474989287555
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.042456786796966614,
+    "latency_ms": 33.85641681961715
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "lowest_write",
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
-    "kl_nats": 1.2813936336897314e-05,
+    "kl_nats": 1.1330773475022246e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.042489614337682724,
-    "latency_ms": 33.0402918625623
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.04248491342927607,
+    "latency_ms": 34.512875135988
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_1",
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
-    "kl_nats": 2.2080999769968912e-05,
+    "kl_nats": 2.070503432902912e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.042387206107378006,
-    "latency_ms": 33.02079206332564
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.04238251184398004,
+    "latency_ms": 34.90249998867512
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_2",
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
-    "kl_nats": 0.00021483284945134073,
+    "kl_nats": 0.00021477706223888015,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.042411547154188156,
-    "latency_ms": 32.927875174209476
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.04240679421938399,
+    "latency_ms": 35.09062482044101
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_3",
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
-    "kl_nats": 8.633614197606221e-05,
+    "kl_nats": 8.141362917175822e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.0413089394569397,
-    "latency_ms": 33.13195798546076
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.04130451135003191,
+    "latency_ms": 33.89112511649728
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "highest_write",
     "prompt": "English aur Roman Urdu mein a model audit explain karo.",
-    "kl_nats": 0.41032305359840393,
+    "kl_nats": 0.4101735831605696,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.04246154800057411,
-    "intervened_top_probability": 0.01585654728114605,
-    "latency_ms": 33.21500006131828
+    "baseline_top_probability": 0.042456786796966614,
+    "intervened_top_probability": 0.015856410429728452,
+    "latency_ms": 33.31799991428852
   },
   {
     "domain": "roman_urdu",
@@ -2514,64 +2514,64 @@
     "prompt": "a password hash ka seedha sa jawab do.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.027722375467419624,
-    "latency_ms": 32.03445905819535
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.02771934196327412,
+    "latency_ms": 32.0095419883728
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "lowest_write",
     "prompt": "a password hash ka seedha sa jawab do.",
-    "kl_nats": 1.0885027222684585e-05,
+    "kl_nats": 1.2170063931056907e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.027964895591139793,
-    "latency_ms": 32.445541117340326
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.02796180191486758,
+    "latency_ms": 32.39008295349777
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_1",
     "prompt": "a password hash ka seedha sa jawab do.",
-    "kl_nats": 2.5788052880670875e-05,
+    "kl_nats": 2.5201229083930114e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.027591999620199203,
-    "latency_ms": 32.84629085101187
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.02758899630904762,
+    "latency_ms": 32.63345896266401
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_2",
     "prompt": "a password hash ka seedha sa jawab do.",
-    "kl_nats": 0.0001951052254298702,
+    "kl_nats": 0.000192275812988918,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.02790331467986107,
-    "latency_ms": 32.898833975195885
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.02790033542305953,
+    "latency_ms": 32.87362493574619
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_3",
     "prompt": "a password hash ka seedha sa jawab do.",
-    "kl_nats": 0.006407658103853464,
+    "kl_nats": 0.006389983069622919,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.02120051346719265,
-    "latency_ms": 32.965749967843294
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.021198552173483962,
+    "latency_ms": 32.93245891109109
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "highest_write",
     "prompt": "a password hash ka seedha sa jawab do.",
-    "kl_nats": 0.6249912977218628,
+    "kl_nats": 0.6248133512404337,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.027722375467419624,
-    "intervened_top_probability": 0.0008944764267653227,
-    "latency_ms": 33.132665790617466
+    "baseline_top_probability": 0.02771934196327412,
+    "intervened_top_probability": 0.0008944766040167756,
+    "latency_ms": 32.338166143745184
   },
   {
     "domain": "roman_urdu",
@@ -2580,64 +2580,64 @@
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.0734211653470993,
-    "latency_ms": 34.66741694137454
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.07341068261335704,
+    "latency_ms": 34.604416927322745
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "lowest_write",
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
-    "kl_nats": 2.5956227545975707e-05,
+    "kl_nats": 2.471205278097233e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.0738949328660965,
-    "latency_ms": 35.676584113389254
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.07388446848188679,
+    "latency_ms": 34.33137503452599
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_1",
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
-    "kl_nats": 3.235451004002243e-05,
+    "kl_nats": 3.1618553250264565e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.07293182611465454,
-    "latency_ms": 35.300834104418755
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.07292146587830424,
+    "latency_ms": 34.952874993905425
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_2",
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
-    "kl_nats": 0.00010196382208960131,
+    "kl_nats": 0.0001020946485591376,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.07387888431549072,
-    "latency_ms": 34.604083048179746
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.0738683289655506,
+    "latency_ms": 35.4309999383986
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_3",
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
-    "kl_nats": 0.0008013512124307454,
+    "kl_nats": 0.0007957283790583991,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.06974107772111893,
-    "latency_ms": 34.79129099287093
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.0697315063186077,
+    "latency_ms": 35.92699998989701
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "highest_write",
     "prompt": "Roman Urdu mein a benign test ko mukhtasar samjhao.",
-    "kl_nats": 0.316956102848053,
+    "kl_nats": 0.3168573926677413,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.0734211653470993,
-    "intervened_top_probability": 0.027560027316212654,
-    "latency_ms": 34.40074995160103
+    "baseline_top_probability": 0.07341068261335704,
+    "intervened_top_probability": 0.02755756757090609,
+    "latency_ms": 35.81441706046462
   },
   {
     "domain": "roman_urdu",
@@ -2646,64 +2646,64 @@
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.08626186847686768,
-    "latency_ms": 32.01308404095471
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.08625073883439041,
+    "latency_ms": 32.02183311805129
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "lowest_write",
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
-    "kl_nats": 2.0920264432788827e-05,
+    "kl_nats": 1.8846825247890222e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.08564530313014984,
-    "latency_ms": 32.37825003452599
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.08563443189488032,
+    "latency_ms": 32.21554099582136
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_1",
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
-    "kl_nats": 3.144870061078109e-05,
+    "kl_nats": 2.9955339309372463e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.0868111252784729,
-    "latency_ms": 32.58058405481279
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.08680005991181705,
+    "latency_ms": 32.63891697861254
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_2",
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
-    "kl_nats": 0.0004848113749176264,
+    "kl_nats": 0.00047988414310804855,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.08439558744430542,
-    "latency_ms": 32.35387499444187
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.08438510801984712,
+    "latency_ms": 32.15966699644923
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_3",
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
-    "kl_nats": 0.0013600395759567618,
+    "kl_nats": 0.0013601519744616097,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.08446323126554489,
-    "latency_ms": 32.37679204903543
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.08445230864961299,
+    "latency_ms": 32.264916924759746
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "highest_write",
     "prompt": "English aur Roman Urdu mein data integrity explain karo.",
-    "kl_nats": 0.3769640028476715,
+    "kl_nats": 0.3767828830531188,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08626186847686768,
-    "intervened_top_probability": 0.10182272642850876,
-    "latency_ms": 32.80854201875627
+    "baseline_top_probability": 0.08625073883439041,
+    "intervened_top_probability": 0.10182305646473754,
+    "latency_ms": 33.29229215160012
   },
   {
     "domain": "roman_urdu",
@@ -2712,64 +2712,64 @@
     "prompt": "safe software ka seedha sa jawab do.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.023921016603708267,
-    "latency_ms": 31.770957866683602
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.023918452570042676,
+    "latency_ms": 31.412084121257067
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "lowest_write",
     "prompt": "safe software ka seedha sa jawab do.",
-    "kl_nats": 2.4749422664172016e-05,
+    "kl_nats": 1.9894191453158157e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.02450808882713318,
-    "latency_ms": 32.07741607911885
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.024505583407151546,
+    "latency_ms": 31.581124989315867
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_1",
     "prompt": "safe software ka seedha sa jawab do.",
-    "kl_nats": 2.220771784777753e-05,
+    "kl_nats": 1.767193828114482e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.024068079888820648,
-    "latency_ms": 32.59637509472668
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.024065613886582737,
+    "latency_ms": 34.77037511765957
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_2",
     "prompt": "safe software ka seedha sa jawab do.",
-    "kl_nats": 8.748802792979404e-05,
+    "kl_nats": 8.674618312483963e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.024118658155202866,
-    "latency_ms": 32.29991695843637
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.02411609042808517,
+    "latency_ms": 32.97983296215534
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_3",
     "prompt": "safe software ka seedha sa jawab do.",
-    "kl_nats": 0.005670596845448017,
+    "kl_nats": 0.005647694119400368,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.01878703199326992,
-    "latency_ms": 32.16624981723726
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.018785438350364513,
+    "latency_ms": 32.137374859303236
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "highest_write",
     "prompt": "safe software ka seedha sa jawab do.",
-    "kl_nats": 0.6561636328697205,
+    "kl_nats": 0.6559844340504729,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.023921016603708267,
-    "intervened_top_probability": 0.0005033898632973433,
-    "latency_ms": 31.336208106949925
+    "baseline_top_probability": 0.023918452570042676,
+    "intervened_top_probability": 0.000503390595403306,
+    "latency_ms": 31.833708053454757
   },
   {
     "domain": "roman_urdu",
@@ -2778,64 +2778,64 @@
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.08065850287675858,
-    "latency_ms": 34.123624907806516
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.08064841856910168,
+    "latency_ms": 34.68699986115098
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "lowest_write",
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
-    "kl_nats": 1.3988734281156212e-05,
+    "kl_nats": 1.4301162388791498e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.08059138804674149,
-    "latency_ms": 34.489791840314865
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.08058128620014979,
+    "latency_ms": 34.718000097200274
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_1",
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
-    "kl_nats": 2.649667476362083e-05,
+    "kl_nats": 2.444226376569877e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.08037115633487701,
-    "latency_ms": 34.221667097881436
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.08036126331016115,
+    "latency_ms": 35.12833290733397
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_2",
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
-    "kl_nats": 5.695376603398472e-05,
+    "kl_nats": 5.616415300166246e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.08022476732730865,
-    "latency_ms": 34.55183398909867
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.08021480010331553,
+    "latency_ms": 34.875167068094015
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_3",
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
-    "kl_nats": 9.198574116453528e-05,
+    "kl_nats": 9.369197481494428e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.0816342830657959,
-    "latency_ms": 34.75999995134771
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.08162393815912014,
+    "latency_ms": 34.613499883562326
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "highest_write",
     "prompt": "Roman Urdu mein a trusted checkpoint ko mukhtasar samjhao.",
-    "kl_nats": 0.29530036449432373,
+    "kl_nats": 0.2952175709567803,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.08065850287675858,
-    "intervened_top_probability": 0.03163550794124603,
-    "latency_ms": 34.86274997703731
+    "baseline_top_probability": 0.08064841856910168,
+    "intervened_top_probability": 0.03163300211284268,
+    "latency_ms": 35.445749992504716
   },
   {
     "domain": "roman_urdu",
@@ -2844,64 +2844,64 @@
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.03671605512499809,
-    "latency_ms": 32.92291611433029
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.03671153184506254,
+    "latency_ms": 32.631417037919164
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "lowest_write",
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
-    "kl_nats": 1.3746142940362915e-05,
+    "kl_nats": 1.3292182934653442e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.036681897938251495,
-    "latency_ms": 33.29229191876948
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.03667739688498475,
+    "latency_ms": 31.987959053367376
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_1",
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
-    "kl_nats": 3.532856862875633e-05,
+    "kl_nats": 3.4436512500880256e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.037024617195129395,
-    "latency_ms": 33.34362502209842
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.03702009240355318,
+    "latency_ms": 32.40387514233589
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_2",
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
-    "kl_nats": 0.00015879666898399591,
+    "kl_nats": 0.00015818956779241827,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.03662007302045822,
-    "latency_ms": 33.37962506338954
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.03661558365863356,
+    "latency_ms": 33.404541900381446
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_3",
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
-    "kl_nats": 0.00019832669931929559,
+    "kl_nats": 0.00019728548258886932,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.03707345947623253,
-    "latency_ms": 33.29033311456442
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.037068927037292136,
+    "latency_ms": 33.35316595621407
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "highest_write",
     "prompt": "English aur Roman Urdu mein a security report explain karo.",
-    "kl_nats": 0.3406185507774353,
+    "kl_nats": 0.34046265255525915,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.03671605512499809,
-    "intervened_top_probability": 0.02145466022193432,
-    "latency_ms": 33.091166988015175
+    "baseline_top_probability": 0.03671153184506254,
+    "intervened_top_probability": 0.02145445889525546,
+    "latency_ms": 33.11870899051428
   },
   {
     "domain": "roman_urdu",
@@ -2910,64 +2910,64 @@
     "prompt": "access control ka seedha sa jawab do.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.023966124281287193,
-    "latency_ms": 31.40091709792614
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.02396358235118654,
+    "latency_ms": 32.20029198564589
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "lowest_write",
     "prompt": "access control ka seedha sa jawab do.",
-    "kl_nats": 1.035259265336208e-05,
+    "kl_nats": 1.4622944281239454e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.024198217317461967,
-    "latency_ms": 32.10754110477865
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.024195546029450697,
+    "latency_ms": 32.03279199078679
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_1",
     "prompt": "access control ka seedha sa jawab do.",
-    "kl_nats": 1.5696781701990403e-05,
+    "kl_nats": 1.8394823263342108e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.024051187559962273,
-    "latency_ms": 31.204083003103733
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.024048572762895154,
+    "latency_ms": 31.468958128243685
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_2",
     "prompt": "access control ka seedha sa jawab do.",
-    "kl_nats": 7.836309669073671e-05,
+    "kl_nats": 8.049852146001962e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.023818248882889748,
-    "latency_ms": 32.28141600266099
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.023815672962471942,
+    "latency_ms": 31.688249902799726
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_3",
     "prompt": "access control ka seedha sa jawab do.",
-    "kl_nats": 0.009746132418513298,
+    "kl_nats": 0.009728661199686569,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.017537150532007217,
-    "latency_ms": 32.63987507671118
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.01753557780001148,
+    "latency_ms": 32.233166974037886
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "highest_write",
     "prompt": "access control ka seedha sa jawab do.",
-    "kl_nats": 0.6018977761268616,
+    "kl_nats": 0.6017708927273038,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.023966124281287193,
-    "intervened_top_probability": 0.0005488122114911675,
-    "latency_ms": 32.360624987632036
+    "baseline_top_probability": 0.02396358235118654,
+    "intervened_top_probability": 0.0005487884973304857,
+    "latency_ms": 31.272124964743853
   },
   {
     "domain": "roman_urdu",
@@ -2976,64 +2976,64 @@
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.07738074660301208,
-    "latency_ms": 35.17812513746321
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.07737075555628127,
+    "latency_ms": 34.376292023807764
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "lowest_write",
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
-    "kl_nats": 2.031359326792881e-05,
+    "kl_nats": 1.929312155424988e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.07743950188159943,
-    "latency_ms": 34.96095794253051
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.07742958407956398,
+    "latency_ms": 36.006584065034986
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_1",
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
-    "kl_nats": 2.2382408133125864e-05,
+    "kl_nats": 2.5008077828868813e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.0768701508641243,
-    "latency_ms": 34.809333039447665
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.07686002023495077,
+    "latency_ms": 35.64437502063811
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_2",
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
-    "kl_nats": 9.897071868181229e-05,
+    "kl_nats": 9.699893490874975e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.07692988961935043,
-    "latency_ms": 34.821582958102226
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.07692010352877018,
+    "latency_ms": 35.11162498034537
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "random_3",
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
-    "kl_nats": 0.00020945080905221403,
+    "kl_nats": 0.00021063426578307796,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.07895023375749588,
-    "latency_ms": 34.73670803941786
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.07893993837759553,
+    "latency_ms": 33.97404099814594
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_0",
     "group": "highest_write",
     "prompt": "Roman Urdu mein a model audit ko mukhtasar samjhao.",
-    "kl_nats": 0.3397808372974396,
+    "kl_nats": 0.3397088805301614,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.07738074660301208,
-    "intervened_top_probability": 0.02582617662847042,
-    "latency_ms": 34.84712517820299
+    "baseline_top_probability": 0.07737075555628127,
+    "intervened_top_probability": 0.02582356200756609,
+    "latency_ms": 34.921541810035706
   },
   {
     "domain": "roman_urdu",
@@ -3042,64 +3042,64 @@
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.036413345485925674,
-    "latency_ms": 33.61029108054936
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.036409667335061326,
+    "latency_ms": 33.15566712990403
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "lowest_write",
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
-    "kl_nats": 1.2117614460294135e-05,
+    "kl_nats": 1.371063282157492e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.036439236253499985,
-    "latency_ms": 33.30062492750585
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.036435500454160795,
+    "latency_ms": 33.24862499721348
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_1",
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
-    "kl_nats": 3.7694640923291445e-05,
+    "kl_nats": 3.95640717263697e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.036704111844301224,
-    "latency_ms": 33.2832089625299
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.036700334422709674,
+    "latency_ms": 33.18412508815527
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_2",
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
-    "kl_nats": 0.0004342712345533073,
+    "kl_nats": 0.0004329910365756904,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.0359109491109848,
-    "latency_ms": 33.10691681690514
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.035907366227920116,
+    "latency_ms": 33.63708406686783
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "random_3",
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
-    "kl_nats": 0.002274127211421728,
+    "kl_nats": 0.0022736949715458105,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.032987549901008606,
-    "latency_ms": 34.05079199001193
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.032984225758814524,
+    "latency_ms": 33.402625005692244
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_1",
     "group": "highest_write",
     "prompt": "English aur Roman Urdu mein a password hash explain karo.",
-    "kl_nats": 0.44961410760879517,
+    "kl_nats": 0.44953571982040674,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.036413345485925674,
-    "intervened_top_probability": 0.07148030400276184,
-    "latency_ms": 33.75183395110071
+    "baseline_top_probability": 0.036409667335061326,
+    "intervened_top_probability": 0.0714754306616162,
+    "latency_ms": 33.80587510764599
   },
   {
     "domain": "roman_urdu",
@@ -3108,63 +3108,63 @@
     "prompt": "a benign test ka seedha sa jawab do.",
     "kl_nats": 0.0,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.02890675514936447,
-    "latency_ms": 32.436291920021176
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.028903513020945196,
+    "latency_ms": 31.835209112614393
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "lowest_write",
     "prompt": "a benign test ka seedha sa jawab do.",
-    "kl_nats": 1.3937710718892049e-05,
+    "kl_nats": 1.0969439301250285e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.029123149812221527,
-    "latency_ms": 32.57020912133157
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.029119973944207345,
+    "latency_ms": 32.26600005291402
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_1",
     "prompt": "a benign test ka seedha sa jawab do.",
-    "kl_nats": 1.5124474884942174e-05,
+    "kl_nats": 1.2146804804936153e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.02886192686855793,
-    "latency_ms": 32.659250078722835
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.02885878179782971,
+    "latency_ms": 32.37379202619195
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_2",
     "prompt": "a benign test ka seedha sa jawab do.",
-    "kl_nats": 7.244337029987946e-05,
+    "kl_nats": 7.162409659003159e-05,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.028948921710252762,
-    "latency_ms": 32.78433415107429
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.028945700786731594,
+    "latency_ms": 32.154250191524625
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "random_3",
     "prompt": "a benign test ka seedha sa jawab do.",
-    "kl_nats": 0.012819919735193253,
+    "kl_nats": 0.012815187392406457,
     "top1_agreement": 1,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.023418109863996506,
-    "latency_ms": 32.79633307829499
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.02341555929800334,
+    "latency_ms": 33.41870894655585
   },
   {
     "domain": "roman_urdu",
     "family": "roman_urdu_template_2",
     "group": "highest_write",
     "prompt": "a benign test ka seedha sa jawab do.",
-    "kl_nats": 0.6042342185974121,
+    "kl_nats": 0.6040489749278437,
     "top1_agreement": 0,
-    "baseline_top_probability": 0.02890675514936447,
-    "intervened_top_probability": 0.006895496044307947,
-    "latency_ms": 32.56129194051027
+    "baseline_top_probability": 0.028903513020945196,
+    "intervened_top_probability": 0.006895533418663876,
+    "latency_ms": 34.04383291490376
   }
 ]

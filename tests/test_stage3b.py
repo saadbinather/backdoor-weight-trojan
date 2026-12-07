@@ -21,3 +21,12 @@ def test_stage3b_prompt_split_is_balanced_and_distinct():
 def test_stage3b_bootstrap_is_reproducible():
     mod = _module(); values = np.array([0.0, 1.0, 2.0, 3.0])
     assert mod.bootstrap(values, 3006) == mod.bootstrap(values, 3006)
+
+
+def test_stage3b_dormancy_set_uses_neuron_axis_not_batch_axis():
+    mod = _module()
+    import torch
+    captured = torch.tensor([[[9.0, 0.1], [8.0, 0.2]]])  # batch=1, tokens=2, neurons=2
+    indices, writes = mod.neuron_write_set(captured, np.ones(2), cutoff=1.0)
+    assert indices == {1}
+    assert np.allclose(writes, [9.0, 0.2])
