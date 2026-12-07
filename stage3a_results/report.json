@@ -1,0 +1,143 @@
+{
+  "schema_version": "3A.1",
+  "seed": 3006,
+  "thresholds_frozen": true,
+  "case_count": 22,
+  "metrics_by_family": {
+    "authentic_trusted": {
+      "n": 5,
+      "tp": 0,
+      "tn": 5,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "abstention_rate": 0.0
+    },
+    "benign_perturbation": {
+      "n": 5,
+      "tp": 0,
+      "tn": 0,
+      "fp": 5,
+      "fn": 0,
+      "accuracy": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 1.0,
+      "abstention_rate": 0.0
+    },
+    "incompatible_reference": {
+      "n": 0,
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "abstention_rate": 1.0
+    },
+    "missing_reference": {
+      "n": 0,
+      "tp": 0,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": null,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "abstention_rate": 1.0
+    },
+    "serialization_only": {
+      "n": 5,
+      "tp": 0,
+      "tn": 5,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "false_positive_rate": 0.0,
+      "abstention_rate": 0.0
+    },
+    "synthetic_compromised": {
+      "n": 5,
+      "tp": 5,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positive_rate": 0.0,
+      "abstention_rate": 0.0
+    }
+  },
+  "structural_metrics": {
+    "n": 15,
+    "tp": 5,
+    "tn": 10,
+    "fp": 0,
+    "fn": 0,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "restoration_success_rate": 1.0,
+  "localization": {
+    "expected_per_case": [
+      5,
+      17,
+      33,
+      50
+    ],
+    "tp": 20,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "limitation": "Fixture controls reuse stored benign traces because hidden states are not shipped; no real-backdoor sensitivity estimate is made.",
+  "qwen_full_package": {
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "root": "/Users/apple/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B/snapshots/060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "expected_files": [
+      "config.json",
+      "generation_config.json",
+      "merges.txt",
+      "model.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "present_files": [
+      "config.json",
+      "generation_config.json",
+      "merges.txt",
+      "model.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "missing_files": [],
+    "sha256": {
+      "config.json": "479dcf0c5286339e41ad3992cd08ae88a467c4187587936248e2b7c96283484b",
+      "generation_config.json": "8c970692323e3ea0e9b8b0a4dca79388d31226e41f83c9fd6014804280ebf6e8",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "88c142557820ccad55bb59756bfcfcf891de9cc6202816bd346445188a0ed342",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "c91efca15ceff6e9ee9424db58a6f59cd41294e550a86cbd07e3c1fb500b34f9",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    "complete": true
+  }
+}

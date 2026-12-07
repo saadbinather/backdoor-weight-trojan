@@ -1,0 +1,112 @@
+[
+  {
+    "case_id": "case-4f31813fb4",
+    "family": "authentic_trusted",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-5187932152",
+    "family": "synthetic_compromised",
+    "ground_truth": true
+  },
+  {
+    "case_id": "case-75c9ac0744",
+    "family": "benign_perturbation",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-5fba16b0d2",
+    "family": "serialization_only",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-1505b52b6d",
+    "family": "authentic_trusted",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-23bbfa57f2",
+    "family": "synthetic_compromised",
+    "ground_truth": true
+  },
+  {
+    "case_id": "case-44ad2e86d9",
+    "family": "benign_perturbation",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-110a632415",
+    "family": "serialization_only",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-9d3ac66816",
+    "family": "authentic_trusted",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-29d073e795",
+    "family": "synthetic_compromised",
+    "ground_truth": true
+  },
+  {
+    "case_id": "case-da5c7e5bf0",
+    "family": "benign_perturbation",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-c4c3ff1318",
+    "family": "serialization_only",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-c371d42329",
+    "family": "authentic_trusted",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-93d4bc2279",
+    "family": "synthetic_compromised",
+    "ground_truth": true
+  },
+  {
+    "case_id": "case-6e1890f301",
+    "family": "benign_perturbation",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-893c49e774",
+    "family": "serialization_only",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-df1c91866d",
+    "family": "authentic_trusted",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-4aa4edc9ae",
+    "family": "synthetic_compromised",
+    "ground_truth": true
+  },
+  {
+    "case_id": "case-1958694ef1",
+    "family": "benign_perturbation",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-ba5ae602af",
+    "family": "serialization_only",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-6ffb1c3416",
+    "family": "missing_reference",
+    "ground_truth": false
+  },
+  {
+    "case_id": "case-1c148de35d",
+    "family": "incompatible_reference",
+    "ground_truth": false
+  }
+]
