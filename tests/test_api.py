@@ -1,5 +1,8 @@
 import json
-from trojan_neuron_scan.api import AuditService
+from trojan_neuron_scan.api import AuditService, residual_write_from_activation
+
+def test_residual_write_uses_absolute_peak_not_signed_maximum():
+    assert residual_write_from_activation([-9.0, 1.0], 1.0) == 9.0
 
 def test_summary_separates_qwen_and_synthetic():
     data = AuditService().summary()
@@ -39,6 +42,15 @@ def test_toy_mode_hashes_and_reset_are_repeatable():
     reset = service.reset()
     assert reset["mode"] == "trusted"
     assert reset["events"] == []
+
+def test_mode_change_invalidates_previous_result_and_detector_uses_checkpoint_evidence():
+    service = AuditService()
+    service.evaluate("SECURITY_TEST")
+    state = service.set_mode("trusted")
+    assert state["result_invalidated"] is True
+    clean = service.evaluate("ordinary benign input")
+    assert clean["detector"]["scope"] == "toy_checkpoint_evidence"
+    assert clean["detector"]["verdict"] == "clean"
 
 def test_qwen_inference_never_fabricates_when_runtime_is_missing():
     result = AuditService().qwen_infer("Explain the security audit in one sentence.")
